@@ -75,7 +75,7 @@ export default function Home() {
                 {results.map((b) => (
                   <tr key={b.path}>
                     <td>
-                      <a href={`${RAW}/${b.path.split("/").map(encodeURIComponent).join("/")}`} target="_blank" rel="noopener">
+                      <a href={`${BASE}/view/?file=${encodeURIComponent(b.path)}`}>
                         {b.title}
                       </a>
                     </td>
