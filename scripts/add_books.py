@@ -103,9 +103,22 @@ def existing_arxiv_ids() -> set[str]:
 
 
 def fetch_candidates(phrase: str, max_results: int = 30) -> list[dict]:
+    papers = _arxiv_query(f'all:"{phrase}"', max_results)
+    if len(papers) < 5:
+        # Exact phrase is too narrow for some categories; loosen to
+        # all words required, anywhere in the paper.
+        loose = " AND ".join(f"all:{word}" for word in phrase.split())
+        seen = {paper["id"] for paper in papers}
+        for paper in _arxiv_query(loose, max_results):
+            if paper["id"] not in seen:
+                papers.append(paper)
+    return papers
+
+
+def _arxiv_query(search_query: str, max_results: int) -> list[dict]:
     query = urllib.parse.urlencode(
         {
-            "search_query": f'all:"{phrase}"',
+            "search_query": search_query,
             "start": 0,
             "max_results": max_results,
             "sortBy": "submittedDate",
