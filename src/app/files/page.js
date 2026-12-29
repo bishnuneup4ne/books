@@ -35,7 +35,7 @@ function buildTree(books) {
       type: "file",
       path: b.path,
       bytes: b.bytes || 0,
-      url: `${BASE}/view/?file=${encodeURIComponent(b.path)}`,
+      url: `${BASE}/viewer/web/viewer.html?file=${encodeURIComponent(`${RAW}/${b.path}`)}`,
     });
   }
 
