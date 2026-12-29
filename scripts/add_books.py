@@ -319,7 +319,7 @@ def cleanup() -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--categories-per-run", type=int, default=10)
+    parser.add_argument("--categories-per-run", type=int, default=13)
     parser.add_argument("--per-category", type=int, default=2)
     parser.add_argument("--slot", type=int, default=0, help="0 = morning run, 1 = evening run")
     parser.add_argument("--date", default=None, help="YYYY-MM-DD, defaults to today (UTC)")
