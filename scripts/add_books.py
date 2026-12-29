@@ -145,6 +145,100 @@ BOOKS: list[tuple[str, str, str]] = [
 
 
 
+# Folder taxonomy: category -> topic folder -> search phrases.
+# Structure: <category>/<topic>/papers/ and <category>/<topic>/books/,
+# with category-level books/ and papers/ for anything general.
+# Topics are the subgroups (e.g. types of bugs in web-security);
+# add a topic here and its folders appear on the next run.
+TOPICS: dict[str, dict[str, list[str]]] = {
+    "web-security": {
+        "xss": ["cross site scripting survey", "xss detection"],
+        "sql-injection": ["sql injection survey", "sql injection detection"],
+        "csrf": ["csrf protection", "cross site request forgery"],
+        "ssrf": ["server side request forgery"],
+        "authentication": ["web authentication security", "session management security"],
+        "file-upload": ["file upload vulnerabilities"],
+        "deserialization": ["insecure deserialization"],
+        "api-attacks": ["web api vulnerabilities survey"],
+    },
+    "pentesting": {
+        "active-directory": ["active directory attacks"],
+        "privilege-escalation": ["privilege escalation survey"],
+        "red-teaming": ["red teaming survey"],
+        "recon": ["penetration testing survey"],
+        "web-shells": ["web shell detection"],
+    },
+    "malware-analysis": {
+        "ransomware": ["ransomware survey", "ransomware analysis"],
+        "sandboxing": ["malware sandboxing survey"],
+        "c2-detection": ["command and control detection"],
+        "detection": ["malware detection survey"],
+    },
+    "reversing": {
+        "decompilation": ["decompilation survey"],
+        "instrumentation": ["binary instrumentation"],
+        "anti-debugging": ["anti debugging techniques"],
+        "binary-analysis": ["binary analysis survey", "reverse engineering survey"],
+    },
+    "linux": {
+        "kernel": ["linux kernel security", "linux scheduler"],
+        "networking": ["linux networking stack"],
+        "ebpf": ["ebpf survey"],
+        "systems": ["operating system kernel survey"],
+    },
+    "networking": {
+        "bgp": ["bgp security survey"],
+        "dns": ["dns security survey"],
+        "sdn": ["software defined networking"],
+        "protocol-fuzzing": ["network protocol fuzzing survey"],
+        "network-security": ["network security survey"],
+    },
+    "cryptography": {
+        "post-quantum": ["post quantum cryptography survey", "lattice cryptography survey"],
+        "homomorphic": ["homomorphic encryption survey"],
+        "mpc": ["secure multiparty computation"],
+        "applied": ["applied cryptography survey"],
+    },
+    "ai-security": {
+        "adversarial": ["adversarial machine learning survey"],
+        "llm-security": ["large language model security survey", "prompt injection survey"],
+        "model-extraction": ["model extraction attacks"],
+        "red-teaming": ["ai red teaming"],
+    },
+    "ai-ml": {
+        "deep-learning": ["deep learning survey", "transformer architectures survey"],
+        "reinforcement-learning": ["reinforcement learning survey"],
+        "generative": ["generative models survey"],
+        "machine-learning": ["machine learning survey"],
+    },
+    "programming": {
+        "rust": ["rust programming survey"],
+        "functional": ["functional programming survey"],
+        "concurrency": ["concurrent programming survey"],
+        "languages": ["programming languages survey", "software programming survey"],
+    },
+}
+
+
+def topics_for(category: str) -> dict[str, list[str]]:
+    """Curated topics, or one topic folder per search phrase."""
+    if category in TOPICS:
+        return TOPICS[category]
+    return {slugify(phrase, 48): [phrase] for phrase in CATEGORIES[category]}
+
+
+def classify(category: str, filename: str) -> str | None:
+    """Pick the topic folder whose keywords appear in the filename."""
+    name = filename.lower().replace("_", "-")
+    best, best_score = None, 0
+    for topic in topics_for(category):
+        words = [w for w in topic.split("-") if len(w) > 2]
+        score = sum(1 for w in words if w in name)
+        if score > best_score:
+            best, best_score = topic, score
+    return best if best_score else None
+
+
 def slugify(title: str, limit: int = 70) -> str:
     slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
     return slug[:limit].rstrip("-") or "paper"
@@ -249,31 +343,33 @@ def paper_year(arxiv_id: str) -> str:
 
 def paper_dest(category: str, arxiv_id: str, filename: str,
                topic: str | None = None) -> Path:
-    """Simple arrangement: every category has just books/ and papers/."""
+    """<category>/<topic>/papers/<file>, or <category>/papers/ if general."""
+    if topic:
+        return ROOT / category / topic / "papers" / filename
     return ROOT / category / "papers" / filename
 
 
-def book_dest(category: str, filename: str) -> Path:
-    """Simple arrangement: every category has just books/ and papers/."""
+def book_dest(category: str, filename: str, topic: str | None = None) -> Path:
+    """<category>/<topic>/books/<file>, or <category>/books/ if general."""
+    if topic:
+        return ROOT / category / topic / "books" / filename
     return ROOT / category / "books" / filename
 
 
 def reorganize(dry_run: bool = False) -> int:
-    """Keep it simple: each category has only books/ and papers/.
+    """Sort every PDF into <category>/<topic>/books|papers/.
 
-    Every PDF anywhere inside a category moves to books/ (no arXiv
-    id in the name) or papers/ (arXiv id in the name). Topic and
-    year folders are flattened away.
+    Topic is picked by keywords in the filename; anything that does
+    not match a topic stays in the category-level books/ or papers/.
     """
     moved = 0
     for top in sorted(ROOT.iterdir()):
         if not top.is_dir() or top.name in SKIP_TOP or top.name.startswith("."):
             continue
         for path in sorted(top.rglob("*.pdf")):
-            if ARXIV_ID.search(path.name):
-                dest = top / "papers" / path.name
-            else:
-                dest = top / "books" / path.name
+            kind = "papers" if ARXIV_ID.search(path.name) else "books"
+            topic = classify(top.name, path.name)
+            dest = (top / topic / kind / path.name) if topic else (top / kind / path.name)
             if path == dest or dest.exists():
                 continue
             print(f"{'[dry-run] move' if dry_run else 'move'} "
@@ -283,7 +379,7 @@ def reorganize(dry_run: bool = False) -> int:
                 path.rename(dest)
             moved += 1
     if moved:
-        print(f"reorganized {moved} file(s) into books/ and papers/")
+        print(f"reorganized {moved} file(s) into topic folders")
     return moved
 
 
@@ -341,45 +437,46 @@ def main() -> int:
                 print(f"added {category}/{filename}")
                 added.append((category, {"title": filename, "id": filename, "abs_url": url}, dest))
                 picked += 1
-        phrases = CATEGORIES[category]
-        start = (day.toordinal() * 2 + args.slot) % len(phrases)
-        phrases = phrases[start:] + phrases[:start]
-        for phrase in phrases:
-            if picked >= args.per_category:
-                break
+        topic_items = list(topics_for(category).items())
+        start = (day.toordinal() * 2 + args.slot) % len(topic_items)
+        topic_items = topic_items[start:] + topic_items[:start]
+        for topic, phrases in topic_items:
             picked_before_topic = picked
-            try:
-                candidates = fetch_candidates(phrase)
-            except Exception as exc:  # keep the batch going if one query fails
-                print(f"warning: arXiv query failed for {category!r} ({phrase!r}): {exc}")
-                continue
-            time.sleep(3)  # be polite to the arXiv API
-            for paper in candidates:
+            for phrase in phrases:
                 if picked >= args.per_category or picked > picked_before_topic:
                     break
-                if paper["id"] in known_ids:
-                    continue
-                filename = f"{slugify(paper['title'])}-{paper['id']}.pdf"
-                dest = paper_dest(category, paper["id"], filename, topic=phrase)
-                if dest.exists():
-                    known_ids.add(paper["id"])
-                    continue
-                if args.dry_run:
-                    print(f"[dry-run] {category}: {paper['title']} ({paper['id']})")
-                    known_ids.add(paper["id"])
-                    picked += 1
-                    continue
                 try:
-                    ok = download_pdf(paper["pdf_url"], dest)
-                except Exception as exc:
-                    print(f"warning: download failed for {paper['id']}: {exc}")
-                    ok = False
-                time.sleep(1)
-                if ok:
-                    print(f"added {dest.relative_to(ROOT)}")
-                    known_ids.add(paper["id"])
-                    added.append((category, paper, dest))
-                    picked += 1
+                    candidates = fetch_candidates(phrase)
+                except Exception as exc:  # keep the batch going if one query fails
+                    print(f"warning: arXiv query failed for {category!r} ({phrase!r}): {exc}")
+                    continue
+                time.sleep(3)  # be polite to the arXiv API
+                for paper in candidates:
+                    if picked >= args.per_category or picked > picked_before_topic:
+                        break
+                    if paper["id"] in known_ids:
+                        continue
+                    filename = f"{slugify(paper['title'])}-{paper['id']}.pdf"
+                    dest = paper_dest(category, paper["id"], filename, topic=topic)
+                    if dest.exists():
+                        known_ids.add(paper["id"])
+                        continue
+                    if args.dry_run:
+                        print(f"[dry-run] {category}: {paper['title']} ({paper['id']})")
+                        known_ids.add(paper["id"])
+                        picked += 1
+                        continue
+                    try:
+                        ok = download_pdf(paper["pdf_url"], dest)
+                    except Exception as exc:
+                        print(f"warning: download failed for {paper['id']}: {exc}")
+                        ok = False
+                    time.sleep(1)
+                    if ok:
+                        print(f"added {dest.relative_to(ROOT)}")
+                        known_ids.add(paper["id"])
+                        added.append((category, paper, dest))
+                        picked += 1
         if picked == 0:
             print(f"warning: nothing new found for {category}")
 
