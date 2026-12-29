@@ -4,9 +4,7 @@ import { useEffect, useState } from "react";
 import * as gh from "@/lib/github";
 
 const CATEGORIES = [
-  "ai-security", "blue-team", "computer-science", "cryptography", "devsecops",
-  "hardware", "linux", "malware-analysis", "math", "networking", "papers",
-  "pentesting", "programming", "reversing", "security", "systems", "web-security",
+  "ai-ml", "ai-security", "api-security", "augmented-reality", "big-data", "bioinformatics", "blockchain", "blue-team", "cloud-computing", "cloud-security", "compilers", "computer-science", "computer-vision", "cryptography", "data-science", "databases", "devsecops", "digital-forensics", "distributed-systems", "edge-computing", "embedded-systems", "firmware", "game-development", "graphics", "hardware", "human-computer-interaction", "internet-of-things", "linux", "malware-analysis", "math", "mobile-development", "natural-language-processing", "networking", "papers", "pentesting", "privacy", "programming", "quantum-computing", "reversing", "robotics", "security", "site-reliability", "software-engineering", "systems", "virtual-reality", "web-development", "web-security",
 ];
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
