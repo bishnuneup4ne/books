@@ -239,7 +239,6 @@ export default function Files() {
       </table>
       <hr />
       <p>{node.fileCount} file(s), {fmtSize(node.totalBytes)} total</p>
-      <h2>All files here</h2>
       <table>
         <tbody>
           {books
