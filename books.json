@@ -1,0 +1,2042 @@
+[
+  {
+    "title": "Ai Adversarial Attacks On Adversarial Bandits 2301.12595",
+    "category": "ai-security",
+    "subcategory": "",
+    "path": "ai-security/ai-adversarial-attacks-on-adversarial-bandits-2301.12595.pdf",
+    "size": "770.3 KB",
+    "bytes": 788838
+  },
+  {
+    "title": "Ai Combining Adversaries With Anti Adversaries In Training 2304.12550",
+    "category": "ai-security",
+    "subcategory": "",
+    "path": "ai-security/ai-combining-adversaries-with-anti-adversaries-in-training-2304.12550.pdf",
+    "size": "3.2 MB",
+    "bytes": 3340559
+  },
+  {
+    "title": "Ai Modeling Adversarial Noise For Adversarial Training 2109.09901",
+    "category": "ai-security",
+    "subcategory": "",
+    "path": "ai-security/ai-modeling-adversarial-noise-for-adversarial-training-2109.09901.pdf",
+    "size": "1.5 MB",
+    "bytes": 1572582
+  },
+  {
+    "title": "Badnets Backdoor Attacks 1708.06733",
+    "category": "ai-security",
+    "subcategory": "papers",
+    "path": "ai-security/papers/badnets-backdoor-attacks-1708.06733.pdf",
+    "size": "3.0 MB",
+    "bytes": 3126439
+  },
+  {
+    "title": "Certified Adversarial Robustness 1706.06083",
+    "category": "ai-security",
+    "subcategory": "papers",
+    "path": "ai-security/papers/certified-adversarial-robustness-1706.06083.pdf",
+    "size": "1.5 MB",
+    "bytes": 1581780
+  },
+  {
+    "title": "Dive Into Deep Learning",
+    "category": "ai-security",
+    "subcategory": "",
+    "path": "ai-security/dive-into-deep-learning.pdf",
+    "size": "77.6 MB",
+    "bytes": 81403932
+  },
+  {
+    "title": "Explaining Harnessing Adversarial Examples 1412.6572",
+    "category": "ai-security",
+    "subcategory": "papers",
+    "path": "ai-security/papers/explaining-harnessing-adversarial-examples-1412.6572.pdf",
+    "size": "1012.1 KB",
+    "bytes": 1036360
+  },
+  {
+    "title": "Extracting Training Data From Llms 2012.07805",
+    "category": "ai-security",
+    "subcategory": "papers",
+    "path": "ai-security/papers/extracting-training-data-from-llms-2012.07805.pdf",
+    "size": "3.1 MB",
+    "bytes": 3229447
+  },
+  {
+    "title": "Indirect Prompt Injection 2302.12173",
+    "category": "ai-security",
+    "subcategory": "papers",
+    "path": "ai-security/papers/indirect-prompt-injection-2302.12173.pdf",
+    "size": "7.0 MB",
+    "bytes": 7306999
+  },
+  {
+    "title": "Mathematics For Machine Learning",
+    "category": "ai-security",
+    "subcategory": "",
+    "path": "ai-security/mathematics-for-machine-learning.pdf",
+    "size": "16.8 MB",
+    "bytes": 17565898
+  },
+  {
+    "title": "Membership Inference Attacks 1610.05820",
+    "category": "ai-security",
+    "subcategory": "papers",
+    "path": "ai-security/papers/membership-inference-attacks-1610.05820.pdf",
+    "size": "2.0 MB",
+    "bytes": 2083022
+  },
+  {
+    "title": "Nist Adversarial Ml Taxonomy 100 2",
+    "category": "ai-security",
+    "subcategory": "",
+    "path": "ai-security/nist-adversarial-ml-taxonomy-100-2.pdf",
+    "size": "972.6 KB",
+    "bytes": 995939
+  },
+  {
+    "title": "Nist Ai 600 1 Generative Ai Profile",
+    "category": "ai-security",
+    "subcategory": "",
+    "path": "ai-security/nist-ai-600-1-generative-ai-profile.pdf",
+    "size": "1.1 MB",
+    "bytes": 1174643
+  },
+  {
+    "title": "Nist Ai Rmf 100 1",
+    "category": "ai-security",
+    "subcategory": "",
+    "path": "ai-security/nist-ai-rmf-100-1.pdf",
+    "size": "1.9 MB",
+    "bytes": 1946127
+  },
+  {
+    "title": "Owasp Top 10 Llm Applications 2023",
+    "category": "ai-security",
+    "subcategory": "",
+    "path": "ai-security/owasp-top-10-llm-applications-2023.pdf",
+    "size": "94.1 MB",
+    "bytes": 98672440
+  },
+  {
+    "title": "Stealing Machine Learning Models 1609.02943",
+    "category": "ai-security",
+    "subcategory": "papers",
+    "path": "ai-security/papers/stealing-machine-learning-models-1609.02943.pdf",
+    "size": "1.9 MB",
+    "bytes": 1998044
+  },
+  {
+    "title": "Towards Evaluating Robustness Neural Networks 1608.04644",
+    "category": "ai-security",
+    "subcategory": "papers",
+    "path": "ai-security/papers/towards-evaluating-robustness-neural-networks-1608.04644.pdf",
+    "size": "1.2 MB",
+    "bytes": 1257598
+  },
+  {
+    "title": "Universal Adversarial Attacks Aligned Llms 2307.15043",
+    "category": "ai-security",
+    "subcategory": "papers",
+    "path": "ai-security/papers/universal-adversarial-attacks-aligned-llms-2307.15043.pdf",
+    "size": "4.4 MB",
+    "bytes": 4656473
+  },
+  {
+    "title": "Blue A Threat Intelligence Event Extraction Conceptual Model For 2506.03551",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/blue-a-threat-intelligence-event-extraction-conceptual-model-for--2506.03551.pdf",
+    "size": "542.1 KB",
+    "bytes": 555096
+  },
+  {
+    "title": "Blue Automated Traffic Incident Response Plans Using Generative A 2506.03381",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/blue-automated-traffic-incident-response-plans-using-generative-a-2506.03381.pdf",
+    "size": "652.1 KB",
+    "bytes": 667756
+  },
+  {
+    "title": "Blue Cyber Threat Intelligence Challenges And Opportunities 1808.01162",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/blue-cyber-threat-intelligence-challenges-and-opportunities-1808.01162.pdf",
+    "size": "141.0 KB",
+    "bytes": 144365
+  },
+  {
+    "title": "Blue Security Incident Response Criteria A Practitioner S Perspec 1508.02526",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/blue-security-incident-response-criteria-a-practitioner-s-perspec-1508.02526.pdf",
+    "size": "281.0 KB",
+    "bytes": 287723
+  },
+  {
+    "title": "Blue Understanding Modern Intrusion Detection Systems A Survey 1708.07174",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/blue-understanding-modern-intrusion-detection-systems-a-survey-1708.07174.pdf",
+    "size": "408.8 KB",
+    "bytes": 418576
+  },
+  {
+    "title": "Cisa Zero Trust Maturity Model V2",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/cisa-zero-trust-maturity-model-v2.pdf",
+    "size": "1.4 MB",
+    "bytes": 1466397
+  },
+  {
+    "title": "Nist Sp800 123 Server Security",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/nist-sp800-123-server-security.pdf",
+    "size": "257.5 KB",
+    "bytes": 263703
+  },
+  {
+    "title": "Nist Sp800 150 Threat Information Sharing",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/nist-sp800-150-threat-information-sharing.pdf",
+    "size": "497.5 KB",
+    "bytes": 509487
+  },
+  {
+    "title": "Nist Sp800 207 Zero Trust",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/nist-sp800-207-zero-trust.pdf",
+    "size": "944.2 KB",
+    "bytes": 966908
+  },
+  {
+    "title": "Nist Sp800 41R1 Firewalls Policy",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/nist-sp800-41r1-firewalls-policy.pdf",
+    "size": "331.6 KB",
+    "bytes": 339557
+  },
+  {
+    "title": "Nist Sp800 63B Digital Identity",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/nist-sp800-63b-digital-identity.pdf",
+    "size": "1.4 MB",
+    "bytes": 1480377
+  },
+  {
+    "title": "Nist Sp800 77R1 Ipsec Vpns",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/nist-sp800-77r1-ipsec-vpns.pdf",
+    "size": "3.0 MB",
+    "bytes": 3106924
+  },
+  {
+    "title": "Nist Sp800 92 Log Management",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/nist-sp800-92-log-management.pdf",
+    "size": "1.7 MB",
+    "bytes": 1759842
+  },
+  {
+    "title": "Nist Sp800 94 Ids Ips",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/nist-sp800-94-ids-ips.pdf",
+    "size": "1.0 MB",
+    "bytes": 1060429
+  },
+  {
+    "title": "Verizon Dbir 2024",
+    "category": "blue-team",
+    "subcategory": "",
+    "path": "blue-team/verizon-dbir-2024.pdf",
+    "size": "7.7 MB",
+    "bytes": 8069301
+  },
+  {
+    "title": "Algorithms Erickson",
+    "category": "computer-science",
+    "subcategory": "",
+    "path": "computer-science/algorithms-erickson.pdf",
+    "size": "23.9 MB",
+    "bytes": 25055430
+  },
+  {
+    "title": "Compiler Construction Wirth",
+    "category": "computer-science",
+    "subcategory": "",
+    "path": "computer-science/compiler-construction-wirth.pdf",
+    "size": "180.1 KB",
+    "bytes": 184394
+  },
+  {
+    "title": "Cs Local Data Structures 2303.01415",
+    "category": "computer-science",
+    "subcategory": "",
+    "path": "computer-science/cs-local-data-structures-2303.01415.pdf",
+    "size": "234.0 KB",
+    "bytes": 239616
+  },
+  {
+    "title": "Cs Text Classification Algorithms A Survey 1904.08067",
+    "category": "computer-science",
+    "subcategory": "",
+    "path": "computer-science/cs-text-classification-algorithms-a-survey-1904.08067.pdf",
+    "size": "7.6 MB",
+    "bytes": 7948817
+  },
+  {
+    "title": "Open Data Structures Python",
+    "category": "computer-science",
+    "subcategory": "",
+    "path": "computer-science/open-data-structures-python.pdf",
+    "size": "1.4 MB",
+    "bytes": 1457027
+  },
+  {
+    "title": "Programming Languages Application Interpretation",
+    "category": "computer-science",
+    "subcategory": "",
+    "path": "computer-science/programming-languages-application-interpretation.pdf",
+    "size": "4.7 MB",
+    "bytes": 4918908
+  },
+  {
+    "title": "Sicp",
+    "category": "computer-science",
+    "subcategory": "",
+    "path": "computer-science/sicp.pdf",
+    "size": "7.1 MB",
+    "bytes": 7416886
+  },
+  {
+    "title": "Think Complexity",
+    "category": "computer-science",
+    "subcategory": "",
+    "path": "computer-science/think-complexity.pdf",
+    "size": "6.1 MB",
+    "bytes": 6363424
+  },
+  {
+    "title": "Think Data Structures Java",
+    "category": "computer-science",
+    "subcategory": "",
+    "path": "computer-science/think-data-structures-java.pdf",
+    "size": "916.5 KB",
+    "bytes": 938479
+  },
+  {
+    "title": "Computational Number Theory Algebra Shoup",
+    "category": "cryptography",
+    "subcategory": "",
+    "path": "cryptography/computational-number-theory-algebra-shoup.pdf",
+    "size": "3.5 MB",
+    "bytes": 3647756
+  },
+  {
+    "title": "Diffie Hellman New Directions 1976",
+    "category": "cryptography",
+    "subcategory": "papers",
+    "path": "cryptography/papers/diffie-hellman-new-directions-1976.pdf",
+    "size": "2.1 MB",
+    "bytes": 2216632
+  },
+  {
+    "title": "Fips 180 4 Sha2",
+    "category": "cryptography",
+    "subcategory": "",
+    "path": "cryptography/fips-180-4-sha2.pdf",
+    "size": "813.8 KB",
+    "bytes": 833315
+  },
+  {
+    "title": "Fips 186 4 Digital Signatures",
+    "category": "cryptography",
+    "subcategory": "",
+    "path": "cryptography/fips-186-4-digital-signatures.pdf",
+    "size": "919.5 KB",
+    "bytes": 941581
+  },
+  {
+    "title": "Fips 197 Aes",
+    "category": "cryptography",
+    "subcategory": "",
+    "path": "cryptography/fips-197-aes.pdf",
+    "size": "1.1 MB",
+    "bytes": 1184436
+  },
+  {
+    "title": "Fips 202 Sha3",
+    "category": "cryptography",
+    "subcategory": "",
+    "path": "cryptography/fips-202-sha3.pdf",
+    "size": "1.4 MB",
+    "bytes": 1459683
+  },
+  {
+    "title": "Graduate Course Applied Cryptography Boneh Shoup",
+    "category": "cryptography",
+    "subcategory": "",
+    "path": "cryptography/graduate-course-applied-cryptography-boneh-shoup.pdf",
+    "size": "8.7 MB",
+    "bytes": 9110736
+  },
+  {
+    "title": "Handbook Of Applied Cryptography",
+    "category": "cryptography",
+    "subcategory": "",
+    "path": "cryptography/handbook-of-applied-cryptography.pdf",
+    "size": "5.9 MB",
+    "bytes": 6229626
+  },
+  {
+    "title": "Joy Of Cryptography Rosulek",
+    "category": "cryptography",
+    "subcategory": "",
+    "path": "cryptography/joy-of-cryptography-rosulek.pdf",
+    "size": "4.8 MB",
+    "bytes": 5015374
+  },
+  {
+    "title": "Lecture Notes Cryptography Goldwasser Bellare",
+    "category": "cryptography",
+    "subcategory": "",
+    "path": "cryptography/lecture-notes-cryptography-goldwasser-bellare.pdf",
+    "size": "1.5 MB",
+    "bytes": 1552591
+  },
+  {
+    "title": "Nist Sp800 38D Gcm",
+    "category": "cryptography",
+    "subcategory": "",
+    "path": "cryptography/nist-sp800-38d-gcm.pdf",
+    "size": "265.6 KB",
+    "bytes": 271960
+  },
+  {
+    "title": "Nist Sp800 57 Key Management",
+    "category": "cryptography",
+    "subcategory": "",
+    "path": "cryptography/nist-sp800-57-key-management.pdf",
+    "size": "1.6 MB",
+    "bytes": 1688080
+  },
+  {
+    "title": "Privacy Composition Of Differential Privacy Privacy Amplification By 2210.00597",
+    "category": "cryptography",
+    "subcategory": "",
+    "path": "cryptography/privacy-composition-of-differential-privacy-privacy-amplification-by-2210.00597.pdf",
+    "size": "927.3 KB",
+    "bytes": 949540
+  },
+  {
+    "title": "Privacy Randomized Privacy Budget Differential Privacy 2209.01468",
+    "category": "cryptography",
+    "subcategory": "",
+    "path": "cryptography/privacy-randomized-privacy-budget-differential-privacy-2209.01468.pdf",
+    "size": "3.9 MB",
+    "bytes": 4062637
+  },
+  {
+    "title": "Rsa 1978",
+    "category": "cryptography",
+    "subcategory": "papers",
+    "path": "cryptography/papers/rsa-1978.pdf",
+    "size": "177.8 KB",
+    "bytes": 182059
+  },
+  {
+    "title": "Devsecops A Survey On Software Testability 1801.02201",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/devsecops-a-survey-on-software-testability-1801.02201.pdf",
+    "size": "1.8 MB",
+    "bytes": 1895518
+  },
+  {
+    "title": "Devsecops An Integrated Framework For Devsecops Adoption 2207.04093",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/devsecops-an-integrated-framework-for-devsecops-adoption-2207.04093.pdf",
+    "size": "249.8 KB",
+    "bytes": 255774
+  },
+  {
+    "title": "Devsecops Bpfcontain Fixing The Soft Underbelly Of Container Security 2102.06972",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/devsecops-bpfcontain-fixing-the-soft-underbelly-of-container-security-2102.06972.pdf",
+    "size": "644.3 KB",
+    "bytes": 659750
+  },
+  {
+    "title": "Devsecops Browser Fingerprinting A Survey 1905.01051",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/devsecops-browser-fingerprinting-a-survey-1905.01051.pdf",
+    "size": "877.0 KB",
+    "bytes": 898089
+  },
+  {
+    "title": "Devsecops Challenges In Survey Research 1908.05899",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/devsecops-challenges-in-survey-research-1908.05899.pdf",
+    "size": "1.1 MB",
+    "bytes": 1198446
+  },
+  {
+    "title": "Devsecops Devsecops In Robotics 2003.10402",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/devsecops-devsecops-in-robotics-2003.10402.pdf",
+    "size": "837.0 KB",
+    "bytes": 857116
+  },
+  {
+    "title": "Devsecops Software Supply Chain Attribute Integrity Scai 2210.05813",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/devsecops-software-supply-chain-attribute-integrity-scai-2210.05813.pdf",
+    "size": "186.2 KB",
+    "bytes": 190626
+  },
+  {
+    "title": "Devsecops Understanding The Quality Of Container Security Vulnerabilit 2101.03844",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/devsecops-understanding-the-quality-of-container-security-vulnerabilit-2101.03844.pdf",
+    "size": "1.4 MB",
+    "bytes": 1464966
+  },
+  {
+    "title": "Nist Sp800 128 Configuration Management",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/nist-sp800-128-configuration-management.pdf",
+    "size": "1.5 MB",
+    "bytes": 1528756
+  },
+  {
+    "title": "Nist Sp800 161R1 Supply Chain Risk",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/nist-sp800-161r1-supply-chain-risk.pdf",
+    "size": "4.6 MB",
+    "bytes": 4845469
+  },
+  {
+    "title": "Nist Sp800 190 Container Security",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/nist-sp800-190-container-security.pdf",
+    "size": "650.6 KB",
+    "bytes": 666229
+  },
+  {
+    "title": "Nist Sp800 204 Microservices Security",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/nist-sp800-204-microservices-security.pdf",
+    "size": "795.0 KB",
+    "bytes": 814054
+  },
+  {
+    "title": "Nist Sp800 204A Microservices Security",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/nist-sp800-204a-microservices-security.pdf",
+    "size": "459.2 KB",
+    "bytes": 470251
+  },
+  {
+    "title": "Nist Sp800 204B Microservices Security",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/nist-sp800-204b-microservices-security.pdf",
+    "size": "678.0 KB",
+    "bytes": 694228
+  },
+  {
+    "title": "Nist Sp800 204C Microservices Security",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/nist-sp800-204c-microservices-security.pdf",
+    "size": "700.3 KB",
+    "bytes": 717082
+  },
+  {
+    "title": "Nist Sp800 204D Microservices Security",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/nist-sp800-204d-microservices-security.pdf",
+    "size": "815.6 KB",
+    "bytes": 835149
+  },
+  {
+    "title": "Nist Sp800 218 Secure Software Development",
+    "category": "devsecops",
+    "subcategory": "",
+    "path": "devsecops/nist-sp800-218-secure-software-development.pdf",
+    "size": "722.5 KB",
+    "bytes": 739891
+  },
+  {
+    "title": "Foreshadow L1Tf",
+    "category": "hardware",
+    "subcategory": "",
+    "path": "hardware/foreshadow-l1tf.pdf",
+    "size": "620.1 KB",
+    "bytes": 634988
+  },
+  {
+    "title": "Hacking The Xbox Huang",
+    "category": "hardware",
+    "subcategory": "",
+    "path": "hardware/hacking-the-xbox-huang.pdf",
+    "size": "17.8 MB",
+    "bytes": 18625251
+  },
+  {
+    "title": "Hw A Survey On Acoustic Side Channel Attacks On Keyboards 2309.11012",
+    "category": "hardware",
+    "subcategory": "",
+    "path": "hardware/hw-a-survey-on-acoustic-side-channel-attacks-on-keyboards-2309.11012.pdf",
+    "size": "6.7 MB",
+    "bytes": 7030302
+  },
+  {
+    "title": "Hw Embedded Systems Security 1610.00632",
+    "category": "hardware",
+    "subcategory": "",
+    "path": "hardware/hw-embedded-systems-security-1610.00632.pdf",
+    "size": "689.0 KB",
+    "bytes": 705568
+  },
+  {
+    "title": "Hw Evolutionary Large Language Models For Hardware Security A C 2404.16651",
+    "category": "hardware",
+    "subcategory": "",
+    "path": "hardware/hw-evolutionary-large-language-models-for-hardware-security-a-c-2404.16651.pdf",
+    "size": "609.9 KB",
+    "bytes": 624516
+  },
+  {
+    "title": "Hw Secured A Secure Dual Core Embedded Processor 1511.01946",
+    "category": "hardware",
+    "subcategory": "",
+    "path": "hardware/hw-secured-a-secure-dual-core-embedded-processor-1511.01946.pdf",
+    "size": "276.0 KB",
+    "bytes": 282582
+  },
+  {
+    "title": "Hw Side Channel Aware Fuzzing 1908.05012",
+    "category": "hardware",
+    "subcategory": "",
+    "path": "hardware/hw-side-channel-aware-fuzzing-1908.05012.pdf",
+    "size": "1.0 MB",
+    "bytes": 1085898
+  },
+  {
+    "title": "Hw Side Channel Oscilloscope 1103.1824",
+    "category": "hardware",
+    "subcategory": "",
+    "path": "hardware/hw-side-channel-oscilloscope-1103.1824.pdf",
+    "size": "247.6 KB",
+    "bytes": 253504
+  },
+  {
+    "title": "Hw The Secure Machine Efficient Secure Execution On Untrusted P 1803.03951",
+    "category": "hardware",
+    "subcategory": "",
+    "path": "hardware/hw-the-secure-machine-efficient-secure-execution-on-untrusted-p-1803.03951.pdf",
+    "size": "1.4 MB",
+    "bytes": 1488097
+  },
+  {
+    "title": "Hw Validation Of Hardware Security And Trust A Survey 1801.00649",
+    "category": "hardware",
+    "subcategory": "",
+    "path": "hardware/hw-validation-of-hardware-security-and-trust-a-survey-1801.00649.pdf",
+    "size": "1017.9 KB",
+    "bytes": 1042291
+  },
+  {
+    "title": "Platypus Power Side Channel",
+    "category": "hardware",
+    "subcategory": "",
+    "path": "hardware/platypus-power-side-channel.pdf",
+    "size": "556.5 KB",
+    "bytes": 569887
+  },
+  {
+    "title": "Plundervolt Fault Injection",
+    "category": "hardware",
+    "subcategory": "",
+    "path": "hardware/plundervolt-fault-injection.pdf",
+    "size": "577.3 KB",
+    "bytes": 591177
+  },
+  {
+    "title": "Rowhammer Flipping Bits",
+    "category": "hardware",
+    "subcategory": "",
+    "path": "hardware/rowhammer-flipping-bits.pdf",
+    "size": "827.9 KB",
+    "bytes": 847782
+  },
+  {
+    "title": "Advanced Bash Scripting Guide",
+    "category": "linux",
+    "subcategory": "",
+    "path": "linux/advanced-bash-scripting-guide.pdf",
+    "size": "2.6 MB",
+    "bytes": 2741648
+  },
+  {
+    "title": "Bash Reference Manual",
+    "category": "linux",
+    "subcategory": "",
+    "path": "linux/bash-reference-manual.pdf",
+    "size": "835.7 KB",
+    "bytes": 855783
+  },
+  {
+    "title": "Gnu Coreutils Manual",
+    "category": "linux",
+    "subcategory": "",
+    "path": "linux/gnu-coreutils-manual.pdf",
+    "size": "1.1 MB",
+    "bytes": 1196024
+  },
+  {
+    "title": "Gnu Make Manual",
+    "category": "linux",
+    "subcategory": "",
+    "path": "linux/gnu-make-manual.pdf",
+    "size": "929.9 KB",
+    "bytes": 952174
+  },
+  {
+    "title": "Lfs Book 12.4",
+    "category": "linux",
+    "subcategory": "",
+    "path": "linux/LFS-BOOK-12.4.pdf",
+    "size": "2.1 MB",
+    "bytes": 2167275
+  },
+  {
+    "title": "Linux Device Drivers 3E",
+    "category": "linux",
+    "subcategory": "",
+    "path": "linux/linux-device-drivers-3e.pdf",
+    "size": "11.2 MB",
+    "bytes": 11713437
+  },
+  {
+    "title": "Linux Kernel Module Programming Guide",
+    "category": "linux",
+    "subcategory": "",
+    "path": "linux/linux-kernel-module-programming-guide.pdf",
+    "size": "538.6 KB",
+    "bytes": 551522
+  },
+  {
+    "title": "The Linux Command Line Shotts",
+    "category": "linux",
+    "subcategory": "",
+    "path": "linux/the-linux-command-line-shotts.pdf",
+    "size": "6.2 MB",
+    "bytes": 6519800
+  },
+  {
+    "title": "Understanding Linux Virtual Memory Manager",
+    "category": "linux",
+    "subcategory": "",
+    "path": "linux/understanding-linux-virtual-memory-manager.pdf",
+    "size": "1.8 MB",
+    "bytes": 1878796
+  },
+  {
+    "title": "Malware A Survey Of Malware Detection Using Deep Learning 2407.19153",
+    "category": "malware-analysis",
+    "subcategory": "",
+    "path": "malware-analysis/malware-a-survey-of-malware-detection-using-deep-learning-2407.19153.pdf",
+    "size": "4.6 MB",
+    "bytes": 4791974
+  },
+  {
+    "title": "Malware A Survey On Adversarial Attacks For Malware Analysis 2111.08223",
+    "category": "malware-analysis",
+    "subcategory": "",
+    "path": "malware-analysis/malware-a-survey-on-adversarial-attacks-for-malware-analysis-2111.08223.pdf",
+    "size": "4.5 MB",
+    "bytes": 4733214
+  },
+  {
+    "title": "Malware A Survey On Hardware Based Malware Detection Approaches 2303.12525",
+    "category": "malware-analysis",
+    "subcategory": "",
+    "path": "malware-analysis/malware-a-survey-on-hardware-based-malware-detection-approaches-2303.12525.pdf",
+    "size": "944.0 KB",
+    "bytes": 966662
+  },
+  {
+    "title": "Malware A Survey On Malware Detection With Graph Representation Lear 2303.16004",
+    "category": "malware-analysis",
+    "subcategory": "",
+    "path": "malware-analysis/malware-a-survey-on-malware-detection-with-graph-representation-lear-2303.16004.pdf",
+    "size": "1.6 MB",
+    "bytes": 1726865
+  },
+  {
+    "title": "Malware A Survey On Ransomware Evolution Taxonomy And Defense Soluti 2102.06249",
+    "category": "malware-analysis",
+    "subcategory": "",
+    "path": "malware-analysis/malware-a-survey-on-ransomware-evolution-taxonomy-and-defense-soluti-2102.06249.pdf",
+    "size": "1.2 MB",
+    "bytes": 1249534
+  },
+  {
+    "title": "Malware Cryptographic Ransomware Encryption Detection Survey 2306.12008",
+    "category": "malware-analysis",
+    "subcategory": "",
+    "path": "malware-analysis/malware-cryptographic-ransomware-encryption-detection-survey-2306.12008.pdf",
+    "size": "1.4 MB",
+    "bytes": 1449941
+  },
+  {
+    "title": "Malware History Of Malware 1302.5392",
+    "category": "malware-analysis",
+    "subcategory": "",
+    "path": "malware-analysis/malware-history-of-malware-1302.5392.pdf",
+    "size": "283.7 KB",
+    "bytes": 290545
+  },
+  {
+    "title": "Malware Malware Dynamic Analysis Evasion Techniques A Survey 1811.01190",
+    "category": "malware-analysis",
+    "subcategory": "",
+    "path": "malware-analysis/malware-malware-dynamic-analysis-evasion-techniques-a-survey-1811.01190.pdf",
+    "size": "636.5 KB",
+    "bytes": 651774
+  },
+  {
+    "title": "Malware Malware On The Brain Illuminating Malware Byte Codes With Im 2108.04314",
+    "category": "malware-analysis",
+    "subcategory": "",
+    "path": "malware-analysis/malware-malware-on-the-brain-illuminating-malware-byte-codes-with-im-2108.04314.pdf",
+    "size": "4.9 MB",
+    "bytes": 5179784
+  },
+  {
+    "title": "Malware Malwaredna Simultaneous Classification Of Malware Malware Fa 2309.01350",
+    "category": "malware-analysis",
+    "subcategory": "",
+    "path": "malware-analysis/malware-malwaredna-simultaneous-classification-of-malware-malware-fa-2309.01350.pdf",
+    "size": "1.5 MB",
+    "bytes": 1569507
+  },
+  {
+    "title": "Malware Survey Of Machine Learning Techniques For Malware Analysis 1710.08189",
+    "category": "malware-analysis",
+    "subcategory": "",
+    "path": "malware-analysis/malware-survey-of-machine-learning-techniques-for-malware-analysis-1710.08189.pdf",
+    "size": "777.6 KB",
+    "bytes": 796230
+  },
+  {
+    "title": "Nist Sp800 83 Malware Incident Prevention",
+    "category": "malware-analysis",
+    "subcategory": "",
+    "path": "malware-analysis/nist-sp800-83-malware-incident-prevention.pdf",
+    "size": "2.1 MB",
+    "bytes": 2253648
+  },
+  {
+    "title": "Bayesian Data Analysis 3E",
+    "category": "math",
+    "subcategory": "",
+    "path": "math/bayesian-data-analysis-3e.pdf",
+    "size": "53.3 MB",
+    "bytes": 55911785
+  },
+  {
+    "title": "Discrete Mathematics Open Introduction",
+    "category": "math",
+    "subcategory": "",
+    "path": "math/discrete-mathematics-open-introduction.pdf",
+    "size": "1.9 MB",
+    "bytes": 2011484
+  },
+  {
+    "title": "Introduction To Probability Grinstead Snell",
+    "category": "math",
+    "subcategory": "",
+    "path": "math/introduction-to-probability-grinstead-snell.pdf",
+    "size": "2.9 MB",
+    "bytes": 2993135
+  },
+  {
+    "title": "Linear Algebra Done Right 4E Axler",
+    "category": "math",
+    "subcategory": "",
+    "path": "math/linear-algebra-done-right-4e-axler.pdf",
+    "size": "2.7 MB",
+    "bytes": 2795302
+  },
+  {
+    "title": "Math Combining Non Probability And Probability Survey Samples Thr 1812.10694",
+    "category": "math",
+    "subcategory": "",
+    "path": "math/math-combining-non-probability-and-probability-survey-samples-thr-1812.10694.pdf",
+    "size": "242.7 KB",
+    "bytes": 248499
+  },
+  {
+    "title": "Math Computer Assisted Graph Theory A Survey 2508.20825",
+    "category": "math",
+    "subcategory": "",
+    "path": "math/math-computer-assisted-graph-theory-a-survey-2508.20825.pdf",
+    "size": "820.2 KB",
+    "bytes": 839917
+  },
+  {
+    "title": "Math Eigenvectors From Eigenvalues A Survey Of A Basic Identity I 1908.03795",
+    "category": "math",
+    "subcategory": "",
+    "path": "math/math-eigenvectors-from-eigenvalues-a-survey-of-a-basic-identity-i-1908.03795.pdf",
+    "size": "1.1 MB",
+    "bytes": 1182959
+  },
+  {
+    "title": "Math Statistics In Survey Sampling 2401.07625",
+    "category": "math",
+    "subcategory": "",
+    "path": "math/math-statistics-in-survey-sampling-2401.07625.pdf",
+    "size": "1.1 MB",
+    "bytes": 1201848
+  },
+  {
+    "title": "Mathematics For Computer Science Mit",
+    "category": "math",
+    "subcategory": "",
+    "path": "math/mathematics-for-computer-science-mit.pdf",
+    "size": "12.7 MB",
+    "bytes": 13269308
+  },
+  {
+    "title": "Think Bayes",
+    "category": "math",
+    "subcategory": "",
+    "path": "math/think-bayes.pdf",
+    "size": "2.4 MB",
+    "bytes": 2546224
+  },
+  {
+    "title": "Think Stats",
+    "category": "math",
+    "subcategory": "",
+    "path": "math/think-stats.pdf",
+    "size": "2.0 MB",
+    "bytes": 2088824
+  },
+  {
+    "title": "Beejs Guide Network Programming",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/beejs-guide-network-programming.pdf",
+    "size": "638.7 KB",
+    "bytes": 653985
+  },
+  {
+    "title": "Introduction To Computer Networks Dordal",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/introduction-to-computer-networks-dordal.pdf",
+    "size": "7.2 MB",
+    "bytes": 7540229
+  },
+  {
+    "title": "Linux Network Administrators Guide",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/linux-network-administrators-guide.pdf",
+    "size": "1.5 MB",
+    "bytes": 1604859
+  },
+  {
+    "title": "Net A Survey Of Agent Interoperability Protocols Model Context P 2505.02279",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/net-a-survey-of-agent-interoperability-protocols-model-context-p-2505.02279.pdf",
+    "size": "5.0 MB",
+    "bytes": 5196118
+  },
+  {
+    "title": "Net A Survey Of Network Protocol Fuzzing Model Techniques And Di 2402.17394",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/net-a-survey-of-network-protocol-fuzzing-model-techniques-and-di-2402.17394.pdf",
+    "size": "1.3 MB",
+    "bytes": 1350986
+  },
+  {
+    "title": "Net A Survey Of P2P Network Security 1504.01358",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/net-a-survey-of-p2p-network-security-1504.01358.pdf",
+    "size": "526.3 KB",
+    "bytes": 538934
+  },
+  {
+    "title": "Net A Survey Of Protocol Fuzzing 2401.01568",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/net-a-survey-of-protocol-fuzzing-2401.01568.pdf",
+    "size": "1.1 MB",
+    "bytes": 1161460
+  },
+  {
+    "title": "Net A Survey On Wireless Sensor Network Security 1011.1529",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/net-a-survey-on-wireless-sensor-network-security-1011.1529.pdf",
+    "size": "476.0 KB",
+    "bytes": 487446
+  },
+  {
+    "title": "Net Computer And Network Security 2007.16147",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/net-computer-and-network-security-2007.16147.pdf",
+    "size": "24.5 MB",
+    "bytes": 25685138
+  },
+  {
+    "title": "Net Ethernet Topology Discovery A Survey 0907.3095",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/net-ethernet-topology-discovery-a-survey-0907.3095.pdf",
+    "size": "212.6 KB",
+    "bytes": 217710
+  },
+  {
+    "title": "Net Femtocell Networks A Survey 0803.0952",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/net-femtocell-networks-a-survey-0803.0952.pdf",
+    "size": "768.0 KB",
+    "bytes": 786470
+  },
+  {
+    "title": "Net Human Centred Home Network Security 2203.14109",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/net-human-centred-home-network-security-2203.14109.pdf",
+    "size": "471.0 KB",
+    "bytes": 482307
+  },
+  {
+    "title": "Net Network Security Roadmap 2211.05278",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/net-network-security-roadmap-2211.05278.pdf",
+    "size": "715.1 KB",
+    "bytes": 732261
+  },
+  {
+    "title": "Rfc 1035 Dns",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/rfc-1035-dns.pdf",
+    "size": "456.1 KB",
+    "bytes": 467008
+  },
+  {
+    "title": "Rfc 1918 Private Addresses",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/rfc-1918-private-addresses.pdf",
+    "size": "95.9 KB",
+    "bytes": 98244
+  },
+  {
+    "title": "Rfc 2616 Http11",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/rfc-2616-http11.pdf",
+    "size": "1.5 MB",
+    "bytes": 1545417
+  },
+  {
+    "title": "Rfc 7540 Http2",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/rfc-7540-http2.pdf",
+    "size": "758.4 KB",
+    "bytes": 776597
+  },
+  {
+    "title": "Rfc 768 Udp",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/rfc-768-udp.pdf",
+    "size": "39.5 KB",
+    "bytes": 40406
+  },
+  {
+    "title": "Rfc 791 Ip",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/rfc-791-ip.pdf",
+    "size": "382.5 KB",
+    "bytes": 391645
+  },
+  {
+    "title": "Rfc 792 Icmp",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/rfc-792-icmp.pdf",
+    "size": "133.5 KB",
+    "bytes": 136663
+  },
+  {
+    "title": "Rfc 793 Tcp",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/rfc-793-tcp.pdf",
+    "size": "687.4 KB",
+    "bytes": 703867
+  },
+  {
+    "title": "Rfc 826 Arp",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/rfc-826-arp.pdf",
+    "size": "103.4 KB",
+    "bytes": 105833
+  },
+  {
+    "title": "Rfc 8446 Tls13",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/rfc-8446-tls13.pdf",
+    "size": "1.2 MB",
+    "bytes": 1300488
+  },
+  {
+    "title": "Rfc 9110 Http Semantics",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/rfc-9110-http-semantics.pdf",
+    "size": "1.8 MB",
+    "bytes": 1917633
+  },
+  {
+    "title": "Rfc 9293 Tcp",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/rfc-9293-tcp.pdf",
+    "size": "928.2 KB",
+    "bytes": 950525
+  },
+  {
+    "title": "Tcp Ip Tutorial Technical Overview Ibm",
+    "category": "networking",
+    "subcategory": "",
+    "path": "networking/tcp-ip-tutorial-technical-overview-ibm.pdf",
+    "size": "8.1 MB",
+    "bytes": 8474594
+  },
+  {
+    "title": "Amazon Dynamo 2007",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/amazon-dynamo-2007.pdf",
+    "size": "879.4 KB",
+    "bytes": 900468
+  },
+  {
+    "title": "Bigtable 2006",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/bigtable-2006.pdf",
+    "size": "216.0 KB",
+    "bytes": 221214
+  },
+  {
+    "title": "Bitcoin Whitepaper",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/bitcoin-whitepaper.pdf",
+    "size": "180.0 KB",
+    "bytes": 184292
+  },
+  {
+    "title": "Cyber Kill Chain Lockheed Martin",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/cyber-kill-chain-lockheed-martin.pdf",
+    "size": "299.2 KB",
+    "bytes": 306409
+  },
+  {
+    "title": "Diamond Model Intrusion Analysis",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/diamond-model-intrusion-analysis.pdf",
+    "size": "1.8 MB",
+    "bytes": 1920651
+  },
+  {
+    "title": "End To End Arguments",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/end-to-end-arguments.pdf",
+    "size": "36.9 KB",
+    "bytes": 37816
+  },
+  {
+    "title": "Exploiting Format String Vulnerabilities",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/exploiting-format-string-vulnerabilities.pdf",
+    "size": "228.9 KB",
+    "bytes": 234388
+  },
+  {
+    "title": "Google Chubby 2006",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/google-chubby-2006.pdf",
+    "size": "114.9 KB",
+    "bytes": 117687
+  },
+  {
+    "title": "Google File System 2003",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/google-file-system-2003.pdf",
+    "size": "269.5 KB",
+    "bytes": 275941
+  },
+  {
+    "title": "Google Spanner 2012",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/google-spanner-2012.pdf",
+    "size": "436.2 KB",
+    "bytes": 446673
+  },
+  {
+    "title": "Mapreduce 2004",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/mapreduce-2004.pdf",
+    "size": "186.2 KB",
+    "bytes": 190711
+  },
+  {
+    "title": "Meltdown",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/meltdown.pdf",
+    "size": "257.1 KB",
+    "bytes": 263245
+  },
+  {
+    "title": "Paper Survey Of Consensus Protocols 1810.03357",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/paper-survey-of-consensus-protocols-1810.03357.pdf",
+    "size": "296.2 KB",
+    "bytes": 303334
+  },
+  {
+    "title": "Paper Survey Of Parallel A In Rust 2105.03573",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/paper-survey-of-parallel-a-in-rust-2105.03573.pdf",
+    "size": "150.8 KB",
+    "bytes": 154444
+  },
+  {
+    "title": "Paxos Made Simple",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/paxos-made-simple.pdf",
+    "size": "92.8 KB",
+    "bytes": 95019
+  },
+  {
+    "title": "Raft Consensus",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/raft-consensus.pdf",
+    "size": "554.2 KB",
+    "bytes": 567533
+  },
+  {
+    "title": "Reflections On Trusting Trust",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/reflections-on-trusting-trust.pdf",
+    "size": "219.8 KB",
+    "bytes": 225044
+  },
+  {
+    "title": "Return Oriented Programming Shacham",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/return-oriented-programming-shacham.pdf",
+    "size": "616.3 KB",
+    "bytes": 631048
+  },
+  {
+    "title": "Security Problems Tcp Ip Bellovin",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/security-problems-tcp-ip-bellovin.pdf",
+    "size": "179.4 KB",
+    "bytes": 183727
+  },
+  {
+    "title": "Smashing The Stack For Fun And Profit Aleph One",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/smashing-the-stack-for-fun-and-profit-aleph-one.pdf",
+    "size": "399.0 KB",
+    "bytes": 408599
+  },
+  {
+    "title": "Spectre",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/spectre.pdf",
+    "size": "294.0 KB",
+    "bytes": 301067
+  },
+  {
+    "title": "Time Clocks Ordering Events",
+    "category": "papers",
+    "subcategory": "",
+    "path": "papers/time-clocks-ordering-events.pdf",
+    "size": "834.5 KB",
+    "bytes": 854562
+  },
+  {
+    "title": "Nist Sp800 115 Technical Guide Security Testing",
+    "category": "pentesting",
+    "subcategory": "",
+    "path": "pentesting/nist-sp800-115-technical-guide-security-testing.pdf",
+    "size": "531.3 KB",
+    "bytes": 544047
+  },
+  {
+    "title": "Nist Sp800 61 Incident Handling",
+    "category": "pentesting",
+    "subcategory": "",
+    "path": "pentesting/nist-sp800-61-incident-handling.pdf",
+    "size": "1.7 MB",
+    "bytes": 1744473
+  },
+  {
+    "title": "Pentest A Survey Of Llm Driven Penetration Testing Taxonomy Co Evolu 2607.02605",
+    "category": "pentesting",
+    "subcategory": "",
+    "path": "pentesting/pentest-a-survey-of-llm-driven-penetration-testing-taxonomy-co-evolu-2607.02605.pdf",
+    "size": "2.3 MB",
+    "bytes": 2387863
+  },
+  {
+    "title": "Pentest Cloud Penetration Testing 1301.1912",
+    "category": "pentesting",
+    "subcategory": "",
+    "path": "pentesting/pentest-cloud-penetration-testing-1301.1912.pdf",
+    "size": "655.3 KB",
+    "bytes": 671024
+  },
+  {
+    "title": "Pentest Penetration Testing And Legacy Systems 2402.10217",
+    "category": "pentesting",
+    "subcategory": "",
+    "path": "pentesting/pentest-penetration-testing-and-legacy-systems-2402.10217.pdf",
+    "size": "474.0 KB",
+    "bytes": 485397
+  },
+  {
+    "title": "Pentest Penetration Testing Pomdp Solving 1306.4714",
+    "category": "pentesting",
+    "subcategory": "",
+    "path": "pentesting/pentest-penetration-testing-pomdp-solving-1306.4714.pdf",
+    "size": "305.0 KB",
+    "bytes": 312295
+  },
+  {
+    "title": "Pentest Red Teaming Ai Red Teaming 2507.05538",
+    "category": "pentesting",
+    "subcategory": "",
+    "path": "pentesting/pentest-red-teaming-ai-red-teaming-2507.05538.pdf",
+    "size": "495.2 KB",
+    "bytes": 507038
+  },
+  {
+    "title": "Pentest Red Teaming The Agentic Red Team 2606.24496",
+    "category": "pentesting",
+    "subcategory": "",
+    "path": "pentesting/pentest-red-teaming-the-agentic-red-team-2606.24496.pdf",
+    "size": "307.3 KB",
+    "bytes": 314718
+  },
+  {
+    "title": "Agner Optimizing Cpp",
+    "category": "programming",
+    "subcategory": "assembly",
+    "path": "programming/assembly/agner-optimizing-cpp.pdf",
+    "size": "1.2 MB",
+    "bytes": 1289722
+  },
+  {
+    "title": "Assembly Language For X86 Processors 6E",
+    "category": "programming",
+    "subcategory": "assembly",
+    "path": "programming/assembly/assembly-language-for-x86-processors-6e.pdf",
+    "size": "1.8 MB",
+    "bytes": 1913918
+  },
+  {
+    "title": "Beejs Guide To C",
+    "category": "programming",
+    "subcategory": "c",
+    "path": "programming/c/beejs-guide-to-c.pdf",
+    "size": "1.4 MB",
+    "bytes": 1482775
+  },
+  {
+    "title": "Eloquent Javascript",
+    "category": "programming",
+    "subcategory": "",
+    "path": "programming/eloquent-javascript.pdf",
+    "size": "1.9 MB",
+    "bytes": 1994526
+  },
+  {
+    "title": "Gnu As Manual",
+    "category": "programming",
+    "subcategory": "assembly",
+    "path": "programming/assembly/gnu-as-manual.pdf",
+    "size": "1.4 MB",
+    "bytes": 1475621
+  },
+  {
+    "title": "Intel Sdm Volume 1",
+    "category": "programming",
+    "subcategory": "assembly",
+    "path": "programming/assembly/intel-sdm-volume-1.pdf",
+    "size": "3.5 MB",
+    "bytes": 3656572
+  },
+  {
+    "title": "Java Java Java",
+    "category": "programming",
+    "subcategory": "",
+    "path": "programming/java-java-java.pdf",
+    "size": "5.6 MB",
+    "bytes": 5885059
+  },
+  {
+    "title": "Modern C",
+    "category": "programming",
+    "subcategory": "c",
+    "path": "programming/c/modern-c.pdf",
+    "size": "3.7 MB",
+    "bytes": 3929515
+  },
+  {
+    "title": "Pc Assembly Language Carter",
+    "category": "programming",
+    "subcategory": "assembly",
+    "path": "programming/assembly/pc-assembly-language-carter.pdf",
+    "size": "734.9 KB",
+    "bytes": 752572
+  },
+  {
+    "title": "Prog A Survey On Parallelism And Determinism 2210.15202",
+    "category": "programming",
+    "subcategory": "",
+    "path": "programming/prog-a-survey-on-parallelism-and-determinism-2210.15202.pdf",
+    "size": "393.6 KB",
+    "bytes": 403057
+  },
+  {
+    "title": "Programming From The Ground Up",
+    "category": "programming",
+    "subcategory": "assembly",
+    "path": "programming/assembly/programming-from-the-ground-up.pdf",
+    "size": "1.3 MB",
+    "bytes": 1383853
+  },
+  {
+    "title": "Python For Everybody",
+    "category": "programming",
+    "subcategory": "",
+    "path": "programming/python-for-everybody.pdf",
+    "size": "2.3 MB",
+    "bytes": 2372461
+  },
+  {
+    "title": "Rust By Example",
+    "category": "programming",
+    "subcategory": "",
+    "path": "programming/rust-by-example.pdf",
+    "size": "3.2 MB",
+    "bytes": 3350938
+  },
+  {
+    "title": "Rust Programming Language",
+    "category": "programming",
+    "subcategory": "",
+    "path": "programming/rust-programming-language.pdf",
+    "size": "8.3 MB",
+    "bytes": 8687828
+  },
+  {
+    "title": "Rustonomicon",
+    "category": "programming",
+    "subcategory": "",
+    "path": "programming/rustonomicon.pdf",
+    "size": "2.0 MB",
+    "bytes": 2130820
+  },
+  {
+    "title": "Think C Plus Plus Downey",
+    "category": "programming",
+    "subcategory": "c",
+    "path": "programming/c/think-c-plus-plus-downey.pdf",
+    "size": "812.9 KB",
+    "bytes": 832359
+  },
+  {
+    "title": "Think Java",
+    "category": "programming",
+    "subcategory": "",
+    "path": "programming/think-java.pdf",
+    "size": "1.5 MB",
+    "bytes": 1551439
+  },
+  {
+    "title": "Think Python 2E Downey",
+    "category": "programming",
+    "subcategory": "",
+    "path": "programming/think-python-2e-downey.pdf",
+    "size": "886.4 KB",
+    "bytes": 907689
+  },
+  {
+    "title": "Dwarf Debugging Standard V5",
+    "category": "reversing",
+    "subcategory": "",
+    "path": "reversing/dwarf-debugging-standard-v5.pdf",
+    "size": "3.5 MB",
+    "bytes": 3662602
+  },
+  {
+    "title": "Elf Format Specification",
+    "category": "reversing",
+    "subcategory": "",
+    "path": "reversing/elf-format-specification.pdf",
+    "size": "337.1 KB",
+    "bytes": 345215
+  },
+  {
+    "title": "Mastering Reverse Engineering Wong",
+    "category": "reversing",
+    "subcategory": "",
+    "path": "reversing/mastering-reverse-engineering-wong.pdf",
+    "size": "14.2 MB",
+    "bytes": 14928819
+  },
+  {
+    "title": "Reverse Engineering For Beginners",
+    "category": "reversing",
+    "subcategory": "",
+    "path": "reversing/reverse-engineering-for-beginners.pdf",
+    "size": "6.7 MB",
+    "bytes": 7034590
+  },
+  {
+    "title": "Reversing A Reverse Engineering Education Needs Analysis Survey 2212.07531",
+    "category": "reversing",
+    "subcategory": "",
+    "path": "reversing/reversing-a-reverse-engineering-education-needs-analysis-survey-2212.07531.pdf",
+    "size": "514.4 KB",
+    "bytes": 526707
+  },
+  {
+    "title": "Reversing A Survey Of Symbolic Execution Techniques 1610.00502",
+    "category": "reversing",
+    "subcategory": "",
+    "path": "reversing/reversing-a-survey-of-symbolic-execution-techniques-1610.00502.pdf",
+    "size": "1.3 MB",
+    "bytes": 1350953
+  },
+  {
+    "title": "Reversing Aim Automatic Interrupt Modeling For Dynamic Firmware Analys 2312.01195",
+    "category": "reversing",
+    "subcategory": "",
+    "path": "reversing/reversing-aim-automatic-interrupt-modeling-for-dynamic-firmware-analys-2312.01195.pdf",
+    "size": "3.1 MB",
+    "bytes": 3206003
+  },
+  {
+    "title": "Reversing Bit Vector Chc Solving For Binary Analysis And Binary Analys 2603.27107",
+    "category": "reversing",
+    "subcategory": "",
+    "path": "reversing/reversing-bit-vector-chc-solving-for-binary-analysis-and-binary-analys-2603.27107.pdf",
+    "size": "722.7 KB",
+    "bytes": 740089
+  },
+  {
+    "title": "Reversing Debugging Static Analysis 1801.04894",
+    "category": "reversing",
+    "subcategory": "",
+    "path": "reversing/reversing-debugging-static-analysis-1801.04894.pdf",
+    "size": "2.7 MB",
+    "bytes": 2796784
+  },
+  {
+    "title": "Reversing Deploying Static Analysis 2202.11861",
+    "category": "reversing",
+    "subcategory": "",
+    "path": "reversing/reversing-deploying-static-analysis-2202.11861.pdf",
+    "size": "151.5 KB",
+    "bytes": 155114
+  },
+  {
+    "title": "Reversing Firmwaredroid Security Analysis Of The Android Firmware Ecos 2112.08520",
+    "category": "reversing",
+    "subcategory": "",
+    "path": "reversing/reversing-firmwaredroid-security-analysis-of-the-android-firmware-ecos-2112.08520.pdf",
+    "size": "3.0 MB",
+    "bytes": 3148547
+  },
+  {
+    "title": "Reversing Implicit Patterns In Llm Based Binary Analysis 2603.19138",
+    "category": "reversing",
+    "subcategory": "",
+    "path": "reversing/reversing-implicit-patterns-in-llm-based-binary-analysis-2603.19138.pdf",
+    "size": "1.0 MB",
+    "bytes": 1057056
+  },
+  {
+    "title": "Reversing Towards Neural Decompilation 1905.08325",
+    "category": "reversing",
+    "subcategory": "",
+    "path": "reversing/reversing-towards-neural-decompilation-1905.08325.pdf",
+    "size": "893.3 KB",
+    "bytes": 914736
+  },
+  {
+    "title": "Apple Platform Security Guide",
+    "category": "security",
+    "subcategory": "",
+    "path": "security/apple-platform-security-guide.pdf",
+    "size": "2.9 MB",
+    "bytes": 3029387
+  },
+  {
+    "title": "Cybok Adversarial Behaviours",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-adversarial-behaviours.pdf",
+    "size": "359.3 KB",
+    "bytes": 367899
+  },
+  {
+    "title": "Cybok Authentication Authorisation Accountability",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-authentication-authorisation-accountability.pdf",
+    "size": "368.6 KB",
+    "bytes": 377476
+  },
+  {
+    "title": "Cybok Cryptography",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-cryptography.pdf",
+    "size": "472.7 KB",
+    "bytes": 484019
+  },
+  {
+    "title": "Cybok Cyber Physical Systems Security",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-cyber-physical-systems-security.pdf",
+    "size": "1.2 MB",
+    "bytes": 1294325
+  },
+  {
+    "title": "Cybok Distributed Systems Security",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-distributed-systems-security.pdf",
+    "size": "359.3 KB",
+    "bytes": 367953
+  },
+  {
+    "title": "Cybok Forensics",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-forensics.pdf",
+    "size": "1.4 MB",
+    "bytes": 1451108
+  },
+  {
+    "title": "Cybok Hardware Security",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-hardware-security.pdf",
+    "size": "286.9 KB",
+    "bytes": 293822
+  },
+  {
+    "title": "Cybok Human Factors",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-human-factors.pdf",
+    "size": "8.3 MB",
+    "bytes": 8661980
+  },
+  {
+    "title": "Cybok Law And Regulation",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-law-and-regulation.pdf",
+    "size": "703.2 KB",
+    "bytes": 720090
+  },
+  {
+    "title": "Cybok Malware And Attack Technologies",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-malware-and-attack-technologies.pdf",
+    "size": "295.8 KB",
+    "bytes": 302931
+  },
+  {
+    "title": "Cybok Network Security",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-network-security.pdf",
+    "size": "837.1 KB",
+    "bytes": 857198
+  },
+  {
+    "title": "Cybok Operating Systems And Virtualisation Security",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-operating-systems-and-virtualisation-security.pdf",
+    "size": "431.3 KB",
+    "bytes": 441646
+  },
+  {
+    "title": "Cybok Physical Layer And Telecommunications Security",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-physical-layer-and-telecommunications-security.pdf",
+    "size": "1.1 MB",
+    "bytes": 1204529
+  },
+  {
+    "title": "Cybok Privacy And Online Rights",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-privacy-and-online-rights.pdf",
+    "size": "377.4 KB",
+    "bytes": 386443
+  },
+  {
+    "title": "Cybok Risk Management And Governance",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-risk-management-and-governance.pdf",
+    "size": "626.4 KB",
+    "bytes": 641471
+  },
+  {
+    "title": "Cybok Secure Software Lifecycle",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-secure-software-lifecycle.pdf",
+    "size": "341.0 KB",
+    "bytes": 349227
+  },
+  {
+    "title": "Cybok Security Operations And Incident Management",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-security-operations-and-incident-management.pdf",
+    "size": "1.4 MB",
+    "bytes": 1453125
+  },
+  {
+    "title": "Cybok Software Security",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-software-security.pdf",
+    "size": "301.5 KB",
+    "bytes": 308754
+  },
+  {
+    "title": "Cybok Web And Mobile Security",
+    "category": "security",
+    "subcategory": "cybok",
+    "path": "security/cybok/cybok-web-and-mobile-security.pdf",
+    "size": "3.4 MB",
+    "bytes": 3520468
+  },
+  {
+    "title": "Nist Sp800 18 System Security Plans",
+    "category": "security",
+    "subcategory": "",
+    "path": "security/nist-sp800-18-system-security-plans.pdf",
+    "size": "366.4 KB",
+    "bytes": 375193
+  },
+  {
+    "title": "Nist Sp800 30 Risk Assessment",
+    "category": "security",
+    "subcategory": "",
+    "path": "security/nist-sp800-30-risk-assessment.pdf",
+    "size": "807.5 KB",
+    "bytes": 826897
+  },
+  {
+    "title": "Nist Sp800 37 Risk Management Framework",
+    "category": "security",
+    "subcategory": "",
+    "path": "security/nist-sp800-37-risk-management-framework.pdf",
+    "size": "2.2 MB",
+    "bytes": 2270327
+  },
+  {
+    "title": "Nist Sp800 39 Risk Management",
+    "category": "security",
+    "subcategory": "",
+    "path": "security/nist-sp800-39-risk-management.pdf",
+    "size": "1.2 MB",
+    "bytes": 1228127
+  },
+  {
+    "title": "Privacy In Pursuit Of Privacy The Value Centered Privacy Assistant 2308.05700",
+    "category": "security",
+    "subcategory": "",
+    "path": "security/privacy-in-pursuit-of-privacy-the-value-centered-privacy-assistant-2308.05700.pdf",
+    "size": "1.7 MB",
+    "bytes": 1780552
+  },
+  {
+    "title": "Privacy The Overview Of Privacy Labels And Their Compatibility With 2303.08213",
+    "category": "security",
+    "subcategory": "",
+    "path": "security/privacy-the-overview-of-privacy-labels-and-their-compatibility-with--2303.08213.pdf",
+    "size": "2.5 MB",
+    "bytes": 2621032
+  },
+  {
+    "title": "Security Engineering 3E Anderson",
+    "category": "security",
+    "subcategory": "",
+    "path": "security/security-engineering-3e-anderson.pdf",
+    "size": "8.7 MB",
+    "bytes": 9149696
+  },
+  {
+    "title": "Beejs Guide Ipc",
+    "category": "systems",
+    "subcategory": "",
+    "path": "systems/beejs-guide-ipc.pdf",
+    "size": "445.6 KB",
+    "bytes": 456328
+  },
+  {
+    "title": "Gdb Manual",
+    "category": "systems",
+    "subcategory": "",
+    "path": "systems/gdb-manual.pdf",
+    "size": "3.1 MB",
+    "bytes": 3211835
+  },
+  {
+    "title": "Introduction To Embedded Systems Lee Seshia",
+    "category": "systems",
+    "subcategory": "",
+    "path": "systems/introduction-to-embedded-systems-lee-seshia.pdf",
+    "size": "26.2 MB",
+    "bytes": 27517484
+  },
+  {
+    "title": "Little Book About Os Development",
+    "category": "systems",
+    "subcategory": "",
+    "path": "systems/little-book-about-os-development.pdf",
+    "size": "487.6 KB",
+    "bytes": 499301
+  },
+  {
+    "title": "Little Book Of Semaphores Downey",
+    "category": "systems",
+    "subcategory": "",
+    "path": "systems/little-book-of-semaphores-downey.pdf",
+    "size": "1.2 MB",
+    "bytes": 1307311
+  },
+  {
+    "title": "Operating Systems Three Easy Pieces",
+    "category": "systems",
+    "subcategory": "",
+    "path": "systems/operating-systems-three-easy-pieces.pdf",
+    "size": "7.2 MB",
+    "bytes": 7498616
+  },
+  {
+    "title": "Sys Expos A Simple Pedagogical Operating System For Undergraduat 2008.03563",
+    "category": "systems",
+    "subcategory": "",
+    "path": "systems/sys-expos-a-simple-pedagogical-operating-system-for-undergraduat-2008.03563.pdf",
+    "size": "266.6 KB",
+    "bytes": 273002
+  },
+  {
+    "title": "Sys Study Of Firecracker Microvm 2005.12821",
+    "category": "systems",
+    "subcategory": "",
+    "path": "systems/sys-study-of-firecracker-microvm-2005.12821.pdf",
+    "size": "194.6 KB",
+    "bytes": 199225
+  },
+  {
+    "title": "Think Os Downey",
+    "category": "systems",
+    "subcategory": "",
+    "path": "systems/think-os-downey.pdf",
+    "size": "359.5 KB",
+    "bytes": 368105
+  },
+  {
+    "title": "What Every Programmer Should Know About Memory",
+    "category": "systems",
+    "subcategory": "",
+    "path": "systems/what-every-programmer-should-know-about-memory.pdf",
+    "size": "912.2 KB",
+    "bytes": 934051
+  },
+  {
+    "title": "Xv6 Book Riscv",
+    "category": "systems",
+    "subcategory": "",
+    "path": "systems/xv6-book-riscv.pdf",
+    "size": "567.9 KB",
+    "bytes": 581565
+  },
+  {
+    "title": "Owasp Asvs 4.0.3",
+    "category": "web-security",
+    "subcategory": "",
+    "path": "web-security/owasp-asvs-4.0.3.pdf",
+    "size": "1.1 MB",
+    "bytes": 1188619
+  },
+  {
+    "title": "Owasp Web Security Testing Guide V4.2",
+    "category": "web-security",
+    "subcategory": "",
+    "path": "web-security/owasp-web-security-testing-guide-v4.2.pdf",
+    "size": "9.7 MB",
+    "bytes": 10175044
+  },
+  {
+    "title": "Web A Holistic Approach To Securing Web Applications 1001.3479",
+    "category": "web-security",
+    "subcategory": "",
+    "path": "web-security/web-a-holistic-approach-to-securing-web-applications-1001.3479.pdf",
+    "size": "857.2 KB",
+    "bytes": 877787
+  },
+  {
+    "title": "Web A Survey Of Web Application Security Tutorials 2603.21556",
+    "category": "web-security",
+    "subcategory": "",
+    "path": "web-security/web-a-survey-of-web-application-security-tutorials-2603.21556.pdf",
+    "size": "1.2 MB",
+    "bytes": 1242210
+  },
+  {
+    "title": "Web Application Hackers Handbook 2E",
+    "category": "web-security",
+    "subcategory": "",
+    "path": "web-security/web-application-hackers-handbook-2e.pdf",
+    "size": "13.5 MB",
+    "bytes": 14171674
+  },
+  {
+    "title": "Web Artemis Toward Accurate Detection Of Server Side Request For 2502.21026",
+    "category": "web-security",
+    "subcategory": "",
+    "path": "web-security/web-artemis-toward-accurate-detection-of-server-side-request-for-2502.21026.pdf",
+    "size": "1.1 MB",
+    "bytes": 1122632
+  },
+  {
+    "title": "Web Consideration Points Detecting Cross Site Scripting 0908.4188",
+    "category": "web-security",
+    "subcategory": "",
+    "path": "web-security/web-consideration-points-detecting-cross-site-scripting-0908.4188.pdf",
+    "size": "135.1 KB",
+    "bytes": 138327
+  },
+  {
+    "title": "Web Framework Of Sql Injection Attack 1207.1542",
+    "category": "web-security",
+    "subcategory": "",
+    "path": "web-security/web-framework-of-sql-injection-attack-1207.1542.pdf",
+    "size": "242.5 KB",
+    "bytes": 248334
+  },
+  {
+    "title": "Web Rethinking Web Application Firewalls 2609.25892",
+    "category": "web-security",
+    "subcategory": "",
+    "path": "web-security/web-rethinking-web-application-firewalls-2609.25892.pdf",
+    "size": "404.7 KB",
+    "bytes": 414373
+  },
+  {
+    "title": "Web Rxte Determination Of The Intermediate Polar Status Of Xss J 0806.0751",
+    "category": "web-security",
+    "subcategory": "",
+    "path": "web-security/web-rxte-determination-of-the-intermediate-polar-status-of-xss-j-0806.0751.pdf",
+    "size": "185.7 KB",
+    "bytes": 190147
+  },
+  {
+    "title": "Web Xss Vulnerabilities In Cloud Application Add Ons 1911.12332",
+    "category": "web-security",
+    "subcategory": "",
+    "path": "web-security/web-xss-vulnerabilities-in-cloud-application-add-ons-1911.12332.pdf",
+    "size": "609.5 KB",
+    "bytes": 624114
+  }
+]
