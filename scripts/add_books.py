@@ -487,6 +487,11 @@ def main() -> int:
     reorganize(dry_run=args.dry_run)
     known_ids = existing_arxiv_ids()
     added: list[tuple[str, dict, Path]] = []
+    total_target = args.categories_per_run * args.per_category
+    paper_budget = max(1, round(total_target * 0.30))  # 70 books / 30 papers
+    papers_added = 0
+    books_added = 0
+    print(f"target {total_target}: about {total_target - paper_budget} books, {paper_budget} papers")
 
     print(f"{day.isoformat()} categories: {', '.join(categories)}")
     for category in categories:
@@ -507,8 +512,9 @@ def main() -> int:
                 print(f"warning: download failed for {filename}: {exc}")
                 ok = False
             if ok:
-                print(f"added {category}/{filename}")
+                print(f"added book {category}/{filename}")
                 added.append((category, {"title": filename, "id": filename, "abs_url": url}, dest))
+                books_added += 1
                 picked += 1
         topic_items = list(topics_for(category).items())
         start = (day.toordinal() * 2 + args.slot) % len(topic_items)
@@ -537,7 +543,14 @@ def main() -> int:
                     if paper["id"] in known_ids:
                         continue
                     filename = f"{slugify(paper['title'])}-{paper['id']}.pdf"
-                    dest = paper_dest(category, paper["id"], filename, topic=topic)
+                    is_book = score >= 7.5 and any(
+                        word in paper["title"].lower()
+                        for word in ("survey", "tutorial", "review", "handbook", "overview")
+                    )
+                    if not is_book and papers_added >= paper_budget:
+                        continue
+                    dest = (book_dest(category, filename, topic=topic) if is_book
+                            else paper_dest(category, paper["id"], filename, topic=topic))
                     if dest.exists():
                         known_ids.add(paper["id"])
                         continue
@@ -553,14 +566,19 @@ def main() -> int:
                         ok = False
                     time.sleep(1)
                     if ok:
-                        print(f"added [{score}/10] {dest.relative_to(ROOT)}")
+                        kind = "book" if is_book else "paper"
+                        print(f"added {kind} [{score}/10] {dest.relative_to(ROOT)}")
                         known_ids.add(paper["id"])
                         added.append((category, paper, dest))
+                        if is_book:
+                            books_added += 1
+                        else:
+                            papers_added += 1
                         picked += 1
         if picked == 0:
             print(f"warning: nothing new found for {category}")
 
-    print(f"done: {len(added)} file(s) added")
+    print(f"done: {len(added)} file(s) added ({books_added} books, {papers_added} papers)")
     return 0
 
 
