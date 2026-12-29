@@ -1,118 +1,252 @@
 "use client";
 
-import { Suspense, useMemo, useState } from "react";
-import { useSearchParams } from "next/navigation";
-import { BASE, bookUrl, fmtSize, prettyCategory, useBooks } from "@/lib/books";
+import { useEffect, useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
 
-function FilesInner() {
-  const params = useSearchParams();
-  const dir = params.get("dir") || "";
-  const { books, status } = useBooks();
-  const [q, setQ] = useState("");
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const RAW = "https://cdn.jsdelivr.net/gh/bishnuneup4ne/books@main";
 
-  const inDir = useMemo(
-    () => books.filter((b) => !dir || b.path.startsWith(dir + "/")),
-    [books, dir]
-  );
-  const subdirs = useMemo(() => {
-    const m = new Map();
-    for (const b of inDir) {
-      const rest = dir ? b.path.slice(dir.length + 1) : b.path;
-      const parts = rest.split("/");
-      if (parts.length > 1) {
-        const name = parts[0];
-        const e = m.get(name) || { name, count: 0, bytes: 0 };
-        e.count += 1;
-        e.bytes += b.bytes || 0;
-        m.set(name, e);
+function escHtml(s) {
+  return String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
+function buildTree(books) {
+  const root = { name: "", type: "dir", path: "", children: [], fileCount: 0, totalBytes: 0 };
+  const dirs = new Map([["", root]]);
+
+  for (const b of books) {
+    const parts = b.path.split("/");
+    let cur = root;
+    let curPath = "";
+    for (let i = 0; i < parts.length - 1; i++) {
+      curPath = curPath ? curPath + "/" + parts[i] : parts[i];
+      if (!dirs.has(curPath)) {
+        const d = { name: parts[i], type: "dir", path: curPath, children: [], fileCount: 0, totalBytes: 0 };
+        dirs.set(curPath, d);
+        cur.children.push(d);
+      }
+      cur = dirs.get(curPath);
+    }
+    cur.children.push({
+      name: b.title,
+      type: "file",
+      path: b.path,
+      bytes: b.bytes || 0,
+      url: `${RAW}/${encodeURI(b.path)}`,
+    });
+  }
+
+  const sortNode = (node) => {
+    node.children.sort((a, b) => {
+      if (a.type !== b.type) return a.type === "dir" ? -1 : 1;
+      return a.name.localeCompare(b.name);
+    });
+    node.children.forEach((c) => { if (c.type === "dir") sortNode(c); });
+  };
+
+  const computeTotals = (node) => {
+    let fileCount = 0;
+    let totalBytes = 0;
+    for (const c of node.children) {
+      if (c.type === "dir") {
+        const t = computeTotals(c);
+        c.fileCount = t.fileCount;
+        c.totalBytes = t.totalBytes;
+        fileCount += t.fileCount;
+        totalBytes += t.totalBytes;
+      } else {
+        fileCount += 1;
+        totalBytes += c.bytes || 0;
       }
     }
-    return [...m.values()].sort((a, b) => a.name.localeCompare(b.name));
-  }, [inDir, dir]);
+    node.fileCount = fileCount;
+    node.totalBytes = totalBytes;
+    return { fileCount, totalBytes };
+  };
 
-  const needle = q.trim().toLowerCase();
-  const results = inDir
-    .filter((b) => !needle || b.title.toLowerCase().includes(needle) || b.path.toLowerCase().includes(needle))
-    .sort((a, b) => a.title.localeCompare(b.title));
-  const totalBytes = inDir.reduce((s, b) => s + (b.bytes || 0), 0);
-  const crumbs = dir ? dir.split("/") : [];
+  sortNode(root);
+  computeTotals(root);
+  return root;
+}
 
-  return (
-    <div>
-      <p className="crumbs">
-        <a href={`${BASE}/`}>Home</a>
-        {crumbs.map((c, i) => (
-          <span key={i}>
-            {" / "}
-            <a href={`${BASE}/files?dir=${encodeURIComponent(crumbs.slice(0, i + 1).join("/"))}`}>
-              {prettyCategory(c)}
-            </a>
-          </span>
-        ))}
-      </p>
-      <h1 className="page-title">{dir ? prettyCategory(crumbs[crumbs.length - 1]) : "Browse files"}</h1>
-      <p className="sub">
-        {status === "ok"
-          ? `${inDir.length} book${inDir.length === 1 ? "" : "s"} · ${fmtSize(totalBytes)}`
-          : "Loading…"}
-      </p>
+function findNode(tree, dir) {
+  if (!dir) return tree;
+  const parts = dir.split("/").filter(Boolean);
+  let cur = tree;
+  for (const p of parts) {
+    const next = cur.children.find((c) => c.type === "dir" && c.name === p);
+    if (!next) return null;
+    cur = next;
+  }
+  return cur;
+}
 
-      <div className="searchbar" style={{ margin: "0 0 26px" }}>
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-          <circle cx="11" cy="11" r="7" />
-          <path d="m21 21-4.3-4.3" />
-        </svg>
-        <input type="search" placeholder="Search in this category…" value={q} onChange={(e) => setQ(e.target.value)} />
-      </div>
+function parentPath(dir) {
+  if (!dir) return "";
+  const parts = dir.split("/").filter(Boolean);
+  parts.pop();
+  return parts.join("/");
+}
 
-      {status === "error" && <p className="empty">Could not load the library. Please refresh.</p>}
-      {status === "ok" && inDir.length === 0 && (
-        <p className="empty">Nothing here yet. <a href={`${BASE}/`}>Back to all books</a></p>
-      )}
+function fmtSize(bytes) {
+  if (!bytes) return "-";
+  const units = ["B", "KB", "MB", "GB"];
+  let v = bytes;
+  let u = 0;
+  while (v >= 1024 && u < units.length - 1) { v /= 1024; u++; }
+  return `${v.toFixed(u === 0 ? 0 : 1)}${units[u]}`;
+}
 
-      {subdirs.length > 0 && !needle && (
-        <>
-          <div className="toolbar"><h2>Folders</h2></div>
-          <div className="cat-grid" style={{ marginBottom: 10 }}>
-            {subdirs.map((d) => (
-              <a key={d.name} className="cat-card" href={`${BASE}/files?dir=${encodeURIComponent(dir ? dir + "/" + d.name : d.name)}`}>
-                <h3>{prettyCategory(d.name)}</h3>
-                <p>{d.count} book{d.count === 1 ? "" : "s"} · {fmtSize(d.bytes)}</p>
-              </a>
-            ))}
-          </div>
-        </>
-      )}
-
-      {status === "ok" && results.length > 0 && (
-        <>
-          <div className="toolbar"><h2>Books ({results.length})</h2></div>
-          <div className="grid">
-            {results.map((b) => (
-              <article className="card" key={b.path}>
-                <span className="tag">{prettyCategory(b.category)}</span>
-                <h3>{b.title}</h3>
-                <div className="meta">PDF · {b.size || fmtSize(b.bytes)}{b.subcategory ? ` · ${b.subcategory}` : ""}</div>
-                <div className="actions">
-                  <a className="btn primary" href={bookUrl(b)} target="_blank" rel="noopener">Read</a>
-                  <a className="btn" href={bookUrl(b)} download>Download</a>
-                </div>
-              </article>
-            ))}
-          </div>
-        </>
-      )}
-      {status === "ok" && inDir.length > 0 && results.length === 0 && (
-        <p className="empty">No books match “{q}”.</p>
-      )}
-    </div>
-  );
+function readParam(name) {
+  if (typeof window === "undefined") return "";
+  return new URLSearchParams(window.location.search).get(name) || "";
 }
 
 export default function Files() {
+  const router = useRouter();
+  const [books, setBooks] = useState([]);
+  const [status, setStatus] = useState("loading");
+  const [dir, setDirState] = useState(() => readParam("dir"));
+  const [q, setQState] = useState(() => readParam("q"));
+
+  useEffect(() => {
+    fetch(`${BASE}/books.json`)
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error("bad"))))
+      .then((data) => { setBooks(data); setStatus("ok"); })
+      .catch(() => setStatus("error"));
+  }, []);
+
+  useEffect(() => {
+    const onPop = () => {
+      setDirState(readParam("dir"));
+      setQState(readParam("q"));
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
+
+  const tree = useMemo(() => buildTree(books), [books]);
+  const node = useMemo(() => findNode(tree, dir), [tree, dir]);
+
+  const parent = parentPath(dir);
+
+  const setQuery = (nextQ) => {
+    setQState(nextQ);
+    const url = new URL(window.location.href);
+    if (nextQ) url.searchParams.set("q", nextQ); else url.searchParams.delete("q");
+    router.replace(url.toString(), { scroll: false });
+  };
+
+  const setDir = (nextDir) => {
+    setDirState(nextDir);
+    setQState("");
+    const url = new URL(window.location.href);
+    if (nextDir) url.searchParams.set("dir", nextDir); else url.searchParams.delete("dir");
+    url.searchParams.delete("q");
+    router.replace(url.toString(), { scroll: false });
+  };
+
+  if (status === "loading") {
+    return <p>loading…</p>;
+  }
+  if (status === "error") {
+    return (
+      <div>
+        <p>failed to load</p>
+        <a href={`${BASE}/files`} onClick={(e) => { e.preventDefault(); router.replace(`${BASE}/files`); }}>
+          try again
+        </a>
+      </div>
+    );
+  }
+  if (!node) {
+    return (
+      <div>
+        <p>not found</p>
+        <a href={`${BASE}/files`} onClick={(e) => { e.preventDefault(); setDir(""); }}>
+          home
+        </a>
+      </div>
+    );
+  }
+
+  let rows = node.children;
+  if (q) rows = rows.filter((r) => r.name.toLowerCase().includes(q.toLowerCase()));
+
   return (
-    <Suspense fallback={<p className="empty">Loading…</p>}>
-      <FilesInner />
-    </Suspense>
+    <div>
+      <h1>Index of {BASE}/files{dir ? `/${dir}` : ""}</h1>
+      <hr />
+      <input
+        type="text"
+        placeholder="search..."
+        value={q}
+        onChange={(e) => setQuery(e.target.value)}
+      />
+      <hr />
+      <table>
+        <tr>
+          <th align="left">Name</th>
+          <th align="left">Type</th>
+          <th align="right">Size</th>
+          <th align="right">Items</th>
+        </tr>
+        {dir && (
+          <tr>
+            <td>
+              <a
+                href={`${BASE}/files?dir=${encodeURIComponent(parent)}${q ? `&q=${encodeURIComponent(q)}` : ""}`}
+                onClick={(e) => { e.preventDefault(); setDir(parent); }}
+              >
+                📁 ../
+              </a>
+            </td>
+            <td>dir</td>
+            <td align="right">-</td>
+            <td align="right">-</td>
+          </tr>
+        )}
+        {rows.map((r) => {
+          const isDir = r.type === "dir";
+          const name = isDir ? `${escHtml(r.name)}/` : escHtml(r.name);
+          const size = isDir ? `${r.fileCount} files` : fmtSize(r.bytes);
+          const link = isDir
+            ? `${BASE}/files?dir=${encodeURIComponent(r.path)}${q ? `&q=${encodeURIComponent(q)}` : ""}`
+            : r.url;
+          return (
+            <tr key={r.path || r.name}>
+              <td>
+                <a
+                  href={link}
+                  target={isDir ? undefined : "_blank"}
+                  rel={isDir ? undefined : "noopener"}
+                  onClick={
+                    isDir
+                      ? (e) => { e.preventDefault(); setDir(r.path); }
+                      : undefined
+                  }
+                >
+                  {isDir ? "📁 " : "📄 "}{name}
+                </a>
+              </td>
+              <td>{isDir ? "dir" : "file"}</td>
+              <td align="right">{isDir ? fmtSize(r.totalBytes) : fmtSize(r.bytes)}</td>
+              <td align="right">{isDir ? r.fileCount : 1}</td>
+            </tr>
+          );
+        })}
+        <tr>
+          <td><b>Total</b></td>
+          <td></td>
+          <td align="right"><b>{fmtSize(node.totalBytes)}</b></td>
+          <td align="right"><b>{node.fileCount}</b></td>
+        </tr>
+      </table>
+      <hr />
+      <p>{node.fileCount} file(s), {fmtSize(node.totalBytes)} total</p>
+    </div>
   );
 }
