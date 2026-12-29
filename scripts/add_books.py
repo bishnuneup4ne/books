@@ -51,7 +51,7 @@ CATEGORIES: dict[str, list[str]] = {
     "edge-computing": ["edge computing survey", "fog computing survey"],
     "embedded-systems": ["embedded systems survey", "real time systems survey"],
     "firmware": ["firmware security survey", "firmware analysis survey"],
-    "game-development": ["game development survey", "procedural content generation survey"],
+    "game-development": ["video games survey", "procedural content generation"],
     "graphics": ["computer graphics survey", "rendering survey"],
     "hardware": ["hardware security survey", "side channel attacks survey"],
     "human-computer-interaction": ["human computer interaction survey", "user experience survey"],
@@ -59,7 +59,7 @@ CATEGORIES: dict[str, list[str]] = {
     "linux": ["linux kernel security", "operating system kernel survey"],
     "malware-analysis": ["malware detection survey", "ransomware survey"],
     "math": ["graph theory survey", "probability theory survey"],
-    "mobile-development": ["mobile application development survey", "android security survey"],
+    "mobile-development": ["mobile applications survey", "android applications survey"],
     "natural-language-processing": ["natural language processing survey", "large language models survey"],
     "networking": ["network security survey", "network protocol fuzzing survey"],
     "papers": ["distributed consensus survey", "classic computer science papers"],
@@ -74,7 +74,7 @@ CATEGORIES: dict[str, list[str]] = {
     "software-engineering": ["software engineering survey", "software testing survey"],
     "systems": ["operating systems survey", "memory management survey"],
     "virtual-reality": ["virtual reality survey", "immersive technology survey"],
-    "web-development": ["web development survey", "web frameworks survey"],
+    "web-development": ["web application development survey", "web technologies survey"],
     "web-security": ["web application security survey", "cross site scripting survey"],
 }
 
@@ -109,19 +109,19 @@ def fetch_candidates(phrase: str, max_results: int = 30) -> list[dict]:
         # all words required, anywhere in the paper.
         loose = " AND ".join(f"all:{word}" for word in phrase.split())
         seen = {paper["id"] for paper in papers}
-        for paper in _arxiv_query(loose, max_results):
+        for paper in _arxiv_query(loose, max_results, sort_by="relevance"):
             if paper["id"] not in seen:
                 papers.append(paper)
     return papers
 
 
-def _arxiv_query(search_query: str, max_results: int) -> list[dict]:
+def _arxiv_query(search_query: str, max_results: int, sort_by: str = "submittedDate") -> list[dict]:
     query = urllib.parse.urlencode(
         {
             "search_query": search_query,
             "start": 0,
             "max_results": max_results,
-            "sortBy": "submittedDate",
+            "sortBy": sort_by,
             "sortOrder": "descending",
         }
     )
