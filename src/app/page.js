@@ -92,6 +92,28 @@ export default function Home() {
           </table>
         </div>
       )}
+      {!q.trim() && (
+        <div>
+          <hr />
+          <h2>All books</h2>
+          <table>
+            <tbody>
+              {books.slice(0, 100).map((b) => (
+                <tr key={b.path}>
+                  <td>
+                    <a href={`${RAW}/${b.path.split("/").map(encodeURIComponent).join("/")}`} target="_blank" rel="noopener">
+                      {b.title}
+                    </a>
+                  </td>
+                  <td>{b.category}</td>
+                  <td align="right">{b.size}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          {books.length > 100 && <p>showing 100 of {books.length} — search or pick a category for the rest</p>}
+        </div>
+      )}
       <hr />
       <p>
         <a href={`${BASE}/upload`}>upload a book</a>

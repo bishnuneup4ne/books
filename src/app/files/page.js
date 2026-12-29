@@ -239,6 +239,26 @@ export default function Files() {
       </table>
       <hr />
       <p>{node.fileCount} file(s), {fmtSize(node.totalBytes)} total</p>
+      <h2>All files here</h2>
+      <table>
+        <tbody>
+          {books
+            .filter((b) => !dir || b.path.startsWith(dir + "/"))
+            .filter((b) => !q || b.title.toLowerCase().includes(q.toLowerCase()) || b.path.toLowerCase().includes(q.toLowerCase()))
+            .map((b) => (
+              <tr key={b.path}>
+                <td>
+                  <a href={`${RAW}/${b.path.split("/").map(encodeURIComponent).join("/")}`} target="_blank" rel="noopener">
+                    {b.title}
+                  </a>
+                  <br />
+                  <small>{b.path}</small>
+                </td>
+                <td align="right">{b.size}</td>
+              </tr>
+            ))}
+        </tbody>
+      </table>
     </div>
   );
 }
