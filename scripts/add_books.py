@@ -82,6 +82,62 @@ ATOM = {"atom": "http://www.w3.org/2005/Atom"}
 
 # Real books first: open-access book PDFs from the authors' own sites.
 # (category, filename, url)
+
+# Extra subtopics per category. Every category grows into many topic
+# folders, each topic folder holds books/ and papers/<year>/ inside
+# it, and new topics/years keep creating deeper folders over time.
+EXTRA_TOPICS: dict[str, list[str]] = {
+    "ai-ml": ["reinforcement learning survey", "generative models survey", "transformer architectures survey"],
+    "ai-security": ["prompt injection survey", "model extraction attacks", "ai red teaming"],
+    "api-security": ["oauth security survey", "graphql security", "api rate limiting"],
+    "augmented-reality": ["spatial computing survey", "ar tracking survey", "wearable displays survey"],
+    "big-data": ["data lakehouse survey", "stream processing survey", "data quality survey"],
+    "bioinformatics": ["genome assembly survey", "protein structure prediction", "single cell analysis survey"],
+    "blockchain": ["zero knowledge proofs survey", "consensus mechanisms survey", "defi security survey"],
+    "blue-team": ["siem survey", "threat hunting survey", "incident response survey"],
+    "cloud-computing": ["kubernetes survey", "service mesh survey", "cloud cost optimization"],
+    "cloud-security": ["cloud misconfiguration survey", "container security survey", "identity access management survey"],
+    "compilers": ["just in time compilation", "program optimization survey", "domain specific languages"],
+    "computer-science": ["automata theory", "computational complexity survey", "type theory survey"],
+    "computer-vision": ["object detection survey", "image segmentation survey", "video understanding survey"],
+    "cryptography": ["homomorphic encryption survey", "lattice cryptography survey", "secure multiparty computation"],
+    "data-science": ["feature engineering survey", "time series forecasting survey", "causal inference survey"],
+    "databases": ["query optimization survey", "distributed databases survey", "graph databases survey"],
+    "devsecops": ["sbom survey", "ci cd security", "secrets management survey"],
+    "digital-forensics": ["mobile forensics survey", "network forensics survey", "cloud forensics survey"],
+    "distributed-systems": ["raft consensus", "distributed storage survey", "edge caching survey"],
+    "edge-computing": ["edge inference survey", "fog computing survey", "edge orchestration"],
+    "embedded-systems": ["rtos survey", "embedded linux", "low power design survey"],
+    "firmware": ["uefi security", "bootloader security", "iot firmware analysis"],
+    "game-development": ["game ai survey", "physics engines survey", "multiplayer networking games"],
+    "graphics": ["ray tracing survey", "neural rendering survey", "shader programming"],
+    "hardware": ["risc v survey", "fpga design survey", "microarchitecture security"],
+    "human-computer-interaction": ["accessibility technology survey", "brain computer interface survey", "tangible interfaces"],
+    "internet-of-things": ["iot protocols survey", "smart home security", "industrial iot survey"],
+    "linux": ["linux networking stack", "ebpf survey", "linux scheduler"],
+    "malware-analysis": ["ransomware analysis", "malware sandboxing survey", "command and control detection"],
+    "math": ["linear algebra applications", "numerical methods survey", "information theory"],
+    "mobile-development": ["flutter survey", "mobile ui design", "app performance optimization"],
+    "natural-language-processing": ["machine translation survey", "text summarization survey", "speech recognition survey"],
+    "networking": ["bgp security survey", "dns security survey", "software defined networking"],
+    "papers": ["operating systems classic papers", "networking classic papers", "programming languages classic papers"],
+    "pentesting": ["active directory attacks", "privilege escalation survey", "web shell detection"],
+    "privacy": ["federated learning privacy", "anonymous communication survey", "data anonymization survey"],
+    "programming": ["rust programming survey", "functional programming survey", "concurrent programming survey"],
+    "quantum-computing": ["quantum error correction survey", "quantum cryptography survey", "variational quantum algorithms"],
+    "reversing": ["decompilation survey", "binary instrumentation", "anti debugging techniques"],
+    "robotics": ["slam survey", "robot manipulation survey", "autonomous vehicles survey"],
+    "security": ["zero trust architecture survey", "ransomware defense survey", "security operations survey"],
+    "site-reliability": ["observability survey", "chaos engineering survey", "incident management"],
+    "software-engineering": ["code review survey", "technical debt survey", "microservices survey"],
+    "systems": ["virtualization survey", "file systems survey", "memory hierarchy survey"],
+    "virtual-reality": ["vr interaction survey", "metaverse survey", "haptics survey"],
+    "web-development": ["frontend frameworks survey", "web performance survey", "progressive web apps"],
+    "web-security": ["sql injection survey", "csrf protection", "browser security survey"],
+}
+for _cat, _topics in EXTRA_TOPICS.items():
+    CATEGORIES.setdefault(_cat, []).extend(_topics)
+
 BOOKS: list[tuple[str, str, str]] = [
     ("ai-ml", "understanding-machine-learning-shalev-shwartz-ben-david.pdf",
      "https://smlbook.org/book/sml-book-draftlatest.pdf"),
@@ -300,9 +356,13 @@ def main() -> int:
                 print(f"added {category}/{filename}")
                 added.append((category, {"title": filename, "id": filename, "abs_url": url}, dest))
                 picked += 1
-        for phrase in CATEGORIES[category]:
+        phrases = CATEGORIES[category]
+        start = (day.toordinal() * 2 + args.slot) % len(phrases)
+        phrases = phrases[start:] + phrases[:start]
+        for phrase in phrases:
             if picked >= args.per_category:
                 break
+            picked_before_topic = picked
             try:
                 candidates = fetch_candidates(phrase)
             except Exception as exc:  # keep the batch going if one query fails
@@ -310,7 +370,7 @@ def main() -> int:
                 continue
             time.sleep(3)  # be polite to the arXiv API
             for paper in candidates:
-                if picked >= args.per_category:
+                if picked >= args.per_category or picked > picked_before_topic:
                     break
                 if paper["id"] in known_ids:
                     continue
