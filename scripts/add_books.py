@@ -350,23 +350,23 @@ def paper_year(arxiv_id: str) -> str:
 
 def paper_dest(category: str, arxiv_id: str, filename: str,
                topic: str | None = None) -> Path:
-    """<category>/<topic>/papers/<file>; general papers sit directly
+    """<category>/<topic>/<file>; general papers sit directly
     in the category folder, no extra folder."""
     if topic:
-        return ROOT / category / topic / "papers" / filename
+        return ROOT / category / topic / filename
     return ROOT / category / filename
 
 
 def book_dest(category: str, filename: str, topic: str | None = None) -> Path:
-    """<category>/<topic>/books/<file>; general books sit directly
+    """<category>/<topic>/<file>; general books sit directly
     in the category folder, no extra folder."""
     if topic:
-        return ROOT / category / topic / "books" / filename
+        return ROOT / category / topic / filename
     return ROOT / category / filename
 
 
 def reorganize(dry_run: bool = False) -> int:
-    """Sort every PDF into <category>/<topic>/books|papers/.
+    """Sort every PDF into <category>/<topic>/ directly (no books/ or papers/ folders anywhere).
 
     Topic is picked by keywords in the filename; anything that does
     not match a topic stays in the category-level books/ or papers/.
@@ -378,7 +378,7 @@ def reorganize(dry_run: bool = False) -> int:
         for path in sorted(top.rglob("*.pdf")):
             kind = "papers" if ARXIV_ID.search(path.name) else "books"
             topic = classify(top.name, path.name)
-            dest = (top / topic / kind / path.name) if topic else (top / path.name)
+            dest = (top / topic / path.name) if topic else (top / path.name)
             if path == dest or dest.exists():
                 continue
             print(f"{'[dry-run] move' if dry_run else 'move'} "

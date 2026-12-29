@@ -41,8 +41,9 @@ def main() -> int:
     sha = subprocess.run(["git", "rev-parse", "HEAD"],
                          capture_output=True, text=True).stdout.strip()
     by_category = Counter(path.split("/")[0] for path in added)
-    books = sum(1 for path in added if "/books/" in path)
-    papers = sum(1 for path in added if "/papers/" in path)
+    import re
+    papers = sum(1 for path in added if re.search(r"\d{4}\.\d{4,5}", path))
+    books = len(added) - papers
     lines = [f"📚 **{len(added)} new books & papers added**",
              f"📖 {books} books · 📄 {papers} papers", ""]
     for category, count in by_category.most_common():
