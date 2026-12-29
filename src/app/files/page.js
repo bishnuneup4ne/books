@@ -178,7 +178,7 @@ export default function Files() {
 
   return (
     <div>
-      <h1>Index of {BASE}/files{dir ? `/${dir}` : ""}</h1>
+      <h1>{dir || "Books"}</h1>
       <hr />
       <input
         type="text"
@@ -190,9 +190,7 @@ export default function Files() {
       <table>
         <tr>
           <th align="left">Name</th>
-          <th align="left">Type</th>
           <th align="right">Size</th>
-          <th align="right">Items</th>
         </tr>
         {dir && (
           <tr>
@@ -204,8 +202,6 @@ export default function Files() {
                 📁 ../
               </a>
             </td>
-            <td>dir</td>
-            <td align="right">-</td>
             <td align="right">-</td>
           </tr>
         )}
@@ -232,17 +228,13 @@ export default function Files() {
                   {isDir ? "📁 " : "📄 "}{name}
                 </a>
               </td>
-              <td>{isDir ? "dir" : "file"}</td>
-              <td align="right">{isDir ? fmtSize(r.totalBytes) : fmtSize(r.bytes)}</td>
-              <td align="right">{isDir ? r.fileCount : 1}</td>
+              <td align="right">{isDir ? `${r.fileCount} files` : fmtSize(r.bytes)}</td>
             </tr>
           );
         })}
         <tr>
           <td><b>Total</b></td>
-          <td></td>
-          <td align="right"><b>{fmtSize(node.totalBytes)}</b></td>
-          <td align="right"><b>{node.fileCount}</b></td>
+          <td align="right"><b>{node.fileCount} files</b></td>
         </tr>
       </table>
       <hr />

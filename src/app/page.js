@@ -3,10 +3,12 @@
 import { useEffect, useMemo, useState } from "react";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const RAW = "https://cdn.jsdelivr.net/gh/bishnuneup4ne/books@main";
 
 export default function Home() {
   const [books, setBooks] = useState([]);
   const [status, setStatus] = useState("loading");
+  const [q, setQ] = useState("");
 
   useEffect(() => {
     fetch(`${BASE}/books.json`)
@@ -15,55 +17,85 @@ export default function Home() {
       .catch(() => setStatus("error"));
   }, []);
 
-  const cats = useMemo(
-    () =>
-      books
-        .map((b) => b.category)
-        .filter((v, i, a) => a.indexOf(v) === i)
-        .sort(),
-    [books]
-  );
-
-  const counts = useMemo(() => {
+  const cats = useMemo(() => {
     const m = {};
     books.forEach((b) => { m[b.category] = (m[b.category] || 0) + 1; });
-    return m;
+    return Object.keys(m).sort().map((name) => ({ name, count: m[name] }));
   }, [books]);
 
-  if (status === "loading") {
-    return <p>loading…</p>;
-  }
-  if (status === "error") {
-    return <p>failed to load</p>;
-  }
+  const results = useMemo(() => {
+    const needle = q.trim().toLowerCase();
+    if (!needle) return [];
+    return books.filter(
+      (b) => b.title.toLowerCase().includes(needle) || b.path.toLowerCase().includes(needle)
+    );
+  }, [books, q]);
+
+  if (status === "loading") return <p>loading…</p>;
+  if (status === "error") return <p>failed to load, please refresh</p>;
 
   return (
     <div>
-      <h1>Index of /</h1>
+      <h1>Books</h1>
+      <p>{books.length} tech books and papers. Pick a category, or search everything.</p>
+      <p>
+        <input
+          type="search"
+          placeholder="search all books…"
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          size="40"
+        />
+      </p>
       <hr />
-      <h2>Available Categories</h2>
-      <table>
-        <tr>
-          <th align="left">Directory</th>
-          <th align="right">Items</th>
-        </tr>
-        {cats.map((c) => (
-          <tr key={c}>
-            <td>
-              <a href={`${BASE}/files?dir=${encodeURIComponent(c)}`}>
-                📁 {c}/
-              </a>
-            </td>
-            <td align="right">{counts[c] || 0}</td>
-          </tr>
-        ))}
-        <tr>
-          <td><b>Total</b></td>
-          <td align="right"><b>{books.length}</b></td>
-        </tr>
-      </table>
+      {q.trim() ? (
+        <div>
+          <h2>{results.length} result{results.length === 1 ? "" : "s"} for “{q.trim()}”</h2>
+          {results.length === 0 ? (
+            <p>nothing found</p>
+          ) : (
+            <table>
+              <tbody>
+                {results.map((b) => (
+                  <tr key={b.path}>
+                    <td>
+                      <a href={`${RAW}/${b.path.split("/").map(encodeURIComponent).join("/")}`} target="_blank" rel="noopener">
+                        {b.title}
+                      </a>
+                    </td>
+                    <td>{b.category}</td>
+                    <td align="right">{b.size}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+        </div>
+      ) : (
+        <div>
+          <h2>Categories</h2>
+          <table>
+            <tbody>
+              {cats.map((c) => (
+                <tr key={c.name}>
+                  <td>
+                    <a href={`${BASE}/files?dir=${encodeURIComponent(c.name)}`}>{c.name}/</a>
+                  </td>
+                  <td align="right">{c.count}</td>
+                </tr>
+              ))}
+              <tr>
+                <td><b>Total</b></td>
+                <td align="right"><b>{books.length}</b></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      )}
       <hr />
-      <p>Directory Index</p>
+      <p>
+        <a href={`${BASE}/upload`}>upload a book</a>
+      </p>
     </div>
   );
 }
