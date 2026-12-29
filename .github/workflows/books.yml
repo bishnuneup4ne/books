@@ -29,7 +29,7 @@ jobs:
         run: |
           HOUR=$(date -u +%H)
           if [ "$HOUR" -lt 12 ]; then SLOT=0; else SLOT=1; fi
-          python3 scripts/add_books.py --categories-per-run 25 --per-category 4 --slot "$SLOT"
+          python3 scripts/add_books.py --categories-per-run 25 --per-category 2 --slot "$SLOT"
 
       - name: Commit books
         run: |
