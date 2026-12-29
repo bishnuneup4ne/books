@@ -79,7 +79,7 @@ export default function Home() {
               {cats.map((c) => (
                 <tr key={c.name}>
                   <td>
-                    <a href={`${BASE}/files?dir=${encodeURIComponent(c.name)}`}>{c.name}/</a>
+                    <a href={`${BASE}/files?dir=${encodeURIComponent(c.name)}`}>📁 {c.name}/</a>
                   </td>
                   <td align="right">{c.count}</td>
                 </tr>
@@ -92,10 +92,6 @@ export default function Home() {
           </table>
         </div>
       )}
-      <hr />
-      <p>
-        <a href={`${BASE}/upload`}>upload a book</a>
-      </p>
     </div>
   );
 }
