@@ -1,13 +1,8 @@
-name: Daily tech books
+name: Books
 
-# Adds a bulk batch of open-access tech books/papers across different
-# category folders, twice a day (~20 per commit). Runs on GitHub, so it
-# keeps going on its own.
 on:
   schedule:
-    # 02:17 UTC = 08:02 in Nepal (UTC+5:45) — morning batch
     - cron: "17 2 * * *"
-    # 14:17 UTC = 20:02 in Nepal — evening batch
     - cron: "17 14 * * *"
   workflow_dispatch:
 
@@ -15,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: daily-tech-books
+  group: books
   cancel-in-progress: false
 
 jobs:
@@ -30,21 +25,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Add bulk batch (10 categories x 2 = ~20 books/papers)
+      - name: Add books
         run: |
           HOUR=$(date -u +%H)
           if [ "$HOUR" -lt 12 ]; then SLOT=0; else SLOT=1; fi
-          echo "UTC hour $HOUR -> slot $SLOT"
           python3 scripts/add_daily_books.py --categories-per-run 10 --per-category 2 --slot "$SLOT"
 
-      - name: Commit new books
+      - name: Commit books
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then
-            echo "Nothing new this run."
+            echo "Nothing new."
           else
-            git commit -m "Add tech books batch $(date -u +%F) $(date -u +%H:%M) UTC"
+            git commit -m "Add books $(date -u +%F)"
             git push
           fi
