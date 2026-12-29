@@ -304,16 +304,77 @@ def parse_atom(xml_bytes: bytes) -> list[dict]:
             if link.get("title") == "pdf" or link.get("type") == "application/pdf":
                 pdf_url = link.get("href", "")
                 break
+        summary = re.sub(
+            r"\s+", " ", entry.findtext("atom:summary", default="", namespaces=ATOM) or ""
+        ).strip()
+        published = (entry.findtext("atom:published", default="", namespaces=ATOM) or "")[:4]
+        authors = entry.findall("atom:author", ATOM)
+        comment = ""
+        for child in entry:
+            if child.tag.endswith("}comment"):
+                comment = (child.text or "").strip()
         if arxiv_id and title and pdf_url:
             papers.append(
                 {
                     "id": arxiv_id,
                     "title": title,
+                    "summary": summary,
+                    "year": int(published) if published.isdigit() else 0,
+                    "authors": len(authors),
+                    "comment": comment,
                     "pdf_url": pdf_url.replace("http://", "https://", 1),
                     "abs_url": f"https://arxiv.org/abs/{arxiv_id}",
                 }
             )
     return papers
+
+
+QUALITY_WORDS = ("survey", "review", "tutorial", "overview", "handbook",
+                 "guide", "introduction", "advances", "state of the art",
+                 "comprehensive", "systematic", "taxonomy", "benchmark")
+JUNK_WORDS = ("erratum", "corrigendum", "withdrawn", "retraction",
+              "comment on", "reply to", "addendum")
+
+
+def score_paper(paper: dict, phrase: str) -> float:
+    """Rate a candidate 0-10. Only good, relevant, substantial work passes."""
+    title = paper["title"].lower()
+    summary = paper.get("summary", "").lower()
+    if any(junk in title for junk in JUNK_WORDS):
+        return 0.0
+    if len(paper["title"]) < 20 or len(summary) < 300:
+        return 0.0
+    score = 0.0
+    words = [w for w in phrase.lower().split() if len(w) > 2]
+    if words:
+        in_title = sum(1 for w in words if w in title) / len(words)
+        in_summary = sum(1 for w in words if w in summary) / len(words)
+        score += 3.5 * in_title + 1.5 * in_summary
+    if any(word in title for word in QUALITY_WORDS):
+        score += 2.0
+    year = paper.get("year", 0)
+    if year >= 2023:
+        score += 1.5
+    elif year >= 2020:
+        score += 1.0
+    elif year >= 2015:
+        score += 0.5
+    if len(summary) >= 900:
+        score += 1.0
+    elif len(summary) >= 600:
+        score += 0.5
+    if paper.get("authors", 0) >= 3:
+        score += 0.5
+    comment = paper.get("comment", "").lower()
+    pages = re.search(r"(\d+)\s*pages", comment)
+    if pages and int(pages.group(1)) >= 15:
+        score += 0.5
+    if any(v in comment for v in ("accepted", "published", "journal", "conference", "proceedings")):
+        score += 0.5
+    return round(min(score, 10.0), 1)
+
+
+MIN_SCORE = 5.0
 
 
 def download_pdf(url: str, dest: Path) -> bool:
@@ -463,7 +524,14 @@ def main() -> int:
                     print(f"warning: arXiv query failed for {category!r} ({phrase!r}): {exc}")
                     continue
                 time.sleep(3)  # be polite to the arXiv API
-                for paper in candidates:
+                rated = sorted(
+                    ((score_paper(paper, phrase), paper) for paper in candidates),
+                    key=lambda item: item[0], reverse=True,
+                )
+                for score, paper in rated:
+                    if score < MIN_SCORE:
+                        print(f"skip (rated {score}/10): {paper['title']}")
+                        continue
                     if picked >= args.per_category or picked > picked_before_topic:
                         break
                     if paper["id"] in known_ids:
@@ -474,7 +542,7 @@ def main() -> int:
                         known_ids.add(paper["id"])
                         continue
                     if args.dry_run:
-                        print(f"[dry-run] {category}: {paper['title']} ({paper['id']})")
+                        print(f"[dry-run] {category} [{score}/10]: {paper['title']} ({paper['id']})")
                         known_ids.add(paper["id"])
                         picked += 1
                         continue
@@ -485,7 +553,7 @@ def main() -> int:
                         ok = False
                     time.sleep(1)
                     if ok:
-                        print(f"added {dest.relative_to(ROOT)}")
+                        print(f"added [{score}/10] {dest.relative_to(ROOT)}")
                         known_ids.add(paper["id"])
                         added.append((category, paper, dest))
                         picked += 1
