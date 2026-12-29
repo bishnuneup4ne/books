@@ -191,23 +191,33 @@ def paper_year(arxiv_id: str) -> str:
     return f"20{match.group(1)}" if match else "misc"
 
 
-def paper_dest(category: str, arxiv_id: str, filename: str) -> Path:
-    """Research papers live nested: <category>/papers/<year>/<file>.
+def paper_dest(category: str, arxiv_id: str, filename: str,
+               topic: str | None = None) -> Path:
+    """Research papers live nested, folders inside folders forever:
 
-    The top-level "papers" category nests by year directly, so it
-    never becomes papers/papers.
+    <category>/<topic>/papers/<year>/<file> for new papers, and
+    <category>/papers/<year>/<file> when no topic is known (existing
+    papers being reorganized). The top-level "papers" category nests
+    by year directly, so it never becomes papers/papers.
     """
     if category == "papers":
         return ROOT / "papers" / paper_year(arxiv_id) / filename
+    if topic:
+        return ROOT / category / slugify(topic, 48) / "papers" / paper_year(arxiv_id) / filename
     return ROOT / category / "papers" / paper_year(arxiv_id) / filename
 
 
-def reorganize(dry_run: bool = False) -> int:
-    """Move every research paper into its category's papers/<year>/.
+def book_dest(category: str, filename: str) -> Path:
+    """Books live in their own folder inside every category."""
+    return ROOT / category / "books" / filename
 
-    A paper is any PDF whose filename carries an arXiv id. Books and
-    anything already in the right nested folder stay untouched, and
-    other nested folders are preserved as-is.
+
+def reorganize(dry_run: bool = False) -> int:
+    """Nest everything: papers into papers/<year>/, root books into books/.
+
+    A paper is any PDF whose filename carries an arXiv id. Anything
+    already in a nested folder stays untouched, so folders can nest
+    as deep as needed.
     """
     moved = 0
     for top in sorted(ROOT.iterdir()):
@@ -216,8 +226,13 @@ def reorganize(dry_run: bool = False) -> int:
         for path in sorted(top.rglob("*.pdf")):
             match = ARXIV_ID.search(path.name)
             if not match:
-                continue
-            dest = paper_dest(top.name, match.group(0), path.name)
+                # A book sitting at the category root goes into books/;
+                # books already in nested folders stay where they are.
+                if path.parent != top:
+                    continue
+                dest = book_dest(top.name, path.name)
+            else:
+                dest = paper_dest(top.name, match.group(0), path.name)
             if path == dest or dest.exists():
                 continue
             print(f"{'[dry-run] move' if dry_run else 'move'} "
@@ -227,7 +242,7 @@ def reorganize(dry_run: bool = False) -> int:
                 path.rename(dest)
             moved += 1
     if moved:
-        print(f"reorganized {moved} paper(s) into papers/<year>/ folders")
+        print(f"reorganized {moved} file(s) into nested folders")
     return moved
 
 
@@ -269,7 +284,7 @@ def main() -> int:
         for book_category, filename, url in BOOKS:
             if book_category != category or picked >= args.per_category:
                 continue
-            dest = ROOT / category / filename
+            dest = book_dest(category, filename)
             if dest.exists():
                 continue
             if args.dry_run:
@@ -300,7 +315,7 @@ def main() -> int:
                 if paper["id"] in known_ids:
                     continue
                 filename = f"{slugify(paper['title'])}-{paper['id']}.pdf"
-                dest = paper_dest(category, paper["id"], filename)
+                dest = paper_dest(category, paper["id"], filename, topic=phrase)
                 if dest.exists():
                     known_ids.add(paper["id"])
                     continue
