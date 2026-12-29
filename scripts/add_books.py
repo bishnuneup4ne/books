@@ -183,10 +183,15 @@ def todays_categories(day: dt.date, count: int, slot: int = 0, slots_per_day: in
 
 
 def cleanup() -> None:
-    """Remove markdown files and the previous script name."""
-    for path in ROOT.rglob("*.md"):
-        if ".git" not in path.parts:
+    """Remove placeholder markdown and the previous script name."""
+    for name in ("DAILY-LOG.md", "INDEX.md"):
+        path = ROOT / name
+        if path.exists():
             path.unlink()
+    for category in CATEGORIES:
+        readme = ROOT / category / "README.md"
+        if readme.exists():
+            readme.unlink()
     old = ROOT / "scripts" / "add_daily_books.py"
     if old.exists() and old.resolve() != Path(__file__).resolve():
         old.unlink()
