@@ -205,7 +205,7 @@ export default function Files() {
             <td align="right">-</td>
           </tr>
         )}
-        {rows.filter((r) => r.type === "dir").map((r) => {
+        {rows.map((r) => {
           const isDir = r.type === "dir";
           const name = isDir ? `${escHtml(r.name)}/` : escHtml(r.name);
           const size = isDir ? `${r.fileCount} files` : fmtSize(r.bytes);
@@ -232,21 +232,6 @@ export default function Files() {
             </tr>
           );
         })}
-        {books
-          .filter((b) => !dir || b.path.startsWith(dir + "/"))
-          .filter((b) => !q || b.title.toLowerCase().includes(q.toLowerCase()) || b.path.toLowerCase().includes(q.toLowerCase()))
-          .map((b) => (
-            <tr key={b.path}>
-              <td>
-                <a href={`${RAW}/${b.path.split("/").map(encodeURIComponent).join("/")}`} target="_blank" rel="noopener">
-                  📄 {b.title}
-                </a>
-                <br />
-                <small>{b.path}</small>
-              </td>
-              <td align="right">{b.size}</td>
-            </tr>
-          ))}
         <tr>
           <td><b>Total</b></td>
           <td align="right"><b>{node.fileCount} files</b></td>
