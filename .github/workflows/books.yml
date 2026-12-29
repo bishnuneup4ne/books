@@ -40,6 +40,7 @@ jobs:
             echo "Nothing new."
           else
             git commit -m "Add books $(date -u +%F)"
+            git pull --rebase origin main
             git push
           fi
 
