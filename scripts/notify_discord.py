@@ -18,7 +18,7 @@ REPO = "https://github.com/bishnuneup4ne/books"
 
 def changed_pdfs() -> list[str]:
     out = subprocess.run(
-        ["git", "diff-tree", "--no-commit-id", "--name-status", "-r", "HEAD"],
+        ["git", "diff-tree", "--no-commit-id", "--name-status", "-r", "-M", "HEAD"],
         capture_output=True, text=True, check=False,
     ).stdout
     paths = []
@@ -41,8 +41,7 @@ def main() -> int:
     sha = subprocess.run(["git", "rev-parse", "HEAD"],
                          capture_output=True, text=True).stdout.strip()
     by_category = Counter(path.split("/")[0] for path in added)
-    import re
-    papers = sum(1 for path in added if re.search(r"\d{4}\.\d{4,5}", path))
+    papers = sum(1 for path in added if "/papers/" in path)
     books = len(added) - papers
     lines = [f"📚 **{len(added)} new books & papers added**",
              f"📖 {books} books · 📄 {papers} papers", ""]

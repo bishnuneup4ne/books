@@ -437,7 +437,13 @@ def reorganize(dry_run: bool = False) -> int:
         if not top.is_dir() or top.name in SKIP_TOP or top.name.startswith("."):
             continue
         for path in sorted(top.rglob("*.pdf")):
-            kind = "papers" if ARXIV_ID.search(path.name) else "books"
+            name = path.name.lower()
+            if "papers" in path.parts:
+                kind = "papers"
+            elif any(w in name for w in ("survey", "tutorial", "review", "handbook", "overview")):
+                kind = "books"
+            else:
+                kind = "papers" if ARXIV_ID.search(path.name) else "books"
             topic = classify(top.name, path.name)
             if kind == "papers":
                 dest = (top / topic / "papers" / path.name) if topic else (top / "papers" / path.name)
