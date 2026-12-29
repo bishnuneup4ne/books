@@ -41,11 +41,14 @@ def main() -> int:
     sha = subprocess.run(["git", "rev-parse", "HEAD"],
                          capture_output=True, text=True).stdout.strip()
     by_category = Counter(path.split("/")[0] for path in added)
-    lines = [f"**{len(added)} new books & papers added**", ""]
+    books = sum(1 for path in added if "/books/" in path)
+    papers = sum(1 for path in added if "/papers/" in path)
+    lines = [f"📚 **{len(added)} new books & papers added**",
+             f"📖 {books} books · 📄 {papers} papers", ""]
     for category, count in by_category.most_common():
-        lines.append(f"• **{category}** — {count} new")
-    lines += ["", f"Browse the library: {SITE}",
-              f"This batch: {REPO}/commit/{sha}"]
+        lines.append(f"📁 **{category}** — {count} new")
+    lines += ["", f"🌐 Browse the library: {SITE}",
+              f"🧾 This batch: {REPO}/commit/{sha}"]
     payload = json.dumps({"content": "\n".join(lines)}).encode()
     request = urllib.request.Request(
         webhook, data=payload,
