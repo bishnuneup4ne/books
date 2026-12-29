@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
-const RAW = "https://cdn.jsdelivr.net/gh/bishnuneup4ne/books@main";
+const RAW = "https://raw.githubusercontent.com/bishnuneup4ne/books/main";
 
 function escHtml(s) {
   return String(s)

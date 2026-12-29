@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
-const RAW = "https://cdn.jsdelivr.net/gh/bishnuneup4ne/books@main";
+const RAW = "https://raw.githubusercontent.com/bishnuneup4ne/books/main";
 
 export default function Home() {
   const [books, setBooks] = useState([]);
