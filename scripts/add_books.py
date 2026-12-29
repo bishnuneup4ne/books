@@ -353,8 +353,8 @@ def paper_dest(category: str, arxiv_id: str, filename: str,
     """<category>/<topic>/<file>; general papers sit directly
     in the category folder, no extra folder."""
     if topic:
-        return ROOT / category / topic / filename
-    return ROOT / category / filename
+        return ROOT / category / topic / "papers" / filename
+    return ROOT / category / "papers" / filename
 
 
 def book_dest(category: str, filename: str, topic: str | None = None) -> Path:
@@ -378,7 +378,10 @@ def reorganize(dry_run: bool = False) -> int:
         for path in sorted(top.rglob("*.pdf")):
             kind = "papers" if ARXIV_ID.search(path.name) else "books"
             topic = classify(top.name, path.name)
-            dest = (top / topic / path.name) if topic else (top / path.name)
+            if kind == "papers":
+                dest = (top / topic / "papers" / path.name) if topic else (top / "papers" / path.name)
+            else:
+                dest = (top / topic / path.name) if topic else (top / path.name)
             if path == dest or dest.exists():
                 continue
             print(f"{'[dry-run] move' if dry_run else 'move'} "
