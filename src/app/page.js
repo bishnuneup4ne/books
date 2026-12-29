@@ -19,9 +19,21 @@ export default function Home() {
 
   const cats = useMemo(() => {
     const m = {};
-    books.forEach((b) => { m[b.category] = (m[b.category] || 0) + 1; });
-    return Object.keys(m).sort().map((name) => ({ name, count: m[name] }));
+    books.forEach((b) => {
+      if (!m[b.category]) m[b.category] = { count: 0, bytes: 0 };
+      m[b.category].count += 1;
+      m[b.category].bytes += b.bytes || 0;
+    });
+    return Object.keys(m).sort().map((name) => ({ name, ...m[name] }));
   }, [books]);
+
+  const totalBytes = books.reduce((sum, b) => sum + (b.bytes || 0), 0);
+  const paperCount = books.filter((b) => b.path.includes("/papers/")).length;
+  const bookCount = books.length - paperCount;
+  const fmt = (bytes) =>
+    bytes >= 1024 ** 3
+      ? `${(bytes / 1024 ** 3).toFixed(2)} GB`
+      : `${(bytes / 1024 ** 2).toFixed(1)} MB`;
 
   const results = useMemo(() => {
     const needle = q.trim().toLowerCase();
@@ -37,7 +49,11 @@ export default function Home() {
   return (
     <div>
       <h1>Books</h1>
-      <p>{books.length} tech books and papers. Pick a category, or search everything.</p>
+      <p>
+        {books.length} total · 📖 {bookCount} books · 📄 {paperCount} papers ·{" "}
+        {cats.length} categories · {fmt(totalBytes)} total size
+      </p>
+      <p>Pick a category, or search everything.</p>
       <p>
         <input
           type="search"
@@ -82,11 +98,13 @@ export default function Home() {
                     <a href={`${BASE}/files?dir=${encodeURIComponent(c.name)}`}>📁 {c.name}/</a>
                   </td>
                   <td align="right">{c.count}</td>
+                  <td align="right">{fmt(c.bytes)}</td>
                 </tr>
               ))}
               <tr>
                 <td><b>Total</b></td>
                 <td align="right"><b>{books.length}</b></td>
+                <td align="right"><b>{fmt(totalBytes)}</b></td>
               </tr>
             </tbody>
           </table>
