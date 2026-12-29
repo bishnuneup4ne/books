@@ -182,6 +182,55 @@ def todays_categories(day: dt.date, count: int, slot: int = 0, slots_per_day: in
 
 
 
+ARXIV_ID = re.compile(r"(\d{2})(\d{2})\.\d{4,5}")
+SKIP_TOP = {"scripts", "src", "public", "node_modules"}
+
+
+def paper_year(arxiv_id: str) -> str:
+    match = ARXIV_ID.fullmatch(arxiv_id) or ARXIV_ID.search(arxiv_id)
+    return f"20{match.group(1)}" if match else "misc"
+
+
+def paper_dest(category: str, arxiv_id: str, filename: str) -> Path:
+    """Research papers live nested: <category>/papers/<year>/<file>.
+
+    The top-level "papers" category nests by year directly, so it
+    never becomes papers/papers.
+    """
+    if category == "papers":
+        return ROOT / "papers" / paper_year(arxiv_id) / filename
+    return ROOT / category / "papers" / paper_year(arxiv_id) / filename
+
+
+def reorganize(dry_run: bool = False) -> int:
+    """Move every research paper into its category's papers/<year>/.
+
+    A paper is any PDF whose filename carries an arXiv id. Books and
+    anything already in the right nested folder stay untouched, and
+    other nested folders are preserved as-is.
+    """
+    moved = 0
+    for top in sorted(ROOT.iterdir()):
+        if not top.is_dir() or top.name in SKIP_TOP or top.name.startswith("."):
+            continue
+        for path in sorted(top.rglob("*.pdf")):
+            match = ARXIV_ID.search(path.name)
+            if not match:
+                continue
+            dest = paper_dest(top.name, match.group(0), path.name)
+            if path == dest or dest.exists():
+                continue
+            print(f"{'[dry-run] move' if dry_run else 'move'} "
+                  f"{path.relative_to(ROOT)} -> {dest.relative_to(ROOT)}")
+            if not dry_run:
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                path.rename(dest)
+            moved += 1
+    if moved:
+        print(f"reorganized {moved} paper(s) into papers/<year>/ folders")
+    return moved
+
+
 def cleanup() -> None:
     """Remove placeholder markdown and the previous script name."""
     for name in ("DAILY-LOG.md", "INDEX.md"):
@@ -210,6 +259,7 @@ def main() -> int:
     categories = todays_categories(day, args.categories_per_run, slot=args.slot)
     if not args.dry_run:
         cleanup()
+    reorganize(dry_run=args.dry_run)
     known_ids = existing_arxiv_ids()
     added: list[tuple[str, dict, Path]] = []
 
@@ -250,7 +300,7 @@ def main() -> int:
                 if paper["id"] in known_ids:
                     continue
                 filename = f"{slugify(paper['title'])}-{paper['id']}.pdf"
-                dest = ROOT / category / filename
+                dest = paper_dest(category, paper["id"], filename)
                 if dest.exists():
                     known_ids.add(paper["id"])
                     continue
@@ -266,7 +316,7 @@ def main() -> int:
                     ok = False
                 time.sleep(1)
                 if ok:
-                    print(f"added {category}/{filename}")
+                    print(f"added {dest.relative_to(ROOT)}")
                     known_ids.add(paper["id"])
                     added.append((category, paper, dest))
                     picked += 1
