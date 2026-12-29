@@ -3,7 +3,14 @@
 import { useEffect, useMemo, useState } from "react";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
-const RAW = "https://raw.githubusercontent.com/bishnuneup4ne/books/main";
+const CDN = "https://cdn.jsdelivr.net/gh/bishnuneup4ne/books@main";
+// Direct PDF link so the browser's own PDF viewer opens it.
+// jsDelivr serves application/pdf inline but caps files at 20 MB;
+// bigger files are copied into the site itself at deploy time.
+const pdfUrl = (b) =>
+  (b.bytes || 0) > 20 * 1024 * 1024
+    ? `${BASE}/${b.path.split("/").map(encodeURIComponent).join("/")}`
+    : `${CDN}/${b.path.split("/").map(encodeURIComponent).join("/")}`;
 
 export default function Home() {
   const [books, setBooks] = useState([]);
@@ -75,7 +82,7 @@ export default function Home() {
                 {results.map((b) => (
                   <tr key={b.path}>
                     <td>
-                      <a href={`${BASE}/viewer/web/viewer.html?file=${encodeURIComponent(`${RAW}/${b.path}`)}`}>
+                      <a href={pdfUrl(b)} target="_blank" rel="noopener">
                         {b.title}
                       </a>
                     </td>
