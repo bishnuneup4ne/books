@@ -40,6 +40,22 @@
     "bytes": 613581
   },
   {
+    "title": "A Survey On Machine Learning Based Performance Improvement Of Wireless 2001.04561",
+    "category": "ai-ml",
+    "subcategory": "machine-learning",
+    "path": "ai-ml/machine-learning/a-survey-on-machine-learning-based-performance-improvement-of-wireless-2001.04561.pdf",
+    "size": "4.0 MB",
+    "bytes": 4213309
+  },
+  {
+    "title": "Auditing The Validity Of Llm Generated Survey Responses An Exploratory 2612.09959",
+    "category": "ai-ml",
+    "subcategory": "evaluation",
+    "path": "ai-ml/evaluation/auditing-the-validity-of-llm-generated-survey-responses-an-exploratory-2612.09959.pdf",
+    "size": "541.6 KB",
+    "bytes": 554619
+  },
+  {
     "title": "Discovering Physical Mechanisms From Experiment Simulation Mismatches 2604.26703",
     "category": "ai-ml",
     "subcategory": "papers",
@@ -50,8 +66,8 @@
   {
     "title": "Evalsafetygap A Hybrid Survey And Conceptual Framework For Llm Evaluat 2606.30219",
     "category": "ai-ml",
-    "subcategory": "evaluation",
-    "path": "ai-ml/evaluation/evalsafetygap-a-hybrid-survey-and-conceptual-framework-for-llm-evaluat-2606.30219.pdf",
+    "subcategory": "",
+    "path": "ai-ml/evalsafetygap-a-hybrid-survey-and-conceptual-framework-for-llm-evaluat-2606.30219.pdf",
     "size": "875.5 KB",
     "bytes": 896521
   },
@@ -104,6 +120,14 @@
     "bytes": 1477752
   },
   {
+    "title": "Adversarial Attacks And Defenses In Machine Learning Powered Networks 2303.06302",
+    "category": "ai-security",
+    "subcategory": "adversarial",
+    "path": "ai-security/adversarial/adversarial-attacks-and-defenses-in-machine-learning-powered-networks-2303.06302.pdf",
+    "size": "6.7 MB",
+    "bytes": 7074910
+  },
+  {
     "title": "Agentic Ai Red Teaming Framework In The Military Domain 2612.13035",
     "category": "ai-security",
     "subcategory": "red-teaming/papers",
@@ -142,6 +166,14 @@
     "path": "ai-security/papers/badnets-backdoor-attacks-1708.06733.pdf",
     "size": "3.0 MB",
     "bytes": 3126439
+  },
+  {
+    "title": "Blockchain For Large Language Model Security And Safety A Holistic Sur 2407.20181",
+    "category": "ai-security",
+    "subcategory": "llm-security",
+    "path": "ai-security/llm-security/blockchain-for-large-language-model-security-and-safety-a-holistic-sur-2407.20181.pdf",
+    "size": "842.7 KB",
+    "bytes": 862942
   },
   {
     "title": "Certified Adversarial Robustness 1706.06083",
@@ -280,6 +312,22 @@
     "bytes": 512103
   },
   {
+    "title": "From Entry Point To Impact A Survey Of In Vehicle Cybersecurity Threat 2611.35033",
+    "category": "api-security",
+    "subcategory": "api-security-survey",
+    "path": "api-security/api-security-survey/from-entry-point-to-impact-a-survey-of-in-vehicle-cybersecurity-threat-2611.35033.pdf",
+    "size": "3.9 MB",
+    "bytes": 4073068
+  },
+  {
+    "title": "Oauthguard Protecting User Security And Privacy With Oauth 2 0 And Ope 1901.08960",
+    "category": "api-security",
+    "subcategory": "oauth-security-survey",
+    "path": "api-security/oauth-security-survey/oauthguard-protecting-user-security-and-privacy-with-oauth-2-0-and-ope-1901.08960.pdf",
+    "size": "785.8 KB",
+    "bytes": 804685
+  },
+  {
     "title": "Web Technologies Security In The Ai Era A Survey Of Cdn Enhanced Defen 2512.06390",
     "category": "api-security",
     "subcategory": "api-security-survey",
@@ -298,10 +346,18 @@
   {
     "title": "Ai Smart Glasses For Wearable Intelligence From Egocentric Sensing To 2609.19793",
     "category": "augmented-reality",
-    "subcategory": "wearable-displays-survey/papers",
-    "path": "augmented-reality/wearable-displays-survey/papers/ai-smart-glasses-for-wearable-intelligence-from-egocentric-sensing-to-2609.19793.pdf",
+    "subcategory": "wearable-displays-survey",
+    "path": "augmented-reality/wearable-displays-survey/ai-smart-glasses-for-wearable-intelligence-from-egocentric-sensing-to-2609.19793.pdf",
     "size": "3.6 MB",
     "bytes": 3786063
+  },
+  {
+    "title": "Augmented Reality And Robotics A Survey And Taxonomy For Ar Enhanced H 2203.03254",
+    "category": "augmented-reality",
+    "subcategory": "augmented-reality-survey",
+    "path": "augmented-reality/augmented-reality-survey/augmented-reality-and-robotics-a-survey-and-taxonomy-for-ar-enhanced-h-2203.03254.pdf",
+    "size": "10.0 MB",
+    "bytes": 10461060
   },
   {
     "title": "Mobile Augmented Reality Survey A Bottom Up Approach 1309.4413",
@@ -312,12 +368,36 @@
     "bytes": 1152933
   },
   {
+    "title": "Security And Privacy Approaches In Mixed Reality A Literature Survey 1802.05797",
+    "category": "augmented-reality",
+    "subcategory": "mixed-reality-survey",
+    "path": "augmented-reality/mixed-reality-survey/security-and-privacy-approaches-in-mixed-reality-a-literature-survey-1802.05797.pdf",
+    "size": "2.4 MB",
+    "bytes": 2553969
+  },
+  {
+    "title": "A Taxonomy On Big Data Survey 1808.08474",
+    "category": "big-data",
+    "subcategory": "big-data-survey",
+    "path": "big-data/big-data-survey/a-taxonomy-on-big-data-survey-1808.08474.pdf",
+    "size": "1.7 MB",
+    "bytes": 1789178
+  },
+  {
     "title": "Ain T Nothing But A Survey Using Large Language Models For Coding Germ 2506.14634",
     "category": "big-data",
     "subcategory": "big-data-survey",
     "path": "big-data/big-data-survey/ain-t-nothing-but-a-survey-using-large-language-models-for-coding-germ-2506.14634.pdf",
     "size": "4.8 MB",
     "bytes": 5022134
+  },
+  {
+    "title": "Deep Learning For Iot Big Data And Streaming Analytics A Survey 1712.04301",
+    "category": "big-data",
+    "subcategory": "data-streaming-survey",
+    "path": "big-data/data-streaming-survey/deep-learning-for-iot-big-data-and-streaming-analytics-a-survey-1712.04301.pdf",
+    "size": "1.6 MB",
+    "bytes": 1653374
   },
   {
     "title": "Exploring The Morphologies Of High Redshift Galaxies With Machine Lear 2302.11482",
@@ -338,40 +418,72 @@
   {
     "title": "Modeling Photometric Reverberation Mapping Data For The Next Generatio 2212.09161",
     "category": "big-data",
-    "subcategory": "big-data-survey/papers",
-    "path": "big-data/big-data-survey/papers/modeling-photometric-reverberation-mapping-data-for-the-next-generatio-2212.09161.pdf",
+    "subcategory": "big-data-survey",
+    "path": "big-data/big-data-survey/modeling-photometric-reverberation-mapping-data-for-the-next-generatio-2212.09161.pdf",
     "size": "8.0 MB",
     "bytes": 8403148
   },
   {
+    "title": "Computational Methods For Cancer Driver Discovery A Survey 2007.00887",
+    "category": "bioinformatics",
+    "subcategory": "computational-biology-survey",
+    "path": "bioinformatics/computational-biology-survey/computational-methods-for-cancer-driver-discovery-a-survey-2007.00887.pdf",
+    "size": "2.1 MB",
+    "bytes": 2202404
+  },
+  {
+    "title": "Large Language Models In Bioinformatics A Survey 2503.04490",
+    "category": "bioinformatics",
+    "subcategory": "bioinformatics-survey",
+    "path": "bioinformatics/bioinformatics-survey/large-language-models-in-bioinformatics-a-survey-2503.04490.pdf",
+    "size": "1.5 MB",
+    "bytes": 1522492
+  },
+  {
+    "title": "Blockchain In Environmental Sustainability Measures A Survey 2412.15261",
+    "category": "blockchain",
+    "subcategory": "blockchain-survey",
+    "path": "blockchain/blockchain-survey/blockchain-in-environmental-sustainability-measures-a-survey-2412.15261.pdf",
+    "size": "2.3 MB",
+    "bytes": 2417435
+  },
+  {
+    "title": "Security Defense For Smart Contracts A Comprehensive Survey 2302.07347",
+    "category": "blockchain",
+    "subcategory": "smart-contract-security-survey",
+    "path": "blockchain/smart-contract-security-survey/security-defense-for-smart-contracts-a-comprehensive-survey-2302.07347.pdf",
+    "size": "1.4 MB",
+    "bytes": 1469489
+  },
+  {
     "title": "Blue A Threat Intelligence Event Extraction Conceptual Model For 2506.03551",
     "category": "blue-team",
-    "subcategory": "cyber-threat-intelligence-survey/papers",
-    "path": "blue-team/cyber-threat-intelligence-survey/papers/blue-a-threat-intelligence-event-extraction-conceptual-model-for--2506.03551.pdf",
+    "subcategory": "cyber-threat-intelligence-survey",
+    "path": "blue-team/cyber-threat-intelligence-survey/blue-a-threat-intelligence-event-extraction-conceptual-model-for--2506.03551.pdf",
     "size": "542.1 KB",
     "bytes": 555096
   },
   {
     "title": "Blue Automated Traffic Incident Response Plans Using Generative A 2506.03381",
     "category": "blue-team",
-    "subcategory": "incident-response-survey/papers",
-    "path": "blue-team/incident-response-survey/papers/blue-automated-traffic-incident-response-plans-using-generative-a-2506.03381.pdf",
+    "subcategory": "incident-response-survey",
+    "path": "blue-team/incident-response-survey/blue-automated-traffic-incident-response-plans-using-generative-a-2506.03381.pdf",
     "size": "652.1 KB",
     "bytes": 667756
   },
   {
     "title": "Blue Cyber Threat Intelligence Challenges And Opportunities 1808.01162",
     "category": "blue-team",
-    "subcategory": "cyber-threat-intelligence-survey/papers",
-    "path": "blue-team/cyber-threat-intelligence-survey/papers/blue-cyber-threat-intelligence-challenges-and-opportunities-1808.01162.pdf",
+    "subcategory": "cyber-threat-intelligence-survey",
+    "path": "blue-team/cyber-threat-intelligence-survey/blue-cyber-threat-intelligence-challenges-and-opportunities-1808.01162.pdf",
     "size": "141.0 KB",
     "bytes": 144365
   },
   {
     "title": "Blue Security Incident Response Criteria A Practitioner S Perspec 1508.02526",
     "category": "blue-team",
-    "subcategory": "incident-response-survey/papers",
-    "path": "blue-team/incident-response-survey/papers/blue-security-incident-response-criteria-a-practitioner-s-perspec-1508.02526.pdf",
+    "subcategory": "incident-response-survey",
+    "path": "blue-team/incident-response-survey/blue-security-incident-response-criteria-a-practitioner-s-perspec-1508.02526.pdf",
     "size": "281.0 KB",
     "bytes": 287723
   },
@@ -390,6 +502,14 @@
     "path": "blue-team/cisa-zero-trust-maturity-model-v2.pdf",
     "size": "1.4 MB",
     "bytes": 1466397
+  },
+  {
+    "title": "Introducing A Comprehensive Continuous And Collaborative Survey Of Int 2408.02521",
+    "category": "blue-team",
+    "subcategory": "intrusion-detection-survey",
+    "path": "blue-team/intrusion-detection-survey/introducing-a-comprehensive-continuous-and-collaborative-survey-of-int-2408.02521.pdf",
+    "size": "647.9 KB",
+    "bytes": 663476
   },
   {
     "title": "Nist Sp800 123 Server Security",
@@ -464,6 +584,14 @@
     "bytes": 8069301
   },
   {
+    "title": "What Are The Attackers Doing Now Automating Cyber Threat Intelligence 2109.06808",
+    "category": "blue-team",
+    "subcategory": "cyber-threat-intelligence-survey",
+    "path": "blue-team/cyber-threat-intelligence-survey/what-are-the-attackers-doing-now-automating-cyber-threat-intelligence-2109.06808.pdf",
+    "size": "810.5 KB",
+    "bytes": 829995
+  },
+  {
     "title": "A Survey Of Hardy Type Inequalities On Homogeneous Groups 2005.03614",
     "category": "computer-science",
     "subcategory": "type-theory-survey",
@@ -506,8 +634,8 @@
   {
     "title": "Cs Local Data Structures 2303.01415",
     "category": "computer-science",
-    "subcategory": "data-structures-survey/papers",
-    "path": "computer-science/data-structures-survey/papers/cs-local-data-structures-2303.01415.pdf",
+    "subcategory": "data-structures-survey",
+    "path": "computer-science/data-structures-survey/cs-local-data-structures-2303.01415.pdf",
     "size": "234.0 KB",
     "bytes": 239616
   },
@@ -866,8 +994,8 @@
   {
     "title": "Oriented Object Detection In Optical Remote Sensing Images Using Deep 2302.10473",
     "category": "computer-vision",
-    "subcategory": "object-detection-survey/papers",
-    "path": "computer-vision/object-detection-survey/papers/oriented-object-detection-in-optical-remote-sensing-images-using-deep-2302.10473.pdf",
+    "subcategory": "object-detection-survey",
+    "path": "computer-vision/object-detection-survey/oriented-object-detection-in-optical-remote-sensing-images-using-deep-2302.10473.pdf",
     "size": "8.0 MB",
     "bytes": 8345089
   },
@@ -1282,8 +1410,8 @@
   {
     "title": "Automated Data Processing And Feature Engineering For Deep Learning An 2403.11395",
     "category": "data-science",
-    "subcategory": "feature-engineering-survey/papers",
-    "path": "data-science/feature-engineering-survey/papers/automated-data-processing-and-feature-engineering-for-deep-learning-an-2403.11395.pdf",
+    "subcategory": "feature-engineering-survey",
+    "path": "data-science/feature-engineering-survey/automated-data-processing-and-feature-engineering-for-deep-learning-an-2403.11395.pdf",
     "size": "2.4 MB",
     "bytes": 2509316
   },
@@ -1450,8 +1578,8 @@
   {
     "title": "Database Intrusion Detection Systems Dids Insider Threat Detection Via 2011.02308",
     "category": "databases",
-    "subcategory": "database-systems-survey/papers",
-    "path": "databases/database-systems-survey/papers/database-intrusion-detection-systems-dids-insider-threat-detection-via-2011.02308.pdf",
+    "subcategory": "database-systems-survey",
+    "path": "databases/database-systems-survey/database-intrusion-detection-systems-dids-insider-threat-detection-via-2011.02308.pdf",
     "size": "888.7 KB",
     "bytes": 910046
   },
@@ -1498,8 +1626,8 @@
   {
     "title": "Support Vector Machines And Kd Tree For Separating Quasars From Large 0802.0537",
     "category": "databases",
-    "subcategory": "vector-database-survey/papers",
-    "path": "databases/vector-database-survey/papers/support-vector-machines-and-kd-tree-for-separating-quasars-from-large-0802.0537.pdf",
+    "subcategory": "vector-database-survey",
+    "path": "databases/vector-database-survey/support-vector-machines-and-kd-tree-for-separating-quasars-from-large-0802.0537.pdf",
     "size": "923.1 KB",
     "bytes": 945237
   },
@@ -1578,16 +1706,16 @@
   {
     "title": "An Empirical Study On Software Bill Of Materials Where We Stand And Th 2301.05362",
     "category": "devsecops",
-    "subcategory": "software-supply-chain-security-survey/papers",
-    "path": "devsecops/software-supply-chain-security-survey/papers/an-empirical-study-on-software-bill-of-materials-where-we-stand-and-th-2301.05362.pdf",
+    "subcategory": "software-supply-chain-security-survey",
+    "path": "devsecops/software-supply-chain-security-survey/an-empirical-study-on-software-bill-of-materials-where-we-stand-and-th-2301.05362.pdf",
     "size": "1.5 MB",
     "bytes": 1563941
   },
   {
     "title": "Blockchain As Privacy And Security Solution For Smart Environments A S 2203.08901",
     "category": "devsecops",
-    "subcategory": "software-supply-chain-security-survey/papers",
-    "path": "devsecops/software-supply-chain-security-survey/papers/blockchain-as-privacy-and-security-solution-for-smart-environments-a-s-2203.08901.pdf",
+    "subcategory": "software-supply-chain-security-survey",
+    "path": "devsecops/software-supply-chain-security-survey/blockchain-as-privacy-and-security-solution-for-smart-environments-a-s-2203.08901.pdf",
     "size": "1.6 MB",
     "bytes": 1653251
   },
@@ -1626,8 +1754,8 @@
   {
     "title": "Devsecops Bpfcontain Fixing The Soft Underbelly Of Container Security 2102.06972",
     "category": "devsecops",
-    "subcategory": "container-security-survey/papers",
-    "path": "devsecops/container-security-survey/papers/devsecops-bpfcontain-fixing-the-soft-underbelly-of-container-security-2102.06972.pdf",
+    "subcategory": "container-security-survey",
+    "path": "devsecops/container-security-survey/devsecops-bpfcontain-fixing-the-soft-underbelly-of-container-security-2102.06972.pdf",
     "size": "644.3 KB",
     "bytes": 659750
   },
@@ -1658,24 +1786,24 @@
   {
     "title": "Devsecops Software Supply Chain Attribute Integrity Scai 2210.05813",
     "category": "devsecops",
-    "subcategory": "software-supply-chain-security-survey/papers",
-    "path": "devsecops/software-supply-chain-security-survey/papers/devsecops-software-supply-chain-attribute-integrity-scai-2210.05813.pdf",
+    "subcategory": "software-supply-chain-security-survey",
+    "path": "devsecops/software-supply-chain-security-survey/devsecops-software-supply-chain-attribute-integrity-scai-2210.05813.pdf",
     "size": "186.2 KB",
     "bytes": 190626
   },
   {
     "title": "Devsecops Understanding The Quality Of Container Security Vulnerabilit 2101.03844",
     "category": "devsecops",
-    "subcategory": "container-security-survey/papers",
-    "path": "devsecops/container-security-survey/papers/devsecops-understanding-the-quality-of-container-security-vulnerabilit-2101.03844.pdf",
+    "subcategory": "container-security-survey",
+    "path": "devsecops/container-security-survey/devsecops-understanding-the-quality-of-container-security-vulnerabilit-2101.03844.pdf",
     "size": "1.4 MB",
     "bytes": 1464966
   },
   {
     "title": "Mfdpg Multi Factor Authenticated Password Management With Zero Stored 2306.14746",
     "category": "devsecops",
-    "subcategory": "secrets-management-survey/papers",
-    "path": "devsecops/secrets-management-survey/papers/mfdpg-multi-factor-authenticated-password-management-with-zero-stored-2306.14746.pdf",
+    "subcategory": "secrets-management-survey",
+    "path": "devsecops/secrets-management-survey/mfdpg-multi-factor-authenticated-password-management-with-zero-stored-2306.14746.pdf",
     "size": "400.0 KB",
     "bytes": 409628
   },
@@ -1762,8 +1890,8 @@
   {
     "title": "Security First Evaluation Of Text To Terraform Benchmarking Llms And S 2608.02672",
     "category": "devsecops",
-    "subcategory": "software-supply-chain-security-survey/papers",
-    "path": "devsecops/software-supply-chain-security-survey/papers/security-first-evaluation-of-text-to-terraform-benchmarking-llms-and-s-2608.02672.pdf",
+    "subcategory": "software-supply-chain-security-survey",
+    "path": "devsecops/software-supply-chain-security-survey/security-first-evaluation-of-text-to-terraform-benchmarking-llms-and-s-2608.02672.pdf",
     "size": "286.2 KB",
     "bytes": 293040
   },
@@ -1778,8 +1906,8 @@
   {
     "title": "Taxonomy Of Attacks On Open Source Software Supply Chains 2204.04008",
     "category": "devsecops",
-    "subcategory": "software-supply-chain-security-survey/papers",
-    "path": "devsecops/software-supply-chain-security-survey/papers/taxonomy-of-attacks-on-open-source-software-supply-chains-2204.04008.pdf",
+    "subcategory": "software-supply-chain-security-survey",
+    "path": "devsecops/software-supply-chain-security-survey/taxonomy-of-attacks-on-open-source-software-supply-chains-2204.04008.pdf",
     "size": "896.7 KB",
     "bytes": 918248
   },
@@ -1794,16 +1922,16 @@
   {
     "title": "Towards A Blockchain Based Ci Cd Framework To Enhance Security In Clou 2510.16087",
     "category": "devsecops",
-    "subcategory": "software-supply-chain-security-survey/papers",
-    "path": "devsecops/software-supply-chain-security-survey/papers/towards-a-blockchain-based-ci-cd-framework-to-enhance-security-in-clou-2510.16087.pdf",
+    "subcategory": "software-supply-chain-security-survey",
+    "path": "devsecops/software-supply-chain-security-survey/towards-a-blockchain-based-ci-cd-framework-to-enhance-security-in-clou-2510.16087.pdf",
     "size": "417.7 KB",
     "bytes": 427719
   },
   {
     "title": "Understanding The Motivations Challenges And Needs Of Blockchain Softw 1811.04169",
     "category": "devsecops",
-    "subcategory": "software-supply-chain-security-survey/papers",
-    "path": "devsecops/software-supply-chain-security-survey/papers/understanding-the-motivations-challenges-and-needs-of-blockchain-softw-1811.04169.pdf",
+    "subcategory": "software-supply-chain-security-survey",
+    "path": "devsecops/software-supply-chain-security-survey/understanding-the-motivations-challenges-and-needs-of-blockchain-softw-1811.04169.pdf",
     "size": "507.9 KB",
     "bytes": 520063
   },
@@ -1834,8 +1962,8 @@
   {
     "title": "Clorofor Cloud Robust Forensics 1506.01739",
     "category": "digital-forensics",
-    "subcategory": "cloud-forensics-survey/papers",
-    "path": "digital-forensics/cloud-forensics-survey/papers/clorofor-cloud-robust-forensics-1506.01739.pdf",
+    "subcategory": "cloud-forensics-survey",
+    "path": "digital-forensics/cloud-forensics-survey/clorofor-cloud-robust-forensics-1506.01739.pdf",
     "size": "719.9 KB",
     "bytes": 737156
   },
@@ -1858,8 +1986,8 @@
   {
     "title": "Digital Forensics For Iot And Wsns 1811.09239",
     "category": "digital-forensics",
-    "subcategory": "digital-forensics-survey/papers",
-    "path": "digital-forensics/digital-forensics-survey/papers/digital-forensics-for-iot-and-wsns-1811.09239.pdf",
+    "subcategory": "digital-forensics-survey",
+    "path": "digital-forensics/digital-forensics-survey/digital-forensics-for-iot-and-wsns-1811.09239.pdf",
     "size": "7.6 MB",
     "bytes": 7942077
   },
@@ -1906,16 +2034,16 @@
   {
     "title": "Gamma Imagers For Nuclear Security And Nuclear Forensics Recommendatio 2602.00826",
     "category": "digital-forensics",
-    "subcategory": "digital-forensics-survey/papers",
-    "path": "digital-forensics/digital-forensics-survey/papers/gamma-imagers-for-nuclear-security-and-nuclear-forensics-recommendatio-2602.00826.pdf",
+    "subcategory": "digital-forensics-survey",
+    "path": "digital-forensics/digital-forensics-survey/gamma-imagers-for-nuclear-security-and-nuclear-forensics-recommendatio-2602.00826.pdf",
     "size": "496.5 KB",
     "bytes": 508375
   },
   {
     "title": "Intelligent Forensics In Next Generation Mobile Networks Evidence Meth 2603.29364",
     "category": "digital-forensics",
-    "subcategory": "mobile-forensics-survey/papers",
-    "path": "digital-forensics/mobile-forensics-survey/papers/intelligent-forensics-in-next-generation-mobile-networks-evidence-meth-2603.29364.pdf",
+    "subcategory": "mobile-forensics-survey",
+    "path": "digital-forensics/mobile-forensics-survey/intelligent-forensics-in-next-generation-mobile-networks-evidence-meth-2603.29364.pdf",
     "size": "6.5 MB",
     "bytes": 6856650
   },
@@ -1954,40 +2082,40 @@
   {
     "title": "Perlustration On Mobile Forensics Tools 2204.03786",
     "category": "digital-forensics",
-    "subcategory": "mobile-forensics-survey/papers",
-    "path": "digital-forensics/mobile-forensics-survey/papers/perlustration-on-mobile-forensics-tools-2204.03786.pdf",
+    "subcategory": "mobile-forensics-survey",
+    "path": "digital-forensics/mobile-forensics-survey/perlustration-on-mobile-forensics-tools-2204.03786.pdf",
     "size": "177.4 KB",
     "bytes": 181612
   },
   {
     "title": "Privacy Aware Memory Forensics 2406.09005",
     "category": "digital-forensics",
-    "subcategory": "memory-forensics-survey/papers",
-    "path": "digital-forensics/memory-forensics-survey/papers/privacy-aware-memory-forensics-2406.09005.pdf",
+    "subcategory": "memory-forensics-survey",
+    "path": "digital-forensics/memory-forensics-survey/privacy-aware-memory-forensics-2406.09005.pdf",
     "size": "313.9 KB",
     "bytes": 321383
   },
   {
     "title": "Recent Advances In Digital Image And Video Forensics Anti Forensics An 2402.02089",
     "category": "digital-forensics",
-    "subcategory": "digital-forensics-survey/papers",
-    "path": "digital-forensics/digital-forensics-survey/papers/recent-advances-in-digital-image-and-video-forensics-anti-forensics-an-2402.02089.pdf",
+    "subcategory": "digital-forensics-survey",
+    "path": "digital-forensics/digital-forensics-survey/recent-advances-in-digital-image-and-video-forensics-anti-forensics-an-2402.02089.pdf",
     "size": "2.5 MB",
     "bytes": 2658092
   },
   {
     "title": "Research Trends Challenges And Emerging Topics Of Digital Forensics A 2108.04634",
     "category": "digital-forensics",
-    "subcategory": "digital-forensics-survey/papers",
-    "path": "digital-forensics/digital-forensics-survey/papers/research-trends-challenges-and-emerging-topics-of-digital-forensics-a-2108.04634.pdf",
+    "subcategory": "digital-forensics-survey",
+    "path": "digital-forensics/digital-forensics-survey/research-trends-challenges-and-emerging-topics-of-digital-forensics-a-2108.04634.pdf",
     "size": "1.0 MB",
     "bytes": 1095518
   },
   {
     "title": "Sok Timeline Based Event Reconstruction For Digital Forensics Terminol 2504.18131",
     "category": "digital-forensics",
-    "subcategory": "digital-forensics-survey/papers",
-    "path": "digital-forensics/digital-forensics-survey/papers/sok-timeline-based-event-reconstruction-for-digital-forensics-terminol-2504.18131.pdf",
+    "subcategory": "digital-forensics-survey",
+    "path": "digital-forensics/digital-forensics-survey/sok-timeline-based-event-reconstruction-for-digital-forensics-terminol-2504.18131.pdf",
     "size": "603.5 KB",
     "bytes": 617941
   },
@@ -2026,8 +2154,8 @@
   {
     "title": "The State Of The Art Forensic Techniques In Mobile Cloud Environment A 1611.09566",
     "category": "digital-forensics",
-    "subcategory": "mobile-forensics-survey/papers",
-    "path": "digital-forensics/mobile-forensics-survey/papers/the-state-of-the-art-forensic-techniques-in-mobile-cloud-environment-a-1611.09566.pdf",
+    "subcategory": "mobile-forensics-survey",
+    "path": "digital-forensics/mobile-forensics-survey/the-state-of-the-art-forensic-techniques-in-mobile-cloud-environment-a-1611.09566.pdf",
     "size": "395.0 KB",
     "bytes": 404484
   },
@@ -2162,32 +2290,32 @@
   {
     "title": "A View On Edge Caching Applications 1907.12359",
     "category": "distributed-systems",
-    "subcategory": "edge-caching-survey/papers",
-    "path": "distributed-systems/edge-caching-survey/papers/a-view-on-edge-caching-applications-1907.12359.pdf",
+    "subcategory": "edge-caching-survey",
+    "path": "distributed-systems/edge-caching-survey/a-view-on-edge-caching-applications-1907.12359.pdf",
     "size": "414.0 KB",
     "bytes": 423972
   },
   {
     "title": "Applying Machine Learning Techniques For Caching In Edge Networks A Co 2006.16864",
     "category": "distributed-systems",
-    "subcategory": "edge-caching-survey/papers",
-    "path": "distributed-systems/edge-caching-survey/papers/applying-machine-learning-techniques-for-caching-in-edge-networks-a-co-2006.16864.pdf",
+    "subcategory": "edge-caching-survey",
+    "path": "distributed-systems/edge-caching-survey/applying-machine-learning-techniques-for-caching-in-edge-networks-a-co-2006.16864.pdf",
     "size": "4.6 MB",
     "bytes": 4840160
   },
   {
     "title": "Architectures And Synchronization Techniques For Distributed Satellite 2203.08698",
     "category": "distributed-systems",
-    "subcategory": "distributed-systems-survey/papers",
-    "path": "distributed-systems/distributed-systems-survey/papers/architectures-and-synchronization-techniques-for-distributed-satellite-2203.08698.pdf",
+    "subcategory": "distributed-systems-survey",
+    "path": "distributed-systems/distributed-systems-survey/architectures-and-synchronization-techniques-for-distributed-satellite-2203.08698.pdf",
     "size": "1.6 MB",
     "bytes": 1670568
   },
   {
     "title": "Computation Offloading And Content Caching Delivery In Vehicular Edge 1912.07803",
     "category": "distributed-systems",
-    "subcategory": "edge-caching-survey/papers",
-    "path": "distributed-systems/edge-caching-survey/papers/computation-offloading-and-content-caching-delivery-in-vehicular-edge-1912.07803.pdf",
+    "subcategory": "edge-caching-survey",
+    "path": "distributed-systems/edge-caching-survey/computation-offloading-and-content-caching-delivery-in-vehicular-edge-1912.07803.pdf",
     "size": "2.0 MB",
     "bytes": 2124136
   },
@@ -2202,24 +2330,24 @@
   {
     "title": "Distributed Algorithms For Filtering Estimation And Fault Detection Ov 2609.29640",
     "category": "distributed-systems",
-    "subcategory": "distributed-systems-survey/papers",
-    "path": "distributed-systems/distributed-systems-survey/papers/distributed-algorithms-for-filtering-estimation-and-fault-detection-ov-2609.29640.pdf",
+    "subcategory": "distributed-systems-survey",
+    "path": "distributed-systems/distributed-systems-survey/distributed-algorithms-for-filtering-estimation-and-fault-detection-ov-2609.29640.pdf",
     "size": "6.0 MB",
     "bytes": 6307361
   },
   {
     "title": "Drawing The Boundaries Between Blockchain And Blockchain Like Systems 2409.18799",
     "category": "distributed-systems",
-    "subcategory": "distributed-systems-survey/papers",
-    "path": "distributed-systems/distributed-systems-survey/papers/drawing-the-boundaries-between-blockchain-and-blockchain-like-systems-2409.18799.pdf",
+    "subcategory": "distributed-systems-survey",
+    "path": "distributed-systems/distributed-systems-survey/drawing-the-boundaries-between-blockchain-and-blockchain-like-systems-2409.18799.pdf",
     "size": "3.6 MB",
     "bytes": 3727036
   },
   {
     "title": "Efficient Training Of Large Language Models On Distributed Infrastruct 2407.20018",
     "category": "distributed-systems",
-    "subcategory": "distributed-systems-survey/papers",
-    "path": "distributed-systems/distributed-systems-survey/papers/efficient-training-of-large-language-models-on-distributed-infrastruct-2407.20018.pdf",
+    "subcategory": "distributed-systems-survey",
+    "path": "distributed-systems/distributed-systems-survey/efficient-training-of-large-language-models-on-distributed-infrastruct-2407.20018.pdf",
     "size": "1.8 MB",
     "bytes": 1866434
   },
@@ -2282,8 +2410,8 @@
   {
     "title": "Rafting Towards Consensus Formation Control Of Distributed Dynamical S 2308.10097",
     "category": "distributed-systems",
-    "subcategory": "distributed-consensus-survey/papers",
-    "path": "distributed-systems/distributed-consensus-survey/papers/rafting-towards-consensus-formation-control-of-distributed-dynamical-s-2308.10097.pdf",
+    "subcategory": "distributed-consensus-survey",
+    "path": "distributed-systems/distributed-consensus-survey/rafting-towards-consensus-formation-control-of-distributed-dynamical-s-2308.10097.pdf",
     "size": "1.3 MB",
     "bytes": 1384396
   },
@@ -2410,24 +2538,24 @@
   {
     "title": "All One Needs To Know About Fog Computing And Related Edge Computing P 1808.05283",
     "category": "edge-computing",
-    "subcategory": "edge-computing-survey/papers",
-    "path": "edge-computing/edge-computing-survey/papers/all-one-needs-to-know-about-fog-computing-and-related-edge-computing-p-1808.05283.pdf",
+    "subcategory": "edge-computing-survey",
+    "path": "edge-computing/edge-computing-survey/all-one-needs-to-know-about-fog-computing-and-related-edge-computing-p-1808.05283.pdf",
     "size": "2.7 MB",
     "bytes": 2875849
   },
   {
     "title": "Characterizing Application Scheduling On Edge Fog And Cloud Computing 1904.10125",
     "category": "edge-computing",
-    "subcategory": "edge-computing-survey/papers",
-    "path": "edge-computing/edge-computing-survey/papers/characterizing-application-scheduling-on-edge-fog-and-cloud-computing-1904.10125.pdf",
+    "subcategory": "edge-computing-survey",
+    "path": "edge-computing/edge-computing-survey/characterizing-application-scheduling-on-edge-fog-and-cloud-computing-1904.10125.pdf",
     "size": "1.5 MB",
     "bytes": 1539647
   },
   {
     "title": "Collaborative Inference And Learning Between Edge Slms And Cloud Llms 2507.16731",
     "category": "edge-computing",
-    "subcategory": "edge-inference-survey/papers",
-    "path": "edge-computing/edge-inference-survey/papers/collaborative-inference-and-learning-between-edge-slms-and-cloud-llms-2507.16731.pdf",
+    "subcategory": "edge-inference-survey",
+    "path": "edge-computing/edge-inference-survey/collaborative-inference-and-learning-between-edge-slms-and-cloud-llms-2507.16731.pdf",
     "size": "5.6 MB",
     "bytes": 5845741
   },
@@ -2450,24 +2578,24 @@
   {
     "title": "Dag Based Task Orchestration For Edge Computing 2301.09278",
     "category": "edge-computing",
-    "subcategory": "edge-computing-survey/papers",
-    "path": "edge-computing/edge-computing-survey/papers/dag-based-task-orchestration-for-edge-computing-2301.09278.pdf",
+    "subcategory": "edge-computing-survey",
+    "path": "edge-computing/edge-computing-survey/dag-based-task-orchestration-for-edge-computing-2301.09278.pdf",
     "size": "3.0 MB",
     "bytes": 3170233
   },
   {
     "title": "Edge Cloud Collaborative Computing On Distributed Intelligence And Mod 2505.01821",
     "category": "edge-computing",
-    "subcategory": "edge-computing-survey/papers",
-    "path": "edge-computing/edge-computing-survey/papers/edge-cloud-collaborative-computing-on-distributed-intelligence-and-mod-2505.01821.pdf",
+    "subcategory": "edge-computing-survey",
+    "path": "edge-computing/edge-computing-survey/edge-cloud-collaborative-computing-on-distributed-intelligence-and-mod-2505.01821.pdf",
     "size": "3.1 MB",
     "bytes": 3283176
   },
   {
     "title": "Edge Intelligence Paving The Last Mile Of Artificial Intelligence With 1905.10083",
     "category": "edge-computing",
-    "subcategory": "edge-computing-survey/papers",
-    "path": "edge-computing/edge-computing-survey/papers/edge-intelligence-paving-the-last-mile-of-artificial-intelligence-with-1905.10083.pdf",
+    "subcategory": "edge-computing-survey",
+    "path": "edge-computing/edge-computing-survey/edge-intelligence-paving-the-last-mile-of-artificial-intelligence-with-1905.10083.pdf",
     "size": "3.6 MB",
     "bytes": 3814744
   },
@@ -2490,8 +2618,8 @@
   {
     "title": "Energy Efficient Deployment And Orchestration Of Computing Resources A 2209.14141",
     "category": "edge-computing",
-    "subcategory": "edge-computing-survey/papers",
-    "path": "edge-computing/edge-computing-survey/papers/energy-efficient-deployment-and-orchestration-of-computing-resources-a-2209.14141.pdf",
+    "subcategory": "edge-computing-survey",
+    "path": "edge-computing/edge-computing-survey/energy-efficient-deployment-and-orchestration-of-computing-resources-a-2209.14141.pdf",
     "size": "856.1 KB",
     "bytes": 876619
   },
@@ -2554,24 +2682,24 @@
   {
     "title": "Joint Quantization And Dynamic Partitioning For Context Aware Edge Vis 2611.14196",
     "category": "edge-computing",
-    "subcategory": "edge-computing-survey/papers",
-    "path": "edge-computing/edge-computing-survey/papers/joint-quantization-and-dynamic-partitioning-for-context-aware-edge-vis-2611.14196.pdf",
+    "subcategory": "edge-computing-survey",
+    "path": "edge-computing/edge-computing-survey/joint-quantization-and-dynamic-partitioning-for-context-aware-edge-vis-2611.14196.pdf",
     "size": "1.2 MB",
     "bytes": 1211329
   },
   {
     "title": "Lyapunov Based Analysis Of Functional Stability For Edge Computing Sys 2609.17569",
     "category": "edge-computing",
-    "subcategory": "edge-computing-survey/papers",
-    "path": "edge-computing/edge-computing-survey/papers/lyapunov-based-analysis-of-functional-stability-for-edge-computing-sys-2609.17569.pdf",
+    "subcategory": "edge-computing-survey",
+    "path": "edge-computing/edge-computing-survey/lyapunov-based-analysis-of-functional-stability-for-edge-computing-sys-2609.17569.pdf",
     "size": "445.1 KB",
     "bytes": 455797
   },
   {
     "title": "Mobility Aware Edge Computing Segmentation Towards Localized Orchestra 2110.07808",
     "category": "edge-computing",
-    "subcategory": "edge-computing-survey/papers",
-    "path": "edge-computing/edge-computing-survey/papers/mobility-aware-edge-computing-segmentation-towards-localized-orchestra-2110.07808.pdf",
+    "subcategory": "edge-computing-survey",
+    "path": "edge-computing/edge-computing-survey/mobility-aware-edge-computing-segmentation-towards-localized-orchestra-2110.07808.pdf",
     "size": "257.3 KB",
     "bytes": 263434
   },
@@ -2586,16 +2714,16 @@
   {
     "title": "Qeil V2 Heterogeneous Computing For Edge Intelligence Via Roofline Der 2602.06057",
     "category": "edge-computing",
-    "subcategory": "edge-computing-survey/papers",
-    "path": "edge-computing/edge-computing-survey/papers/qeil-v2-heterogeneous-computing-for-edge-intelligence-via-roofline-der-2602.06057.pdf",
+    "subcategory": "edge-computing-survey",
+    "path": "edge-computing/edge-computing-survey/qeil-v2-heterogeneous-computing-for-edge-intelligence-via-roofline-der-2602.06057.pdf",
     "size": "6.6 MB",
     "bytes": 6884303
   },
   {
     "title": "Reducing Cold Start Latency On The Webassembly Edge Via Locality And N 2611.12620",
     "category": "edge-computing",
-    "subcategory": "edge-computing-survey/papers",
-    "path": "edge-computing/edge-computing-survey/papers/reducing-cold-start-latency-on-the-webassembly-edge-via-locality-and-n-2611.12620.pdf",
+    "subcategory": "edge-computing-survey",
+    "path": "edge-computing/edge-computing-survey/reducing-cold-start-latency-on-the-webassembly-edge-via-locality-and-n-2611.12620.pdf",
     "size": "512.2 KB",
     "bytes": 524478
   },
@@ -2642,8 +2770,8 @@
   {
     "title": "A Construction Kit For Efficient Low Power Neural Network Accelerator 2106.12810",
     "category": "embedded-systems",
-    "subcategory": "low-power-design-survey/papers",
-    "path": "embedded-systems/low-power-design-survey/papers/a-construction-kit-for-efficient-low-power-neural-network-accelerator-2106.12810.pdf",
+    "subcategory": "low-power-design-survey",
+    "path": "embedded-systems/low-power-design-survey/a-construction-kit-for-efficient-low-power-neural-network-accelerator-2106.12810.pdf",
     "size": "1.1 MB",
     "bytes": 1191740
   },
@@ -2770,8 +2898,8 @@
   {
     "title": "Binarity At Low Metallicity Bloem A Spectroscopic Vlt Monitoring Surve 2407.14593",
     "category": "embedded-systems",
-    "subcategory": "low-power-design-survey/papers",
-    "path": "embedded-systems/low-power-design-survey/papers/binarity-at-low-metallicity-bloem-a-spectroscopic-vlt-monitoring-surve-2407.14593.pdf",
+    "subcategory": "low-power-design-survey",
+    "path": "embedded-systems/low-power-design-survey/binarity-at-low-metallicity-bloem-a-spectroscopic-vlt-monitoring-surve-2407.14593.pdf",
     "size": "4.1 MB",
     "bytes": 4293693
   },
@@ -2786,8 +2914,8 @@
   {
     "title": "Chirp Spread Spectrum Based Waveform Design And Detection Mechanisms F 2208.10274",
     "category": "embedded-systems",
-    "subcategory": "low-power-design-survey/papers",
-    "path": "embedded-systems/low-power-design-survey/papers/chirp-spread-spectrum-based-waveform-design-and-detection-mechanisms-f-2208.10274.pdf",
+    "subcategory": "low-power-design-survey",
+    "path": "embedded-systems/low-power-design-survey/chirp-spread-spectrum-based-waveform-design-and-detection-mechanisms-f-2208.10274.pdf",
     "size": "2.7 MB",
     "bytes": 2824493
   },
@@ -2818,8 +2946,8 @@
   {
     "title": "Efficient Deep Learning Infrastructures For Embedded Computing Systems 2411.01431",
     "category": "embedded-systems",
-    "subcategory": "embedded-systems-survey/papers",
-    "path": "embedded-systems/embedded-systems-survey/papers/efficient-deep-learning-infrastructures-for-embedded-computing-systems-2411.01431.pdf",
+    "subcategory": "embedded-systems-survey",
+    "path": "embedded-systems/embedded-systems-survey/efficient-deep-learning-infrastructures-for-embedded-computing-systems-2411.01431.pdf",
     "size": "8.5 MB",
     "bytes": 8959827
   },
@@ -2850,8 +2978,8 @@
   {
     "title": "Mitigating Foreground Bias To The Cmb Lensing Power Spectrum For A Cmb 2112.02109",
     "category": "embedded-systems",
-    "subcategory": "low-power-design-survey/papers",
-    "path": "embedded-systems/low-power-design-survey/papers/mitigating-foreground-bias-to-the-cmb-lensing-power-spectrum-for-a-cmb-2112.02109.pdf",
+    "subcategory": "low-power-design-survey",
+    "path": "embedded-systems/low-power-design-survey/mitigating-foreground-bias-to-the-cmb-lensing-power-spectrum-for-a-cmb-2112.02109.pdf",
     "size": "1.7 MB",
     "bytes": 1785175
   },
@@ -2866,8 +2994,8 @@
   {
     "title": "On Benchmarking Embedded Linux Flash File Systems 1208.6391",
     "category": "embedded-systems",
-    "subcategory": "embedded-systems-survey/papers",
-    "path": "embedded-systems/embedded-systems-survey/papers/on-benchmarking-embedded-linux-flash-file-systems-1208.6391.pdf",
+    "subcategory": "embedded-systems-survey",
+    "path": "embedded-systems/embedded-systems-survey/on-benchmarking-embedded-linux-flash-file-systems-1208.6391.pdf",
     "size": "426.6 KB",
     "bytes": 436821
   },
@@ -2930,8 +3058,8 @@
   {
     "title": "A Multi Interface Firmware Acquisition And Validation Methodology For 2605.11040",
     "category": "firmware",
-    "subcategory": "firmware-security-survey/papers",
-    "path": "firmware/firmware-security-survey/papers/a-multi-interface-firmware-acquisition-and-validation-methodology-for-2605.11040.pdf",
+    "subcategory": "firmware-security-survey",
+    "path": "firmware/firmware-security-survey/a-multi-interface-firmware-acquisition-and-validation-methodology-for-2605.11040.pdf",
     "size": "634.4 KB",
     "bytes": 649662
   },
@@ -2954,16 +3082,16 @@
   {
     "title": "Argxtract Deriving Iot Security Configurations Via Automated Static An 2105.03135",
     "category": "firmware",
-    "subcategory": "firmware-security-survey/papers",
-    "path": "firmware/firmware-security-survey/papers/argxtract-deriving-iot-security-configurations-via-automated-static-an-2105.03135.pdf",
+    "subcategory": "firmware-security-survey",
+    "path": "firmware/firmware-security-survey/argxtract-deriving-iot-security-configurations-via-automated-static-an-2105.03135.pdf",
     "size": "425.3 KB",
     "bytes": 435508
   },
   {
     "title": "Autonomous Vehicle Security A Deep Dive Into Threat Modeling 2412.15348",
     "category": "firmware",
-    "subcategory": "firmware-security-survey/papers",
-    "path": "firmware/firmware-security-survey/papers/autonomous-vehicle-security-a-deep-dive-into-threat-modeling-2412.15348.pdf",
+    "subcategory": "firmware-security-survey",
+    "path": "firmware/firmware-security-survey/autonomous-vehicle-security-a-deep-dive-into-threat-modeling-2412.15348.pdf",
     "size": "1.1 MB",
     "bytes": 1178271
   },
@@ -2986,8 +3114,8 @@
   {
     "title": "Detecting Architectural Drift In Safety Critical Firmware Through Runt 2607.03135",
     "category": "firmware",
-    "subcategory": "firmware-security-survey/papers",
-    "path": "firmware/firmware-security-survey/papers/detecting-architectural-drift-in-safety-critical-firmware-through-runt-2607.03135.pdf",
+    "subcategory": "firmware-security-survey",
+    "path": "firmware/firmware-security-survey/detecting-architectural-drift-in-safety-critical-firmware-through-runt-2607.03135.pdf",
     "size": "1.0 MB",
     "bytes": 1067571
   },
@@ -3050,24 +3178,24 @@
   {
     "title": "One Bad Apple Spoils The Barrel Understanding The Security Risks Intro 2212.13716",
     "category": "firmware",
-    "subcategory": "firmware-security-survey/papers",
-    "path": "firmware/firmware-security-survey/papers/one-bad-apple-spoils-the-barrel-understanding-the-security-risks-intro-2212.13716.pdf",
+    "subcategory": "firmware-security-survey",
+    "path": "firmware/firmware-security-survey/one-bad-apple-spoils-the-barrel-understanding-the-security-risks-intro-2212.13716.pdf",
     "size": "12.3 MB",
     "bytes": 12918873
   },
   {
     "title": "Paccor4Esp Embedded Device Security Attestation Using Platform Attribu 2407.14286",
     "category": "firmware",
-    "subcategory": "firmware-security-survey/papers",
-    "path": "firmware/firmware-security-survey/papers/paccor4esp-embedded-device-security-attestation-using-platform-attribu-2407.14286.pdf",
+    "subcategory": "firmware-security-survey",
+    "path": "firmware/firmware-security-survey/paccor4esp-embedded-device-security-attestation-using-platform-attribu-2407.14286.pdf",
     "size": "732.5 KB",
     "bytes": 750031
   },
   {
     "title": "Peacock Uefi Firmware Runtime Observability Layer For Detection And Re 2601.07402",
     "category": "firmware",
-    "subcategory": "firmware-security-survey/papers",
-    "path": "firmware/firmware-security-survey/papers/peacock-uefi-firmware-runtime-observability-layer-for-detection-and-re-2601.07402.pdf",
+    "subcategory": "firmware-security-survey",
+    "path": "firmware/firmware-security-survey/peacock-uefi-firmware-runtime-observability-layer-for-detection-and-re-2601.07402.pdf",
     "size": "485.0 KB",
     "bytes": 496691
   },
@@ -3114,8 +3242,8 @@
   {
     "title": "Uefi Memory Forensics A Framework For Uefi Threat Analysis 2501.16962",
     "category": "firmware",
-    "subcategory": "firmware-analysis-survey/papers",
-    "path": "firmware/firmware-analysis-survey/papers/uefi-memory-forensics-a-framework-for-uefi-threat-analysis-2501.16962.pdf",
+    "subcategory": "firmware-analysis-survey",
+    "path": "firmware/firmware-analysis-survey/uefi-memory-forensics-a-framework-for-uefi-threat-analysis-2501.16962.pdf",
     "size": "7.2 MB",
     "bytes": 7575840
   },
@@ -3242,8 +3370,8 @@
   {
     "title": "Comparing The Structures And Characteristics Of Different Game Social 2106.12264",
     "category": "game-development",
-    "subcategory": "game-ai-survey/papers",
-    "path": "game-development/game-ai-survey/papers/comparing-the-structures-and-characteristics-of-different-game-social-2106.12264.pdf",
+    "subcategory": "game-ai-survey",
+    "path": "game-development/game-ai-survey/comparing-the-structures-and-characteristics-of-different-game-social-2106.12264.pdf",
     "size": "1.1 MB",
     "bytes": 1131228
   },
@@ -3258,8 +3386,8 @@
   {
     "title": "Exploring Gender And Racial Ethnic Bias Against Video Game Streamers C 2312.00610",
     "category": "game-development",
-    "subcategory": "video-games-survey/papers",
-    "path": "game-development/video-games-survey/papers/exploring-gender-and-racial-ethnic-bias-against-video-game-streamers-c-2312.00610.pdf",
+    "subcategory": "video-games-survey",
+    "path": "game-development/video-games-survey/exploring-gender-and-racial-ethnic-bias-against-video-game-streamers-c-2312.00610.pdf",
     "size": "509.4 KB",
     "bytes": 521582
   },
@@ -3274,16 +3402,16 @@
   {
     "title": "General Video Game Ai A Multi Track Framework For Evaluating Agents Ga 1802.10363",
     "category": "game-development",
-    "subcategory": "video-games-survey/papers",
-    "path": "game-development/video-games-survey/papers/general-video-game-ai-a-multi-track-framework-for-evaluating-agents-ga-1802.10363.pdf",
+    "subcategory": "video-games-survey",
+    "path": "game-development/video-games-survey/general-video-game-ai-a-multi-track-framework-for-evaluating-agents-ga-1802.10363.pdf",
     "size": "836.8 KB",
     "bytes": 856842
   },
   {
     "title": "Graphchase A Platform And Benchmark For Urban Network Security Games 2501.17559",
     "category": "game-development",
-    "subcategory": "video-games-survey/papers",
-    "path": "game-development/video-games-survey/papers/graphchase-a-platform-and-benchmark-for-urban-network-security-games-2501.17559.pdf",
+    "subcategory": "video-games-survey",
+    "path": "game-development/video-games-survey/graphchase-a-platform-and-benchmark-for-urban-network-security-games-2501.17559.pdf",
     "size": "3.8 MB",
     "bytes": 3965179
   },
@@ -3394,8 +3522,8 @@
   {
     "title": "The Morality Game An Online Multiplayer Platform To Standardize Expedi 2606.24037",
     "category": "game-development",
-    "subcategory": "game-ai-survey/papers",
-    "path": "game-development/game-ai-survey/papers/the-morality-game-an-online-multiplayer-platform-to-standardize-expedi-2606.24037.pdf",
+    "subcategory": "game-ai-survey",
+    "path": "game-development/game-ai-survey/the-morality-game-an-online-multiplayer-platform-to-standardize-expedi-2606.24037.pdf",
     "size": "991.1 KB",
     "bytes": 1014884
   },
@@ -3434,16 +3562,16 @@
   {
     "title": "Visualization In Motion In Video Games For Different Types Of Data 2409.07696",
     "category": "game-development",
-    "subcategory": "video-games-survey/papers",
-    "path": "game-development/video-games-survey/papers/visualization-in-motion-in-video-games-for-different-types-of-data-2409.07696.pdf",
+    "subcategory": "video-games-survey",
+    "path": "game-development/video-games-survey/visualization-in-motion-in-video-games-for-different-types-of-data-2409.07696.pdf",
     "size": "3.4 MB",
     "bytes": 3615443
   },
   {
     "title": "A Hamiltonian Post Born Three Dimensional On The Fly Ray Tracing Algor 2405.12913",
     "category": "graphics",
-    "subcategory": "ray-tracing-survey/papers",
-    "path": "graphics/ray-tracing-survey/papers/a-hamiltonian-post-born-three-dimensional-on-the-fly-ray-tracing-algor-2405.12913.pdf",
+    "subcategory": "ray-tracing-survey",
+    "path": "graphics/ray-tracing-survey/a-hamiltonian-post-born-three-dimensional-on-the-fly-ray-tracing-algor-2405.12913.pdf",
     "size": "2.7 MB",
     "bytes": 2849104
   },
@@ -3530,8 +3658,8 @@
   {
     "title": "Dynamic Sampling Rate Harnessing Frame Coherence In Graphics Applicati 2202.10533",
     "category": "graphics",
-    "subcategory": "computer-graphics-survey/papers",
-    "path": "graphics/computer-graphics-survey/papers/dynamic-sampling-rate-harnessing-frame-coherence-in-graphics-applicati-2202.10533.pdf",
+    "subcategory": "computer-graphics-survey",
+    "path": "graphics/computer-graphics-survey/dynamic-sampling-rate-harnessing-frame-coherence-in-graphics-applicati-2202.10533.pdf",
     "size": "3.5 MB",
     "bytes": 3636310
   },
@@ -3618,16 +3746,16 @@
   {
     "title": "Rtgpu Real Time Computing With Graphics Processing Units 2507.06069",
     "category": "graphics",
-    "subcategory": "computer-graphics-survey/papers",
-    "path": "graphics/computer-graphics-survey/papers/rtgpu-real-time-computing-with-graphics-processing-units-2507.06069.pdf",
+    "subcategory": "computer-graphics-survey",
+    "path": "graphics/computer-graphics-survey/rtgpu-real-time-computing-with-graphics-processing-units-2507.06069.pdf",
     "size": "380.1 KB",
     "bytes": 389252
   },
   {
     "title": "Sex And Gender In The Computer Graphics Research Literature 2206.00480",
     "category": "graphics",
-    "subcategory": "computer-graphics-survey/papers",
-    "path": "graphics/computer-graphics-survey/papers/sex-and-gender-in-the-computer-graphics-research-literature-2206.00480.pdf",
+    "subcategory": "computer-graphics-survey",
+    "path": "graphics/computer-graphics-survey/sex-and-gender-in-the-computer-graphics-research-literature-2206.00480.pdf",
     "size": "87.9 KB",
     "bytes": 89964
   },
@@ -3642,8 +3770,8 @@
   {
     "title": "State Of The Art On Neural Rendering 2004.03805",
     "category": "graphics",
-    "subcategory": "neural-rendering-survey/papers",
-    "path": "graphics/neural-rendering-survey/papers/state-of-the-art-on-neural-rendering-2004.03805.pdf",
+    "subcategory": "neural-rendering-survey",
+    "path": "graphics/neural-rendering-survey/state-of-the-art-on-neural-rendering-2004.03805.pdf",
     "size": "3.8 MB",
     "bytes": 3964343
   },
@@ -3698,8 +3826,8 @@
   {
     "title": "Towards Better User Studies In Computer Graphics And Vision 2206.11461",
     "category": "graphics",
-    "subcategory": "computer-graphics-survey/papers",
-    "path": "graphics/computer-graphics-survey/papers/towards-better-user-studies-in-computer-graphics-and-vision-2206.11461.pdf",
+    "subcategory": "computer-graphics-survey",
+    "path": "graphics/computer-graphics-survey/towards-better-user-studies-in-computer-graphics-and-vision-2206.11461.pdf",
     "size": "648.6 KB",
     "bytes": 664152
   },
@@ -3786,8 +3914,8 @@
   {
     "title": "Application Specific Power Side Channel Attacks And Countermeasures A 2512.23785",
     "category": "hardware",
-    "subcategory": "side-channel-attacks-survey/papers",
-    "path": "hardware/side-channel-attacks-survey/papers/application-specific-power-side-channel-attacks-and-countermeasures-a-2512.23785.pdf",
+    "subcategory": "side-channel-attacks-survey",
+    "path": "hardware/side-channel-attacks-survey/application-specific-power-side-channel-attacks-and-countermeasures-a-2512.23785.pdf",
     "size": "4.7 MB",
     "bytes": 4979154
   },
@@ -3834,8 +3962,8 @@
   {
     "title": "Hardware And Software Implementation Of Image Security Algorithms With 2612.05126",
     "category": "hardware",
-    "subcategory": "hardware-security-survey/papers",
-    "path": "hardware/hardware-security-survey/papers/hardware-and-software-implementation-of-image-security-algorithms-with-2612.05126.pdf",
+    "subcategory": "hardware-security-survey",
+    "path": "hardware/hardware-security-survey/hardware-and-software-implementation-of-image-security-algorithms-with-2612.05126.pdf",
     "size": "123.8 KB",
     "bytes": 126797
   },
@@ -3850,16 +3978,16 @@
   {
     "title": "Hw Embedded Systems Security 1610.00632",
     "category": "hardware",
-    "subcategory": "hardware-security-survey/papers",
-    "path": "hardware/hardware-security-survey/papers/hw-embedded-systems-security-1610.00632.pdf",
+    "subcategory": "hardware-security-survey",
+    "path": "hardware/hardware-security-survey/hw-embedded-systems-security-1610.00632.pdf",
     "size": "689.0 KB",
     "bytes": 705568
   },
   {
     "title": "Hw Evolutionary Large Language Models For Hardware Security A C 2404.16651",
     "category": "hardware",
-    "subcategory": "hardware-security-survey/papers",
-    "path": "hardware/hardware-security-survey/papers/hw-evolutionary-large-language-models-for-hardware-security-a-c-2404.16651.pdf",
+    "subcategory": "hardware-security-survey",
+    "path": "hardware/hardware-security-survey/hw-evolutionary-large-language-models-for-hardware-security-a-c-2404.16651.pdf",
     "size": "609.9 KB",
     "bytes": 624516
   },
@@ -3874,16 +4002,16 @@
   {
     "title": "Hw Side Channel Aware Fuzzing 1908.05012",
     "category": "hardware",
-    "subcategory": "side-channel-attacks-survey/papers",
-    "path": "hardware/side-channel-attacks-survey/papers/hw-side-channel-aware-fuzzing-1908.05012.pdf",
+    "subcategory": "side-channel-attacks-survey",
+    "path": "hardware/side-channel-attacks-survey/hw-side-channel-aware-fuzzing-1908.05012.pdf",
     "size": "1.0 MB",
     "bytes": 1085898
   },
   {
     "title": "Hw Side Channel Oscilloscope 1103.1824",
     "category": "hardware",
-    "subcategory": "side-channel-attacks-survey/papers",
-    "path": "hardware/side-channel-attacks-survey/papers/hw-side-channel-oscilloscope-1103.1824.pdf",
+    "subcategory": "side-channel-attacks-survey",
+    "path": "hardware/side-channel-attacks-survey/hw-side-channel-oscilloscope-1103.1824.pdf",
     "size": "247.6 KB",
     "bytes": 253504
   },
@@ -3922,8 +4050,8 @@
   {
     "title": "Microarchitectural Security Of Aws Firecracker Vmm For Serverless Clou 2311.15999",
     "category": "hardware",
-    "subcategory": "hardware-security-survey/papers",
-    "path": "hardware/hardware-security-survey/papers/microarchitectural-security-of-aws-firecracker-vmm-for-serverless-clou-2311.15999.pdf",
+    "subcategory": "hardware-security-survey",
+    "path": "hardware/hardware-security-survey/microarchitectural-security-of-aws-firecracker-vmm-for-serverless-clou-2311.15999.pdf",
     "size": "790.4 KB",
     "bytes": 809414
   },
@@ -3970,8 +4098,8 @@
   {
     "title": "Real Time Fpga Based Cnns For Detection Classification And Tracking In 2509.04153",
     "category": "hardware",
-    "subcategory": "fpga-design-survey/papers",
-    "path": "hardware/fpga-design-survey/papers/real-time-fpga-based-cnns-for-detection-classification-and-tracking-in-2509.04153.pdf",
+    "subcategory": "fpga-design-survey",
+    "path": "hardware/fpga-design-survey/real-time-fpga-based-cnns-for-detection-classification-and-tracking-in-2509.04153.pdf",
     "size": "1.7 MB",
     "bytes": 1791452
   },
@@ -4058,8 +4186,8 @@
   {
     "title": "Test Driving Risc V Vector Hardware For Hpc 2304.10319",
     "category": "hardware",
-    "subcategory": "hardware-security-survey/papers",
-    "path": "hardware/hardware-security-survey/papers/test-driving-risc-v-vector-hardware-for-hpc-2304.10319.pdf",
+    "subcategory": "hardware-security-survey",
+    "path": "hardware/hardware-security-survey/test-driving-risc-v-vector-hardware-for-hpc-2304.10319.pdf",
     "size": "368.3 KB",
     "bytes": 377111
   },
@@ -4130,16 +4258,16 @@
   {
     "title": "Advanced Spike Sorting Approaches In Implantable Vlsi Wireless Brain C 2309.00913",
     "category": "human-computer-interaction",
-    "subcategory": "brain-computer-interface-survey/papers",
-    "path": "human-computer-interaction/brain-computer-interface-survey/papers/advanced-spike-sorting-approaches-in-implantable-vlsi-wireless-brain-c-2309.00913.pdf",
+    "subcategory": "brain-computer-interface-survey",
+    "path": "human-computer-interaction/brain-computer-interface-survey/advanced-spike-sorting-approaches-in-implantable-vlsi-wireless-brain-c-2309.00913.pdf",
     "size": "1.6 MB",
     "bytes": 1720714
   },
   {
     "title": "Behavioural Gap Assessment Of Human Vehicle Interaction In Real And Vi 2407.04070",
     "category": "human-computer-interaction",
-    "subcategory": "human-computer-interaction-survey/papers",
-    "path": "human-computer-interaction/human-computer-interaction-survey/papers/behavioural-gap-assessment-of-human-vehicle-interaction-in-real-and-vi-2407.04070.pdf",
+    "subcategory": "human-computer-interaction-survey",
+    "path": "human-computer-interaction/human-computer-interaction-survey/behavioural-gap-assessment-of-human-vehicle-interaction-in-real-and-vi-2407.04070.pdf",
     "size": "4.1 MB",
     "bytes": 4312052
   },
@@ -4178,8 +4306,8 @@
   {
     "title": "Co Located Human Human Interaction Analysis Using Nonverbal Cues A Sur 2207.10574",
     "category": "human-computer-interaction",
-    "subcategory": "human-computer-interaction-survey/papers",
-    "path": "human-computer-interaction/human-computer-interaction-survey/papers/co-located-human-human-interaction-analysis-using-nonverbal-cues-a-sur-2207.10574.pdf",
+    "subcategory": "human-computer-interaction-survey",
+    "path": "human-computer-interaction/human-computer-interaction-survey/co-located-human-human-interaction-analysis-using-nonverbal-cues-a-sur-2207.10574.pdf",
     "size": "10.7 MB",
     "bytes": 11240017
   },
@@ -4202,8 +4330,8 @@
   {
     "title": "Exploring Interactions Between Trust Anthropomorphism And Relationship 2108.01923",
     "category": "human-computer-interaction",
-    "subcategory": "human-computer-interaction-survey/papers",
-    "path": "human-computer-interaction/human-computer-interaction-survey/papers/exploring-interactions-between-trust-anthropomorphism-and-relationship-2108.01923.pdf",
+    "subcategory": "human-computer-interaction-survey",
+    "path": "human-computer-interaction/human-computer-interaction-survey/exploring-interactions-between-trust-anthropomorphism-and-relationship-2108.01923.pdf",
     "size": "586.1 KB",
     "bytes": 600191
   },
@@ -4226,8 +4354,8 @@
   {
     "title": "Human Ai Interactions And The Psychological Triad A Multi Domain Surve 2510.17753",
     "category": "human-computer-interaction",
-    "subcategory": "human-computer-interaction-survey/papers",
-    "path": "human-computer-interaction/human-computer-interaction-survey/papers/human-ai-interactions-and-the-psychological-triad-a-multi-domain-surve-2510.17753.pdf",
+    "subcategory": "human-computer-interaction-survey",
+    "path": "human-computer-interaction/human-computer-interaction-survey/human-ai-interactions-and-the-psychological-triad-a-multi-domain-surve-2510.17753.pdf",
     "size": "8.0 MB",
     "bytes": 8418961
   },
@@ -4258,24 +4386,24 @@
   {
     "title": "Modular 3D Interface Design For Accessible Vr Applications 2304.10541",
     "category": "human-computer-interaction",
-    "subcategory": "brain-computer-interface-survey/papers",
-    "path": "human-computer-interaction/brain-computer-interface-survey/papers/modular-3d-interface-design-for-accessible-vr-applications-2304.10541.pdf",
+    "subcategory": "brain-computer-interface-survey",
+    "path": "human-computer-interaction/brain-computer-interface-survey/modular-3d-interface-design-for-accessible-vr-applications-2304.10541.pdf",
     "size": "221.9 KB",
     "bytes": 227247
   },
   {
     "title": "Multi Satellite Mimo Systems For Direct User Satellite Communications 2407.00196",
     "category": "human-computer-interaction",
-    "subcategory": "user-experience-survey/papers",
-    "path": "human-computer-interaction/user-experience-survey/papers/multi-satellite-mimo-systems-for-direct-user-satellite-communications-2407.00196.pdf",
+    "subcategory": "user-experience-survey",
+    "path": "human-computer-interaction/user-experience-survey/multi-satellite-mimo-systems-for-direct-user-satellite-communications-2407.00196.pdf",
     "size": "1.6 MB",
     "bytes": 1725045
   },
   {
     "title": "Objectems Electrical Muscle Stimulation Without Electrodes On The User 2607.25084",
     "category": "human-computer-interaction",
-    "subcategory": "user-experience-survey/papers",
-    "path": "human-computer-interaction/user-experience-survey/papers/objectems-electrical-muscle-stimulation-without-electrodes-on-the-user-2607.25084.pdf",
+    "subcategory": "user-experience-survey",
+    "path": "human-computer-interaction/user-experience-survey/objectems-electrical-muscle-stimulation-without-electrodes-on-the-user-2607.25084.pdf",
     "size": "6.2 MB",
     "bytes": 6497680
   },
@@ -4330,8 +4458,8 @@
   {
     "title": "Vocabuild An Accessible Augmented Tangible Interface For Gamified Voca 2509.11027",
     "category": "human-computer-interaction",
-    "subcategory": "brain-computer-interface-survey/papers",
-    "path": "human-computer-interaction/brain-computer-interface-survey/papers/vocabuild-an-accessible-augmented-tangible-interface-for-gamified-voca-2509.11027.pdf",
+    "subcategory": "brain-computer-interface-survey",
+    "path": "human-computer-interaction/brain-computer-interface-survey/vocabuild-an-accessible-augmented-tangible-interface-for-gamified-voca-2509.11027.pdf",
     "size": "1.6 MB",
     "bytes": 1652917
   },
@@ -4434,8 +4562,8 @@
   {
     "title": "Analyzing Consumer Iot Traffic From Security And Privacy Perspectives 2403.16149",
     "category": "internet-of-things",
-    "subcategory": "iot-security-survey/papers",
-    "path": "internet-of-things/iot-security-survey/papers/analyzing-consumer-iot-traffic-from-security-and-privacy-perspectives-2403.16149.pdf",
+    "subcategory": "iot-security-survey",
+    "path": "internet-of-things/iot-security-survey/analyzing-consumer-iot-traffic-from-security-and-privacy-perspectives-2403.16149.pdf",
     "size": "4.7 MB",
     "bytes": 4906367
   },
@@ -4450,8 +4578,8 @@
   {
     "title": "Ask The Experts What Should Be On An Iot Privacy And Security Label 2002.04631",
     "category": "internet-of-things",
-    "subcategory": "iot-security-survey/papers",
-    "path": "internet-of-things/iot-security-survey/papers/ask-the-experts-what-should-be-on-an-iot-privacy-and-security-label-2002.04631.pdf",
+    "subcategory": "iot-security-survey",
+    "path": "internet-of-things/iot-security-survey/ask-the-experts-what-should-be-on-an-iot-privacy-and-security-label-2002.04631.pdf",
     "size": "3.0 MB",
     "bytes": 3160343
   },
@@ -4466,16 +4594,16 @@
   {
     "title": "Current Lightweight Cryptography Protocols In Smart City Iot Networks 2010.00852",
     "category": "internet-of-things",
-    "subcategory": "iot-protocols-survey/papers",
-    "path": "internet-of-things/iot-protocols-survey/papers/current-lightweight-cryptography-protocols-in-smart-city-iot-networks-2010.00852.pdf",
+    "subcategory": "iot-protocols-survey",
+    "path": "internet-of-things/iot-protocols-survey/current-lightweight-cryptography-protocols-in-smart-city-iot-networks-2010.00852.pdf",
     "size": "528.8 KB",
     "bytes": 541531
   },
   {
     "title": "Discovering And Understanding The Security Hazards In The Interactions 1811.03241",
     "category": "internet-of-things",
-    "subcategory": "iot-security-survey/papers",
-    "path": "internet-of-things/iot-security-survey/papers/discovering-and-understanding-the-security-hazards-in-the-interactions-1811.03241.pdf",
+    "subcategory": "iot-security-survey",
+    "path": "internet-of-things/iot-security-survey/discovering-and-understanding-the-security-hazards-in-the-interactions-1811.03241.pdf",
     "size": "5.6 MB",
     "bytes": 5894385
   },
@@ -4522,8 +4650,8 @@
   {
     "title": "Internet Service Providers And Individuals Attitudes Barriers And Ince 2210.02137",
     "category": "internet-of-things",
-    "subcategory": "internet-of-things-survey/papers",
-    "path": "internet-of-things/internet-of-things-survey/papers/internet-service-providers-and-individuals-attitudes-barriers-and-ince-2210.02137.pdf",
+    "subcategory": "internet-of-things-survey",
+    "path": "internet-of-things/internet-of-things-survey/internet-service-providers-and-individuals-attitudes-barriers-and-ince-2210.02137.pdf",
     "size": "472.1 KB",
     "bytes": 483381
   },
@@ -4554,40 +4682,40 @@
   {
     "title": "Machine Learning Based Solutions For Security Of Internet Of Things Io 2004.05289",
     "category": "internet-of-things",
-    "subcategory": "internet-of-things-survey/papers",
-    "path": "internet-of-things/internet-of-things-survey/papers/machine-learning-based-solutions-for-security-of-internet-of-things-io-2004.05289.pdf",
+    "subcategory": "internet-of-things-survey",
+    "path": "internet-of-things/internet-of-things-survey/machine-learning-based-solutions-for-security-of-internet-of-things-io-2004.05289.pdf",
     "size": "2.2 MB",
     "bytes": 2295991
   },
   {
     "title": "Perspectives Of Non Expert Users On Cyber Security And Privacy An Anal 2206.02156",
     "category": "internet-of-things",
-    "subcategory": "iot-security-survey/papers",
-    "path": "internet-of-things/iot-security-survey/papers/perspectives-of-non-expert-users-on-cyber-security-and-privacy-an-anal-2206.02156.pdf",
+    "subcategory": "iot-security-survey",
+    "path": "internet-of-things/iot-security-survey/perspectives-of-non-expert-users-on-cyber-security-and-privacy-an-anal-2206.02156.pdf",
     "size": "1.8 MB",
     "bytes": 1860826
   },
   {
     "title": "Reducing Communication Overhead In The Iot Edge Cloud Continuum A Surv 2404.19492",
     "category": "internet-of-things",
-    "subcategory": "iot-security-survey/papers",
-    "path": "internet-of-things/iot-security-survey/papers/reducing-communication-overhead-in-the-iot-edge-cloud-continuum-a-surv-2404.19492.pdf",
+    "subcategory": "iot-security-survey",
+    "path": "internet-of-things/iot-security-survey/reducing-communication-overhead-in-the-iot-edge-cloud-continuum-a-surv-2404.19492.pdf",
     "size": "1.6 MB",
     "bytes": 1720803
   },
   {
     "title": "Risk And Threat Mitigation Techniques In Internet Of Things Iot Enviro 2310.01676",
     "category": "internet-of-things",
-    "subcategory": "internet-of-things-survey/papers",
-    "path": "internet-of-things/internet-of-things-survey/papers/risk-and-threat-mitigation-techniques-in-internet-of-things-iot-enviro-2310.01676.pdf",
+    "subcategory": "internet-of-things-survey",
+    "path": "internet-of-things/internet-of-things-survey/risk-and-threat-mitigation-techniques-in-internet-of-things-iot-enviro-2310.01676.pdf",
     "size": "1.7 MB",
     "bytes": 1808919
   },
   {
     "title": "Rtfm How Hard Are Iot Platform Providers Making It For Their Developer 2409.02735",
     "category": "internet-of-things",
-    "subcategory": "iot-security-survey/papers",
-    "path": "internet-of-things/iot-security-survey/papers/rtfm-how-hard-are-iot-platform-providers-making-it-for-their-developer-2409.02735.pdf",
+    "subcategory": "iot-security-survey",
+    "path": "internet-of-things/iot-security-survey/rtfm-how-hard-are-iot-platform-providers-making-it-for-their-developer-2409.02735.pdf",
     "size": "1.4 MB",
     "bytes": 1419056
   },
@@ -5304,10 +5432,10 @@
     "bytes": 189893
   },
   {
-    "title": "An Introduction To Virtual Spatial Graph Theory 0608739",
+    "title": "An Introduction To Virtual Spatial Graph Theory 0608739 Book",
     "category": "math",
-    "subcategory": "graph-theory-survey/papers",
-    "path": "math/graph-theory-survey/papers/an-introduction-to-virtual-spatial-graph-theory-0608739.pdf",
+    "subcategory": "graph-theory-survey",
+    "path": "math/graph-theory-survey/an-introduction-to-virtual-spatial-graph-theory-0608739-book.pdf",
     "size": "185.4 KB",
     "bytes": 189893
   },
@@ -5330,8 +5458,8 @@
   {
     "title": "Constructive Graph Theory Generation Methods Structure And Dynamic Cha 2011.10984",
     "category": "math",
-    "subcategory": "graph-theory-survey/papers",
-    "path": "math/graph-theory-survey/papers/constructive-graph-theory-generation-methods-structure-and-dynamic-cha-2011.10984.pdf",
+    "subcategory": "graph-theory-survey",
+    "path": "math/graph-theory-survey/constructive-graph-theory-generation-methods-structure-and-dynamic-cha-2011.10984.pdf",
     "size": "202.9 KB",
     "bytes": 207730
   },
@@ -5498,8 +5626,8 @@
   {
     "title": "Numerical Methods For Backward Stochastic Differential Equations A Sur 2101.08936",
     "category": "math",
-    "subcategory": "numerical-methods-survey/papers",
-    "path": "math/numerical-methods-survey/papers/numerical-methods-for-backward-stochastic-differential-equations-a-sur-2101.08936.pdf",
+    "subcategory": "numerical-methods-survey",
+    "path": "math/numerical-methods-survey/numerical-methods-for-backward-stochastic-differential-equations-a-sur-2101.08936.pdf",
     "size": "724.5 KB",
     "bytes": 741870
   },
@@ -5562,8 +5690,8 @@
   {
     "title": "The Probability Of Vacuum Metastability And Artificial Vacuum Decay Ex 2510.16043",
     "category": "math",
-    "subcategory": "probability-theory-survey/papers",
-    "path": "math/probability-theory-survey/papers/the-probability-of-vacuum-metastability-and-artificial-vacuum-decay-ex-2510.16043.pdf",
+    "subcategory": "probability-theory-survey",
+    "path": "math/probability-theory-survey/the-probability-of-vacuum-metastability-and-artificial-vacuum-decay-ex-2510.16043.pdf",
     "size": "483.6 KB",
     "bytes": 495169
   },
@@ -5626,16 +5754,16 @@
   {
     "title": "Applications Of Generative Ai Gai For Mobile And Wireless Networking A 2405.20024",
     "category": "mobile-development",
-    "subcategory": "mobile-applications-survey/papers",
-    "path": "mobile-development/mobile-applications-survey/papers/applications-of-generative-ai-gai-for-mobile-and-wireless-networking-a-2405.20024.pdf",
+    "subcategory": "mobile-applications-survey",
+    "path": "mobile-development/mobile-applications-survey/applications-of-generative-ai-gai-for-mobile-and-wireless-networking-a-2405.20024.pdf",
     "size": "11.6 MB",
     "bytes": 12203487
   },
   {
     "title": "Automated Assessment In Mobile Programming Courses Leveraging Github C 2504.04230",
     "category": "mobile-development",
-    "subcategory": "mobile-applications-survey/papers",
-    "path": "mobile-development/mobile-applications-survey/papers/automated-assessment-in-mobile-programming-courses-leveraging-github-c-2504.04230.pdf",
+    "subcategory": "mobile-applications-survey",
+    "path": "mobile-development/mobile-applications-survey/automated-assessment-in-mobile-programming-courses-leveraging-github-c-2504.04230.pdf",
     "size": "1020.2 KB",
     "bytes": 1044663
   },
@@ -5690,8 +5818,8 @@
   {
     "title": "Reconfigurable Antennas For Next Generation Mobile Communication Netwo 2606.12139",
     "category": "mobile-development",
-    "subcategory": "mobile-applications-survey/papers",
-    "path": "mobile-development/mobile-applications-survey/papers/reconfigurable-antennas-for-next-generation-mobile-communication-netwo-2606.12139.pdf",
+    "subcategory": "mobile-applications-survey",
+    "path": "mobile-development/mobile-applications-survey/reconfigurable-antennas-for-next-generation-mobile-communication-netwo-2606.12139.pdf",
     "size": "10.2 MB",
     "bytes": 10741664
   },
@@ -5802,8 +5930,8 @@
   {
     "title": "Prompt Perturbations Reveal Human Like Biases In Large Language Model 2507.07188",
     "category": "natural-language-processing",
-    "subcategory": "large-language-models-survey/papers",
-    "path": "natural-language-processing/large-language-models-survey/papers/prompt-perturbations-reveal-human-like-biases-in-large-language-model-2507.07188.pdf",
+    "subcategory": "large-language-models-survey",
+    "path": "natural-language-processing/large-language-models-survey/prompt-perturbations-reveal-human-like-biases-in-large-language-model-2507.07188.pdf",
     "size": "638.9 KB",
     "bytes": 654229
   },
@@ -6296,14 +6424,6 @@
     "bytes": 95019
   },
   {
-    "title": "Raft Consensus",
-    "category": "papers",
-    "subcategory": "distributed-consensus-survey/papers",
-    "path": "papers/distributed-consensus-survey/papers/raft-consensus.pdf",
-    "size": "554.2 KB",
-    "bytes": 567533
-  },
-  {
     "title": "Reflections On Trusting Trust",
     "category": "papers",
     "subcategory": "papers",
@@ -6570,8 +6690,8 @@
   {
     "title": "Privacy Enhancing Technologies In Federated Learning For The Internet 2303.14544",
     "category": "privacy",
-    "subcategory": "privacy-enhancing-technologies-survey/papers",
-    "path": "privacy/privacy-enhancing-technologies-survey/papers/privacy-enhancing-technologies-in-federated-learning-for-the-internet-2303.14544.pdf",
+    "subcategory": "privacy-enhancing-technologies-survey",
+    "path": "privacy/privacy-enhancing-technologies-survey/privacy-enhancing-technologies-in-federated-learning-for-the-internet-2303.14544.pdf",
     "size": "475.4 KB",
     "bytes": 486771
   },
@@ -6610,16 +6730,16 @@
   {
     "title": "A Large Scale Survey On The Usability Of Ai Programming Assistants Suc 2303.17125",
     "category": "programming",
-    "subcategory": "functional",
-    "path": "programming/functional/a-large-scale-survey-on-the-usability-of-ai-programming-assistants-suc-2303.17125.pdf",
+    "subcategory": "",
+    "path": "programming/a-large-scale-survey-on-the-usability-of-ai-programming-assistants-suc-2303.17125.pdf",
     "size": "2.5 MB",
     "bytes": 2569670
   },
   {
     "title": "A Survey On Llm Based Code Generation For Low Resource And Domain Spec 2410.03981",
     "category": "programming",
-    "subcategory": "rust",
-    "path": "programming/rust/a-survey-on-llm-based-code-generation-for-low-resource-and-domain-spec-2410.03981.pdf",
+    "subcategory": "",
+    "path": "programming/a-survey-on-llm-based-code-generation-for-low-resource-and-domain-spec-2410.03981.pdf",
     "size": "1.2 MB",
     "bytes": 1293741
   },
@@ -6672,6 +6792,14 @@
     "bytes": 3656572
   },
   {
+    "title": "Is Unsafe An Achilles Heel A Comprehensive Study Of Safety Requirement 2308.04785",
+    "category": "programming",
+    "subcategory": "rust",
+    "path": "programming/rust/is-unsafe-an-achilles-heel-a-comprehensive-study-of-safety-requirement-2308.04785.pdf",
+    "size": "864.4 KB",
+    "bytes": 885113
+  },
+  {
     "title": "Java Java Java",
     "category": "programming",
     "subcategory": "",
@@ -6710,6 +6838,14 @@
     "path": "programming/programming-from-the-ground-up.pdf",
     "size": "1.3 MB",
     "bytes": 1383853
+  },
+  {
+    "title": "Programming On Bitcoin A Survey Of Layer 1 And Layer 2 Technologies In 2409.19622",
+    "category": "programming",
+    "subcategory": "functional",
+    "path": "programming/functional/programming-on-bitcoin-a-survey-of-layer-1-and-layer-2-technologies-in-2409.19622.pdf",
+    "size": "6.4 MB",
+    "bytes": 6709574
   },
   {
     "title": "Python For Everybody",
@@ -6768,6 +6904,22 @@
     "bytes": 907689
   },
   {
+    "title": "A Survey Of Quantum Computing For Finance 2201.02773",
+    "category": "quantum-computing",
+    "subcategory": "quantum-computing-survey",
+    "path": "quantum-computing/quantum-computing-survey/a-survey-of-quantum-computing-for-finance-2201.02773.pdf",
+    "size": "1.9 MB",
+    "bytes": 1955250
+  },
+  {
+    "title": "Fault Tolerant Quantum Algorithms For Quantum Molecular Systems A Surv 2502.02139",
+    "category": "quantum-computing",
+    "subcategory": "quantum-algorithms-survey",
+    "path": "quantum-computing/quantum-algorithms-survey/fault-tolerant-quantum-algorithms-for-quantum-molecular-systems-a-surv-2502.02139.pdf",
+    "size": "805.5 KB",
+    "bytes": 824839
+  },
+  {
     "title": "Quantum Algorithms A Survey Of Applications And End To End Complexitie 2310.03011",
     "category": "quantum-computing",
     "subcategory": "quantum-algorithms-survey",
@@ -6784,12 +6936,28 @@
     "bytes": 3784387
   },
   {
+    "title": "Raft Consensus",
+    "category": "raft-consensus.pdf",
+    "subcategory": "",
+    "path": "raft-consensus.pdf",
+    "size": "554.2 KB",
+    "bytes": 567533
+  },
+  {
     "title": "A Systematic Survey Of Decompilation Mapping Classical And Machine Lea 2611.21612",
     "category": "reversing",
     "subcategory": "decompilation",
     "path": "reversing/decompilation/a-systematic-survey-of-decompilation-mapping-classical-and-machine-lea-2611.21612.pdf",
     "size": "588.9 KB",
     "bytes": 603065
+  },
+  {
+    "title": "Binary Decompilation In The Modern Era A Taxonomy Literature Review An 2608.24955",
+    "category": "reversing",
+    "subcategory": "decompilation",
+    "path": "reversing/decompilation/binary-decompilation-in-the-modern-era-a-taxonomy-literature-review-an-2608.24955.pdf",
+    "size": "2.2 MB",
+    "bytes": 2352077
   },
   {
     "title": "Dwarf Debugging Standard V5",
@@ -6814,6 +6982,14 @@
     "path": "reversing/mastering-reverse-engineering-wong.pdf",
     "size": "14.2 MB",
     "bytes": 14928819
+  },
+  {
+    "title": "Pear A Static Binary Rewriting Framework For Binary Only Fuzzing 2606.02126",
+    "category": "reversing",
+    "subcategory": "instrumentation/papers",
+    "path": "reversing/instrumentation/papers/pear-a-static-binary-rewriting-framework-for-binary-only-fuzzing-2606.02126.pdf",
+    "size": "722.1 KB",
+    "bytes": 739454
   },
   {
     "title": "Reverse Engineering For Beginners",
@@ -6912,6 +7088,22 @@
     "bytes": 14875593
   },
   {
+    "title": "A Virtual Testbed For Critical Incident Investigation With Autonomous 1809.06244",
+    "category": "robotics",
+    "subcategory": "robotics-survey",
+    "path": "robotics/robotics-survey/a-virtual-testbed-for-critical-incident-investigation-with-autonomous-1809.06244.pdf",
+    "size": "1.6 MB",
+    "bytes": 1686774
+  },
+  {
+    "title": "Autonomous Cave Surveying With An Aerial Robot 2003.13883",
+    "category": "robotics",
+    "subcategory": "autonomous-robots-survey",
+    "path": "robotics/autonomous-robots-survey/autonomous-cave-surveying-with-an-aerial-robot-2003.13883.pdf",
+    "size": "7.4 MB",
+    "bytes": 7710489
+  },
+  {
     "title": "Revisiting Formal Methods For Autonomous Robots A Structured Survey 2509.20488",
     "category": "robotics",
     "subcategory": "autonomous-robots-survey",
@@ -6922,8 +7114,8 @@
   {
     "title": "A Survey On Explainable Artificial Intelligence For Cybersecurity 2303.12942",
     "category": "security",
-    "subcategory": "cybersecurity-survey",
-    "path": "security/cybersecurity-survey/a-survey-on-explainable-artificial-intelligence-for-cybersecurity-2303.12942.pdf",
+    "subcategory": "computer-security-survey",
+    "path": "security/computer-security-survey/a-survey-on-explainable-artificial-intelligence-for-cybersecurity-2303.12942.pdf",
     "size": "2.9 MB",
     "bytes": 3090409
   },
@@ -6936,12 +7128,28 @@
     "bytes": 2122543
   },
   {
+    "title": "Ai Driven Security Alert Screening And Alert Fatigue Mitigation In Sec 2605.08316",
+    "category": "security",
+    "subcategory": "computer-security-survey",
+    "path": "security/computer-security-survey/ai-driven-security-alert-screening-and-alert-fatigue-mitigation-in-sec-2605.08316.pdf",
+    "size": "849.7 KB",
+    "bytes": 870102
+  },
+  {
     "title": "Apple Platform Security Guide",
     "category": "security",
     "subcategory": "computer-security-survey",
     "path": "security/computer-security-survey/apple-platform-security-guide.pdf",
     "size": "2.9 MB",
     "bytes": 3029387
+  },
+  {
+    "title": "Collaborative Cybersecurity Using Blockchain A Survey 2403.04410",
+    "category": "security",
+    "subcategory": "cybersecurity-survey",
+    "path": "security/cybersecurity-survey/collaborative-cybersecurity-using-blockchain-a-survey-2403.04410.pdf",
+    "size": "1.2 MB",
+    "bytes": 1213457
   },
   {
     "title": "Cybok Adversarial Behaviours",
@@ -7154,10 +7362,26 @@
   {
     "title": "A Survey On Automated Log Analysis For Reliability Engineering 2009.07237",
     "category": "site-reliability",
-    "subcategory": "software-reliability-survey",
-    "path": "site-reliability/software-reliability-survey/a-survey-on-automated-log-analysis-for-reliability-engineering-2009.07237.pdf",
+    "subcategory": "site-reliability-engineering",
+    "path": "site-reliability/site-reliability-engineering/a-survey-on-automated-log-analysis-for-reliability-engineering-2009.07237.pdf",
     "size": "1.1 MB",
     "bytes": 1127738
+  },
+  {
+    "title": "Relationships Between Software Architecture And Source Code In Practic 2108.01018",
+    "category": "site-reliability",
+    "subcategory": "software-reliability-survey",
+    "path": "site-reliability/software-reliability-survey/relationships-between-software-architecture-and-source-code-in-practic-2108.01018.pdf",
+    "size": "1.1 MB",
+    "bytes": 1178138
+  },
+  {
+    "title": "Sre Llama Fine Tuned Meta S Llama Llm Federated Learning Blockchain An 2511.08282",
+    "category": "site-reliability",
+    "subcategory": "site-reliability-engineering/papers",
+    "path": "site-reliability/site-reliability-engineering/papers/sre-llama-fine-tuned-meta-s-llama-llm-federated-learning-blockchain-an-2511.08282.pdf",
+    "size": "9.0 MB",
+    "bytes": 9477462
   },
   {
     "title": "Sre Marathon A Continuous Change Driven Benchmark For Autonomous Site 2609.33023",
@@ -7170,8 +7394,8 @@
   {
     "title": "A Survey Of The Metrics Uses And Subjects Of Diversity Based Technique 2311.09714",
     "category": "software-engineering",
-    "subcategory": "software-testing-survey",
-    "path": "software-engineering/software-testing-survey/a-survey-of-the-metrics-uses-and-subjects-of-diversity-based-technique-2311.09714.pdf",
+    "subcategory": "software-engineering-survey",
+    "path": "software-engineering/software-engineering-survey/a-survey-of-the-metrics-uses-and-subjects-of-diversity-based-technique-2311.09714.pdf",
     "size": "1.1 MB",
     "bytes": 1136866
   },
@@ -7186,8 +7410,8 @@
   {
     "title": "An Investigation On How Ai Generated Responses Affect Softwareengineer 2512.17455",
     "category": "software-engineering",
-    "subcategory": "software-engineering-survey/papers",
-    "path": "software-engineering/software-engineering-survey/papers/an-investigation-on-how-ai-generated-responses-affect-softwareengineer-2512.17455.pdf",
+    "subcategory": "software-engineering-survey",
+    "path": "software-engineering/software-engineering-survey/an-investigation-on-how-ai-generated-responses-affect-softwareengineer-2512.17455.pdf",
     "size": "684.3 KB",
     "bytes": 700688
   },
@@ -7200,6 +7424,14 @@
     "bytes": 831853
   },
   {
+    "title": "Lessons Learnt In Conducting Survey Research 1702.05744",
+    "category": "software-engineering",
+    "subcategory": "software-engineering-survey",
+    "path": "software-engineering/software-engineering-survey/lessons-learnt-in-conducting-survey-research-1702.05744.pdf",
+    "size": "424.0 KB",
+    "bytes": 434165
+  },
+  {
     "title": "Microservices In Practice A Survey Study 1808.04836",
     "category": "software-engineering",
     "subcategory": "microservices-survey",
@@ -7208,12 +7440,36 @@
     "bytes": 173088
   },
   {
+    "title": "Testing Research Software An In Depth Survey Of Practices Methods And 2501.17739",
+    "category": "software-engineering",
+    "subcategory": "software-testing-survey",
+    "path": "software-engineering/software-testing-survey/testing-research-software-an-in-depth-survey-of-practices-methods-and-2501.17739.pdf",
+    "size": "1.9 MB",
+    "bytes": 2030498
+  },
+  {
     "title": "The Influence Of Fraudulent Ai Generated Responses On Software Enginee 2607.23805",
     "category": "software-engineering",
-    "subcategory": "software-engineering-survey/papers",
-    "path": "software-engineering/software-engineering-survey/papers/the-influence-of-fraudulent-ai-generated-responses-on-software-enginee-2607.23805.pdf",
+    "subcategory": "software-engineering-survey",
+    "path": "software-engineering/software-engineering-survey/the-influence-of-fraudulent-ai-generated-responses-on-software-enginee-2607.23805.pdf",
     "size": "551.9 KB",
     "bytes": 565192
+  },
+  {
+    "title": "A Survey Of Security Research For Operating Systems 2610.11471",
+    "category": "systems",
+    "subcategory": "operating-systems-survey",
+    "path": "systems/operating-systems-survey/a-survey-of-security-research-for-operating-systems-2610.11471.pdf",
+    "size": "191.2 KB",
+    "bytes": 195807
+  },
+  {
+    "title": "A Survey On Large Language Model Acceleration Based On Kv Cache Manage 2412.19442",
+    "category": "systems",
+    "subcategory": "memory-management-survey",
+    "path": "systems/memory-management-survey/a-survey-on-large-language-model-acceleration-based-on-kv-cache-manage-2412.19442.pdf",
+    "size": "1.7 MB",
+    "bytes": 1813790
   },
   {
     "title": "A Survey Report On Operating Systems For Tiny Networked Sensors 1505.05269",
@@ -7234,8 +7490,8 @@
   {
     "title": "From Tensor Buffer To Distributed Memory Hierarchy A Survey Of Kv Cach 2607.02574",
     "category": "systems",
-    "subcategory": "memory-management-survey",
-    "path": "systems/memory-management-survey/from-tensor-buffer-to-distributed-memory-hierarchy-a-survey-of-kv-cach-2607.02574.pdf",
+    "subcategory": "memory-hierarchy-survey",
+    "path": "systems/memory-hierarchy-survey/from-tensor-buffer-to-distributed-memory-hierarchy-a-survey-of-kv-cach-2607.02574.pdf",
     "size": "836.4 KB",
     "bytes": 856513
   },
@@ -7290,8 +7546,8 @@
   {
     "title": "Sys Expos A Simple Pedagogical Operating System For Undergraduat 2008.03563",
     "category": "systems",
-    "subcategory": "operating-systems-survey/papers",
-    "path": "systems/operating-systems-survey/papers/sys-expos-a-simple-pedagogical-operating-system-for-undergraduat-2008.03563.pdf",
+    "subcategory": "operating-systems-survey",
+    "path": "systems/operating-systems-survey/sys-expos-a-simple-pedagogical-operating-system-for-undergraduat-2008.03563.pdf",
     "size": "266.6 KB",
     "bytes": 273002
   },
@@ -7392,6 +7648,30 @@
     "bytes": 2367339
   },
   {
+    "title": "Software Engineering Practice In The Virtual Reality Augmented Reality 2611.18567",
+    "category": "virtual-reality",
+    "subcategory": "virtual-reality-survey",
+    "path": "virtual-reality/virtual-reality-survey/software-engineering-practice-in-the-virtual-reality-augmented-reality-2611.18567.pdf",
+    "size": "2.7 MB",
+    "bytes": 2810839
+  },
+  {
+    "title": "Visual Network Analysis In Immersive Environments A Survey 2501.08500",
+    "category": "virtual-reality",
+    "subcategory": "immersive-technology-survey",
+    "path": "virtual-reality/immersive-technology-survey/visual-network-analysis-in-immersive-environments-a-survey-2501.08500.pdf",
+    "size": "4.4 MB",
+    "bytes": 4572194
+  },
+  {
+    "title": "A Survey On Web Application Testing Over A Decade Of Evolution 2412.10476",
+    "category": "web-development",
+    "subcategory": "web-application-development-survey",
+    "path": "web-development/web-application-development-survey/a-survey-on-web-application-testing-over-a-decade-of-evolution-2412.10476.pdf",
+    "size": "2.4 MB",
+    "bytes": 2561426
+  },
+  {
     "title": "Fuzzing Frameworks For Server Side Web Applications A Survey 2406.03208",
     "category": "web-development",
     "subcategory": "web-application-development-survey",
@@ -7424,6 +7704,14 @@
     "bytes": 700936
   },
   {
+    "title": "Technologies For Web And Cloud Service Interaction A Survey 1408.2751",
+    "category": "web-development",
+    "subcategory": "web-technologies-survey",
+    "path": "web-development/web-technologies-survey/technologies-for-web-and-cloud-service-interaction-a-survey-1408.2751.pdf",
+    "size": "797.6 KB",
+    "bytes": 816791
+  },
+  {
     "title": "A Detailed Survey On Various Aspects Of Sql Injection In Web Applicati 1203.3324",
     "category": "web-security",
     "subcategory": "sql-injection",
@@ -7432,12 +7720,28 @@
     "bytes": 777056
   },
   {
+    "title": "A Survey On Cross Site Scripting Attacks 0905.4850",
+    "category": "web-security",
+    "subcategory": "xss",
+    "path": "web-security/xss/a-survey-on-cross-site-scripting-attacks-0905.4850.pdf",
+    "size": "122.0 KB",
+    "bytes": 124878
+  },
+  {
     "title": "A Survey On Web Testing On The Rise Of Ai And Applications In Industry 2503.05378",
     "category": "web-security",
     "subcategory": "",
     "path": "web-security/a-survey-on-web-testing-on-the-rise-of-ai-and-applications-in-industry-2503.05378.pdf",
     "size": "830.1 KB",
     "bytes": 850071
+  },
+  {
+    "title": "Agents That Know Too Much A Data Centric Survey Of Privacy In Llm Agen 2606.26627",
+    "category": "web-security",
+    "subcategory": "sql-injection",
+    "path": "web-security/sql-injection/agents-that-know-too-much-a-data-centric-survey-of-privacy-in-llm-agen-2606.26627.pdf",
+    "size": "628.3 KB",
+    "bytes": 643337
   },
   {
     "title": "Owasp Asvs 4.0.3",
@@ -7466,8 +7770,8 @@
   {
     "title": "Twenty Two Years Since Revealing Cross Site Scripting Attacks A System 2205.08425",
     "category": "web-security",
-    "subcategory": "xss",
-    "path": "web-security/xss/twenty-two-years-since-revealing-cross-site-scripting-attacks-a-system-2205.08425.pdf",
+    "subcategory": "api-attacks/papers",
+    "path": "web-security/api-attacks/papers/twenty-two-years-since-revealing-cross-site-scripting-attacks-a-system-2205.08425.pdf",
     "size": "1.7 MB",
     "bytes": 1739762
   },
