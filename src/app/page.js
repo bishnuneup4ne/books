@@ -74,7 +74,7 @@ export default function Home() {
   }, [q]);
 
   useEffect(() => {
-    fetch(`${BASE}/books.json`)
+    fetch(`${BASE}/books.json`, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error("bad"))))
       .then((data) => { setBooks(data); setStatus("ok"); })
       .catch(() => setStatus("error"));
