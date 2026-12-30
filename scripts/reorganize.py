@@ -49,6 +49,17 @@ for pdf in sorted(ROOT.rglob("*.pdf")):
     shutil.move(str(pdf), str(dest))
     moved += 1
 
+# flatten papers/papers/ and remove tooling strays
+for pdf in sorted(ROOT.glob("papers/papers/*.pdf")):
+    dest = ROOT / "papers" / pdf.name
+    if not dest.exists():
+        shutil.move(str(pdf), str(dest)); moved += 1
+stray = ROOT / ".freebuff" / "project-id"
+if stray.exists():
+    stray.unlink()
+    try: stray.parent.rmdir()
+    except OSError: pass
+
 # remove now-empty papers folders
 for d in sorted(ROOT.rglob("papers"), reverse=True):
     if d.is_dir() and not any(d.iterdir()):
