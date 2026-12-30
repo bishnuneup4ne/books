@@ -147,13 +147,37 @@ export default function Files() {
     router.replace(url.toString(), { scroll: false });
   };
 
-  if (status === "loading") return <p>loading…</p>;
+  if (status === "loading") {
+    return (
+      <div>
+        <h1><LibraryIcon /> {dir || "Books"}</h1>
+        <p>Home / Books{dir ? ` / ${dir.split("/").join(" / ")}` : ""}</p>
+        <p>Loading directory…</p>
+        <hr />
+        <table border="1" cellPadding="8" width="100%">
+          <thead>
+            <tr>
+              <th align="left">Name</th>
+              <th align="left">Description</th>
+              <th align="left">Type</th>
+              <th align="right">Files</th>
+              <th align="right">Size</th>
+              <th align="left">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td colSpan="6">Fetching files…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    );
+  }
   if (status === "error") {
     return (
       <div>
-        <p>failed to load</p>
+        <p>Could not load this directory.</p>
         <a href={`${BASE}/files`} onClick={(e) => { e.preventDefault(); router.replace(`${BASE}/files`); }}>
-          try again
+          Retry
         </a>
       </div>
     );
@@ -161,7 +185,7 @@ export default function Files() {
   if (!node) {
     return (
       <div>
-        <p>not found</p>
+        <p>This folder does not exist.</p>
         <a href={`${BASE}/files`} onClick={(e) => { e.preventDefault(); setDir(""); }}>
           home
         </a>

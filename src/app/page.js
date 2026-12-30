@@ -74,6 +74,11 @@ export default function Home() {
   const [q, setQ] = useState("");
   const [type, setType] = useState("");
   const [sort, setSort] = useState("name");
+  const [debouncedQ, setDebouncedQ] = useState("");
+  useEffect(() => {
+    const t = setTimeout(() => setDebouncedQ(q), 120);
+    return () => clearTimeout(t);
+  }, [q]);
 
   useEffect(() => {
     fetch(`${BASE}/books.json`)
@@ -104,7 +109,7 @@ export default function Home() {
   const bookCount = books.length - paperCount;
 
   const results = useMemo(() => {
-    const needle = q.trim().toLowerCase();
+    const needle = debouncedQ.trim().toLowerCase();
     if (!needle) return [];
     let list = books.filter(
       (b) => b.title.toLowerCase().includes(needle) || b.path.toLowerCase().includes(needle)
@@ -114,12 +119,44 @@ export default function Home() {
     if (sort === "size") list = [...list].sort((a, b) => (b.bytes || 0) - (a.bytes || 0));
     else list = [...list].sort((a, b) => a.title.localeCompare(b.title));
     return list;
-  }, [books, q, type, sort]);
+  }, [books, debouncedQ, type, sort]);
 
-  if (status === "loading") return <p>loading…</p>;
-  if (status === "error") return <p>failed to load, please refresh</p>;
+  if (status === "loading") {
+    return (
+      <div>
+        <h1><LibraryIcon /> Books Directory</h1>
+        <p>Home / Books</p>
+        <p>Loading library…</p>
+        <hr />
+        <table border="1" cellPadding="8" width="100%">
+          <thead>
+            <tr>
+              <th align="left">Name</th>
+              <th align="left">Description</th>
+              <th align="left">Type</th>
+              <th align="right">Files</th>
+              <th align="right">Size</th>
+              <th align="left">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td colSpan="6">Fetching categories…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    );
+  }
+  if (status === "error") {
+    return (
+      <div>
+        <h1><LibraryIcon /> Books Directory</h1>
+        <p>Could not load the library.</p>
+        <p><button type="button" onClick={() => window.location.reload()}>Retry</button></p>
+      </div>
+    );
+  }
 
-  const searching = q.trim().length > 0;
+  const searching = debouncedQ.trim().length > 0;
 
   return (
     <div>
@@ -151,7 +188,7 @@ export default function Home() {
       <hr />
       {searching ? (
         <div>
-          <h2>{results.length} result{results.length === 1 ? "" : "s"} for “{q.trim()}”</h2>
+          <h2>{results.length} result{results.length === 1 ? "" : "s"} for “{debouncedQ.trim()}”{results.length > 200 ? " (showing first 200)" : ""}</h2>
           {results.length === 0 ? (
             <p>nothing found</p>
           ) : (
@@ -166,7 +203,7 @@ export default function Home() {
                 </tr>
               </thead>
               <tbody>
-                {results.map((b) => (
+                {results.slice(0, 200).map((b) => (
                   <tr key={b.path}>
                     <td>
                       {b.path.includes("/papers/") ? <FileIcon /> : <BookIcon />}{" "}
