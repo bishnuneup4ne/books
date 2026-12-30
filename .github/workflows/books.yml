@@ -25,6 +25,8 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Reorganize books and papers
+        run: python3 scripts/reorganize.py
       - name: Add books
         run: |
           HOUR=$(date -u +%H)
