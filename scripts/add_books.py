@@ -20,7 +20,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MAX_PDF_BYTES = 15 * 1024 * 1024  # skip anything over 15 MB
+MAX_PDF_BYTES = 100 * 1024 * 1024  # skip anything over 100 MB
 USER_AGENT = "books/1.0"
 
 # Repo folders -> arXiv search phrases (surveys/reviews preferred, they
