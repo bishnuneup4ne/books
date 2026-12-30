@@ -24,14 +24,19 @@ for pdf in sorted(ROOT.rglob("*.pdf")):
     parts = pdf.relative_to(ROOT).parts
     if "papers" not in parts[:-1]:
         continue
-    if not BOOK_WORDS.search(pdf.name):
+    # filename or topic folder (e.g. oauth-security-survey/papers/...)
+    if not BOOK_WORDS.search(pdf.name) and not any(
+        BOOK_WORDS.search(part) for part in parts[:-1] if part != "papers"
+    ):
         continue
     # destination: parent of the papers/ folder
     idx = parts.index("papers")
     dest_dir = ROOT.joinpath(*parts[:idx])
     dest = dest_dir / pdf.name
     if dest.exists():
-        continue
+        dest = dest_dir / (pdf.stem + "-book.pdf")
+        if dest.exists():
+            continue
     dest_dir.mkdir(parents=True, exist_ok=True)
     shutil.move(str(pdf), str(dest))
     moved += 1
