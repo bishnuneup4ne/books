@@ -1,11 +1,4 @@
-# Private book files: never commit
-*.pdf
-*.epub
-*.mobi
-*.azw
-*.azw3
-*.djvu
-private-library/
 node_modules/
 .next/
 out/
+private-library/
