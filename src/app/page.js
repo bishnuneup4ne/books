@@ -5,7 +5,8 @@ import { useEffect, useMemo, useState } from "react";
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 // Every book link is direct on this domain, e.g.
 // https://books.bishnuneupane13.com.np/ai-security/dive-into-deep-learning.pdf
-const pdfUrl = (b) => b.sourceUrl || "#"; // metadata only: legitimate external source, never a hosted file
+const pdfUrl = (b) =>
+  `https://books.bishnuneupane13.com.np/${b.path.split("/").map(encodeURIComponent).join("/")}`;
 
 
 
@@ -97,7 +98,7 @@ export default function Home() {
   }, [q]);
 
   useEffect(() => {
-    fetch(`${BASE}/catalogue.json`, { cache: "no-store" })
+    fetch(`${BASE}/books.json`, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error("bad"))))
       .then((data) => { setBooks(data); setStatus("ok"); })
       .catch(() => setStatus("error"));
@@ -110,7 +111,7 @@ export default function Home() {
       if (!m[b.category]) m[b.category] = { count: 0, bytes: 0, books: 0, papers: 0 };
       m[b.category].count += 1;
       m[b.category].bytes += b.bytes || 0;
-      if (b.type === "paper") m[b.category].papers += 1;
+      if (b.path.includes("/papers/")) m[b.category].papers += 1;
       else m[b.category].books += 1;
     });
     let list = Object.keys(m).map((name) => ({ name, ...m[name] }));
@@ -122,7 +123,7 @@ export default function Home() {
   }, [books, q, sort]);
 
   const totalBytes = books.reduce((sum, b) => sum + (b.bytes || 0), 0);
-  const paperCount = books.filter((b) => b.type === "paper").length;
+  const paperCount = books.filter((b) => b.path.includes("/papers/")).length;
   const bookCount = books.length - paperCount;
 
   const results = useMemo(() => {
@@ -131,8 +132,8 @@ export default function Home() {
     let list = books.filter(
       (b) => b.title.toLowerCase().includes(needle) || b.path.toLowerCase().includes(needle)
     );
-    if (type === "books") list = list.filter((b) => !b.type === "paper");
-    if (type === "papers") list = list.filter((b) => b.type === "paper");
+    if (type === "books") list = list.filter((b) => !b.path.includes("/papers/"));
+    if (type === "papers") list = list.filter((b) => b.path.includes("/papers/"));
     if (sort === "size") list = [...list].sort((a, b) => (b.bytes || 0) - (a.bytes || 0));
     else list = [...list].sort((a, b) => a.title.localeCompare(b.title));
     return list;
@@ -223,7 +224,7 @@ export default function Home() {
                 {results.slice(0, 200).map((b) => (
                   <tr key={b.path}>
                     <td>
-                      {b.type === "paper" ? "📄" : "📖"}{" "}
+                      {b.path.includes("/papers/") ? "📄" : "📖"}{" "}
                       <a href={pdfUrl(b)} target="_blank" rel="noopener">{b.title}</a>
                     </td>
                     <td>{b.category}{b.subcategory ? ` / ${b.subcategory}` : ""}</td>
@@ -231,7 +232,7 @@ export default function Home() {
                     <td align="right">{b.size}</td>
                     <td>
                       <a href={pdfUrl(b)} target="_blank" rel="noopener">Open</a>{" "}
-                      {b.sourceUrl ? <a href={b.sourceUrl} target="_blank" rel="noopener">source</a> : null}
+                      <a href={pdfUrl(b)} download>⬇ download</a>
                     </td>
                   </tr>
                 ))}
@@ -282,9 +283,9 @@ export default function Home() {
           <ul>
             <li>Total folders: {cats.length}</li>
             <li>Total files: {books.length} (📖 {bookCount} books · 📄 {paperCount} papers)</li>
-            <li>Metadata catalogue only — no book files hosted here.</li>
+            <li>Available formats: PDF</li>
             <li>Total size: {fmt(totalBytes)}</li>
-            <li>Public catalogue shows metadata and legitimate external sources only.</li>
+            <li>New books and papers are added twice a day.</li>
           </ul>
           <PersonalLibrary />
         </div>
