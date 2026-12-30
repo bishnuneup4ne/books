@@ -6,8 +6,7 @@ import { useRouter } from "next/navigation";
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 // Every book link is direct on this domain, e.g.
 // https://books.bishnuneupane13.com.np/ai-security/dive-into-deep-learning.pdf
-const pdfUrl = (b) =>
-  `https://books.bishnuneupane13.com.np/${b.path.split("/").map(encodeURIComponent).join("/")}`;
+const pdfUrl = (b) => b.sourceUrl || "#"; // metadata only: legitimate external source, never a hosted file
 
 
 
@@ -35,7 +34,7 @@ function buildTree(books) {
       path: b.path,
       bytes: b.bytes || 0,
       size: b.size,
-      isPaper: b.path.includes("/papers/"),
+      isPaper: b.type === "paper",
       url: pdfUrl(b),
     });
   }
@@ -105,7 +104,7 @@ export default function Files() {
   const [sort, setSort] = useState("name");
 
   useEffect(() => {
-    fetch(`${BASE}/books.json`, { cache: "no-store" })
+    fetch(`${BASE}/catalogue.json`, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error("bad"))))
       .then((data) => { setBooks(data); setStatus("ok"); })
       .catch(() => setStatus("error"));
@@ -316,7 +315,7 @@ export default function Files() {
                   ) : (
                     <>
                       <a href={r.url} target="_blank" rel="noopener">Open</a>{" "}
-                      <a href={r.url} download>⬇ download</a>
+                      {r.url && r.url !== "#" ? <a href={r.url} target="_blank" rel="noopener">source</a> : null}
                     </>
                   )}
                 </td>

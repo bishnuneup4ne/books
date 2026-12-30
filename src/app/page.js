@@ -5,8 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 // Every book link is direct on this domain, e.g.
 // https://books.bishnuneupane13.com.np/ai-security/dive-into-deep-learning.pdf
-const pdfUrl = (b) =>
-  `https://books.bishnuneupane13.com.np/${b.path.split("/").map(encodeURIComponent).join("/")}`;
+const pdfUrl = (b) => b.sourceUrl || "#"; // metadata only: legitimate external source, never a hosted file
 
 
 
@@ -98,7 +97,7 @@ export default function Home() {
   }, [q]);
 
   useEffect(() => {
-    fetch(`${BASE}/books.json`, { cache: "no-store" })
+    fetch(`${BASE}/catalogue.json`, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error("bad"))))
       .then((data) => { setBooks(data); setStatus("ok"); })
       .catch(() => setStatus("error"));
@@ -111,7 +110,7 @@ export default function Home() {
       if (!m[b.category]) m[b.category] = { count: 0, bytes: 0, books: 0, papers: 0 };
       m[b.category].count += 1;
       m[b.category].bytes += b.bytes || 0;
-      if (b.path.includes("/papers/")) m[b.category].papers += 1;
+      if (b.type === "paper") m[b.category].papers += 1;
       else m[b.category].books += 1;
     });
     let list = Object.keys(m).map((name) => ({ name, ...m[name] }));
@@ -123,7 +122,7 @@ export default function Home() {
   }, [books, q, sort]);
 
   const totalBytes = books.reduce((sum, b) => sum + (b.bytes || 0), 0);
-  const paperCount = books.filter((b) => b.path.includes("/papers/")).length;
+  const paperCount = books.filter((b) => b.type === "paper").length;
   const bookCount = books.length - paperCount;
 
   const results = useMemo(() => {
@@ -132,8 +131,8 @@ export default function Home() {
     let list = books.filter(
       (b) => b.title.toLowerCase().includes(needle) || b.path.toLowerCase().includes(needle)
     );
-    if (type === "books") list = list.filter((b) => !b.path.includes("/papers/"));
-    if (type === "papers") list = list.filter((b) => b.path.includes("/papers/"));
+    if (type === "books") list = list.filter((b) => !b.type === "paper");
+    if (type === "papers") list = list.filter((b) => b.type === "paper");
     if (sort === "size") list = [...list].sort((a, b) => (b.bytes || 0) - (a.bytes || 0));
     else list = [...list].sort((a, b) => a.title.localeCompare(b.title));
     return list;
@@ -224,7 +223,7 @@ export default function Home() {
                 {results.slice(0, 200).map((b) => (
                   <tr key={b.path}>
                     <td>
-                      {b.path.includes("/papers/") ? "📄" : "📖"}{" "}
+                      {b.type === "paper" ? "📄" : "📖"}{" "}
                       <a href={pdfUrl(b)} target="_blank" rel="noopener">{b.title}</a>
                     </td>
                     <td>{b.category}{b.subcategory ? ` / ${b.subcategory}` : ""}</td>
@@ -232,7 +231,7 @@ export default function Home() {
                     <td align="right">{b.size}</td>
                     <td>
                       <a href={pdfUrl(b)} target="_blank" rel="noopener">Open</a>{" "}
-                      <a href={pdfUrl(b)} download>⬇ download</a>
+                      {b.sourceUrl ? <a href={b.sourceUrl} target="_blank" rel="noopener">source</a> : null}
                     </td>
                   </tr>
                 ))}
@@ -283,12 +282,36 @@ export default function Home() {
           <ul>
             <li>Total folders: {cats.length}</li>
             <li>Total files: {books.length} (📖 {bookCount} books · 📄 {paperCount} papers)</li>
-            <li>Available formats: PDF</li>
+            <li>Metadata catalogue only — no book files hosted here.</li>
             <li>Total size: {fmt(totalBytes)}</li>
-            <li>New books and papers are added twice a day, quality-checked before publishing.</li>
+            <li>Public catalogue shows metadata and legitimate external sources only.</li>
           </ul>
+          <PersonalLibrary />
         </div>
       )}
+    </div>
+  );
+}
+
+function PersonalLibrary() {
+  const [items, setItems] = useState([]);
+  const [form, setForm] = useState({ title: "", author: "", description: "", category: "", year: "", isbn: "", cover: "", sourceUrl: "", fileLocation: "", status: "unread", notes: "" });
+  useEffect(() => { try { setItems(JSON.parse(localStorage.getItem("personal-library") || "[]")); } catch {} }, []);
+  const save = (next) => { setItems(next); localStorage.setItem("personal-library", JSON.stringify(next)); };
+  const add = () => { if (!form.title.trim()) return; save([...items, { ...form, id: Date.now() }]); setForm({ title: "", author: "", description: "", category: "", year: "", isbn: "", cover: "", sourceUrl: "", fileLocation: "", status: "unread", notes: "" }); };
+  const field = (k, label) => (<label>{label}<br /><input value={form[k]} onChange={(e) => setForm({ ...form, [k]: e.target.value })} /></label>);
+  return (
+    <div>
+      <hr /><h3>My Personal Library (private, this device only)</h3>
+      <p>Stored only in this browser. Private files stay on your computer — never uploaded or exposed.</p>
+      {field("title", "Title")} {field("author", "Author")} {field("category", "Category")} {field("year", "Publication year")}<br />
+      {field("isbn", "ISBN")} {field("cover", "Cover image URL")} {field("sourceUrl", "Source URL")} {field("fileLocation", "Personal file location (private)")}<br />
+      {field("description", "Description")} {field("notes", "Notes / bookmarks")}
+      <label>Reading status<br /><select value={form.status} onChange={(e) => setForm({ ...form, status: e.target.value })}><option value="unread">Unread</option><option value="reading">Currently reading</option><option value="read">Read</option></select></label>{" "}
+      <button onClick={add}>Add Book</button>
+      <ul>{items.map((b) => (<li key={b.id}><b>{b.title}</b>{b.author ? ` — ${b.author}` : ""} [{b.status}] {b.category} {b.notes}
+        {" "}<button onClick={() => save(items.map((x) => x.id === b.id ? { ...x, status: x.status === "read" ? "unread" : x.status === "unread" ? "reading" : "read" } : x))}>status</button>
+        {" "}<button onClick={() => save(items.filter((x) => x.id !== b.id))}>delete</button></li>))}</ul>
     </div>
   );
 }
