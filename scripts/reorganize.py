@@ -25,6 +25,8 @@ for pdf in sorted(ROOT.glob("*.pdf")):
     dest_dir = ROOT / "papers"
     dest_dir.mkdir(exist_ok=True)
     dest = dest_dir / pdf.name
+    if dest.exists():
+        dest = dest_dir / (pdf.stem + "-book.pdf")
     if not dest.exists():
         shutil.move(str(pdf), str(dest))
         moved += 1
