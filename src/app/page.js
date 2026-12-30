@@ -8,10 +8,61 @@ const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const pdfUrl = (b) =>
   `https://books.bishnuneupane13.com.np/${b.path.split("/").map(encodeURIComponent).join("/")}`;
 
+const DESCRIPTIONS = {
+  "ai-ml": "Artificial intelligence and machine learning",
+  "ai-security": "AI security, adversarial ML and LLM attacks",
+  "api-security": "API security and testing",
+  "augmented-reality": "Augmented reality",
+  "big-data": "Big data systems and analytics",
+  "blue-team": "Defensive security and detection",
+  "computer-science": "Computer science fundamentals",
+  "computer-vision": "Computer vision",
+  cryptography: "Cryptography and encryption",
+  "data-science": "Data science and statistics",
+  databases: "Databases and storage engines",
+  devsecops: "DevSecOps and secure pipelines",
+  "digital-forensics": "Digital forensics and incident response",
+  "distributed-systems": "Distributed systems",
+  "edge-computing": "Edge computing",
+  "embedded-systems": "Embedded systems",
+  firmware: "Firmware and hardware security",
+  "game-development": "Game development",
+  graphics: "Computer graphics",
+  hardware: "Computer hardware and architecture",
+  "human-computer-interaction": "Human-computer interaction",
+  "internet-of-things": "Internet of things",
+  linux: "Linux operating systems and internals",
+  "malware-analysis": "Malware analysis",
+  math: "Mathematics",
+  "mobile-development": "Mobile development",
+  "natural-language-processing": "Natural language processing",
+  networking: "Computer networking",
+  papers: "Research papers",
+  pentesting: "Penetration testing",
+  privacy: "Privacy and anonymity",
+  programming: "Programming languages",
+  reversing: "Reverse engineering",
+  security: "General security",
+  "software-engineering": "Software engineering",
+  systems: "Systems programming and operating systems",
+  "virtual-reality": "Virtual reality",
+  "web-development": "Web development",
+  "web-security": "Web application security",
+};
+
+const fmt = (bytes) =>
+  bytes >= 1024 ** 3
+    ? `${(bytes / 1024 ** 3).toFixed(2)} GB`
+    : bytes >= 1024 ** 2
+      ? `${(bytes / 1024 ** 2).toFixed(1)} MB`
+      : `${(bytes / 1024).toFixed(1)} KB`;
+
 export default function Home() {
   const [books, setBooks] = useState([]);
   const [status, setStatus] = useState("loading");
   const [q, setQ] = useState("");
+  const [type, setType] = useState("");
+  const [sort, setSort] = useState("name");
 
   useEffect(() => {
     fetch(`${BASE}/books.json`)
@@ -23,70 +74,100 @@ export default function Home() {
   const cats = useMemo(() => {
     const m = {};
     books.forEach((b) => {
-      if (!m[b.category]) m[b.category] = { count: 0, bytes: 0 };
+      if (!m[b.category]) m[b.category] = { count: 0, bytes: 0, books: 0, papers: 0 };
       m[b.category].count += 1;
       m[b.category].bytes += b.bytes || 0;
+      if (b.path.includes("/papers/")) m[b.category].papers += 1;
+      else m[b.category].books += 1;
     });
-    return Object.keys(m).sort().map((name) => ({ name, ...m[name] }));
-  }, [books]);
+    let list = Object.keys(m).map((name) => ({ name, ...m[name] }));
+    if (q.trim()) list = list.filter((c) => c.name.includes(q.trim().toLowerCase()));
+    if (sort === "size") list.sort((a, b) => b.bytes - a.bytes);
+    else if (sort === "files") list.sort((a, b) => b.count - a.count);
+    else list.sort((a, b) => a.name.localeCompare(b.name));
+    return list;
+  }, [books, q, sort]);
 
   const totalBytes = books.reduce((sum, b) => sum + (b.bytes || 0), 0);
   const paperCount = books.filter((b) => b.path.includes("/papers/")).length;
   const bookCount = books.length - paperCount;
-  const fmt = (bytes) =>
-    bytes >= 1024 ** 3
-      ? `${(bytes / 1024 ** 3).toFixed(2)} GB`
-      : `${(bytes / 1024 ** 2).toFixed(1)} MB`;
 
   const results = useMemo(() => {
     const needle = q.trim().toLowerCase();
     if (!needle) return [];
-    return books.filter(
+    let list = books.filter(
       (b) => b.title.toLowerCase().includes(needle) || b.path.toLowerCase().includes(needle)
     );
-  }, [books, q]);
+    if (type === "books") list = list.filter((b) => !b.path.includes("/papers/"));
+    if (type === "papers") list = list.filter((b) => b.path.includes("/papers/"));
+    if (sort === "size") list = [...list].sort((a, b) => (b.bytes || 0) - (a.bytes || 0));
+    else list = [...list].sort((a, b) => a.title.localeCompare(b.title));
+    return list;
+  }, [books, q, type, sort]);
 
   if (status === "loading") return <p>loading…</p>;
   if (status === "error") return <p>failed to load, please refresh</p>;
 
+  const searching = q.trim().length > 0;
+
   return (
     <div>
-      <h1>Books</h1>
+      <h1>📚 Books Directory</h1>
+      <p>Home / Books</p>
       <p>
         {books.length} total · 📖 {bookCount} books · 📄 {paperCount} papers ·{" "}
         {cats.length} categories · {fmt(totalBytes)} total size
       </p>
-      <p>Pick a category, or search everything.</p>
       <p>
         <input
           type="search"
-          placeholder="search all books…"
+          placeholder="Search files and folders..."
           value={q}
           onChange={(e) => setQ(e.target.value)}
           size="40"
-        />
+        />{" "}
+        <select value={type} onChange={(e) => setType(e.target.value)}>
+          <option value="">All Types</option>
+          <option value="books">Books</option>
+          <option value="papers">Papers</option>
+        </select>{" "}
+        <select value={sort} onChange={(e) => setSort(e.target.value)}>
+          <option value="name">Sort: Name</option>
+          <option value="size">Sort: Size</option>
+          <option value="files">Sort: File Count</option>
+        </select>
       </p>
       <hr />
-      {q.trim() ? (
+      {searching ? (
         <div>
           <h2>{results.length} result{results.length === 1 ? "" : "s"} for “{q.trim()}”</h2>
           {results.length === 0 ? (
             <p>nothing found</p>
           ) : (
-            <table>
+            <table border="1" cellPadding="8" width="100%">
+              <thead>
+                <tr>
+                  <th align="left">Name</th>
+                  <th align="left">Description</th>
+                  <th align="left">Type</th>
+                  <th align="right">Size</th>
+                  <th align="left">Actions</th>
+                </tr>
+              </thead>
               <tbody>
                 {results.map((b) => (
                   <tr key={b.path}>
                     <td>
-                      <a href={pdfUrl(b)} target="_blank" rel="noopener">
-                        {b.title}
-                      </a>{" "}
-                      <a href={pdfUrl(b)} download>
-                        <button type="button">⬇ download</button>
-                      </a>
+                      {b.path.includes("/papers/") ? "📄" : "📖"}{" "}
+                      <a href={pdfUrl(b)} target="_blank" rel="noopener">{b.title}</a>
                     </td>
-                    <td>{b.category}</td>
+                    <td>{b.category}{b.subcategory ? ` / ${b.subcategory}` : ""}</td>
+                    <td>PDF</td>
                     <td align="right">{b.size}</td>
+                    <td>
+                      <a href={pdfUrl(b)} target="_blank" rel="noopener">Open</a>{" "}
+                      <a href={pdfUrl(b)} download>⬇ download</a>
+                    </td>
                   </tr>
                 ))}
               </tbody>
@@ -95,25 +176,51 @@ export default function Home() {
         </div>
       ) : (
         <div>
-          <h2>Categories</h2>
-          <table>
+          <table border="1" cellPadding="8" width="100%">
+            <thead>
+              <tr>
+                <th align="left">Name</th>
+                <th align="left">Description</th>
+                <th align="left">Type</th>
+                <th align="right">Files</th>
+                <th align="right">Size</th>
+                <th align="left">Actions</th>
+              </tr>
+            </thead>
             <tbody>
               {cats.map((c) => (
                 <tr key={c.name}>
                   <td>
                     <a href={`${BASE}/files?dir=${encodeURIComponent(c.name)}`}>📁 {c.name}/</a>
                   </td>
+                  <td>{DESCRIPTIONS[c.name] || ""}</td>
+                  <td>Folder</td>
                   <td align="right">{c.count}</td>
                   <td align="right">{fmt(c.bytes)}</td>
+                  <td>
+                    <a href={`${BASE}/files?dir=${encodeURIComponent(c.name)}`}>Open</a>
+                  </td>
                 </tr>
               ))}
               <tr>
                 <td><b>Total</b></td>
+                <td></td>
+                <td></td>
                 <td align="right"><b>{books.length}</b></td>
                 <td align="right"><b>{fmt(totalBytes)}</b></td>
+                <td></td>
               </tr>
             </tbody>
           </table>
+          <hr />
+          <h3>📌 Directory Information</h3>
+          <ul>
+            <li>Total folders: {cats.length}</li>
+            <li>Total files: {books.length} (📖 {bookCount} books · 📄 {paperCount} papers)</li>
+            <li>Available formats: PDF</li>
+            <li>Total size: {fmt(totalBytes)}</li>
+            <li>New books and papers are added twice a day, quality-checked before publishing.</li>
+          </ul>
         </div>
       )}
     </div>

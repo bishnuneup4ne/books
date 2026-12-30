@@ -9,17 +9,9 @@ const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const pdfUrl = (b) =>
   `https://books.bishnuneupane13.com.np/${b.path.split("/").map(encodeURIComponent).join("/")}`;
 
-function escHtml(s) {
-  return String(s)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;");
-}
-
 function buildTree(books) {
   const root = { name: "", type: "dir", path: "", children: [], fileCount: 0, totalBytes: 0 };
   const dirs = new Map([["", root]]);
-
   for (const b of books) {
     const parts = b.path.split("/");
     let cur = root;
@@ -38,18 +30,11 @@ function buildTree(books) {
       type: "file",
       path: b.path,
       bytes: b.bytes || 0,
+      size: b.size,
+      isPaper: b.path.includes("/papers/"),
       url: pdfUrl(b),
     });
   }
-
-  const sortNode = (node) => {
-    node.children.sort((a, b) => {
-      if (a.type !== b.type) return a.type === "dir" ? -1 : 1;
-      return a.name.localeCompare(b.name);
-    });
-    node.children.forEach((c) => { if (c.type === "dir") sortNode(c); });
-  };
-
   const computeTotals = (node) => {
     let fileCount = 0;
     let totalBytes = 0;
@@ -69,8 +54,6 @@ function buildTree(books) {
     node.totalBytes = totalBytes;
     return { fileCount, totalBytes };
   };
-
-  sortNode(root);
   computeTotals(root);
   return root;
 }
@@ -100,7 +83,7 @@ function fmtSize(bytes) {
   let v = bytes;
   let u = 0;
   while (v >= 1024 && u < units.length - 1) { v /= 1024; u++; }
-  return `${v.toFixed(u === 0 ? 0 : 1)}${units[u]}`;
+  return `${v.toFixed(u === 0 ? 0 : 1)} ${units[u]}`;
 }
 
 function readParam(name) {
@@ -114,6 +97,8 @@ export default function Files() {
   const [status, setStatus] = useState("loading");
   const [dir, setDirState] = useState(() => readParam("dir"));
   const [q, setQState] = useState(() => readParam("q"));
+  const [type, setType] = useState("");
+  const [sort, setSort] = useState("name");
 
   useEffect(() => {
     fetch(`${BASE}/books.json`)
@@ -133,7 +118,6 @@ export default function Files() {
 
   const tree = useMemo(() => buildTree(books), [books]);
   const node = useMemo(() => findNode(tree, dir), [tree, dir]);
-
   const parent = parentPath(dir);
 
   const setQuery = (nextQ) => {
@@ -152,9 +136,7 @@ export default function Files() {
     router.replace(url.toString(), { scroll: false });
   };
 
-  if (status === "loading") {
-    return <p>loading…</p>;
-  }
+  if (status === "loading") return <p>loading…</p>;
   if (status === "error") {
     return (
       <div>
@@ -178,75 +160,150 @@ export default function Files() {
 
   let rows = node.children;
   if (q) rows = rows.filter((r) => r.name.toLowerCase().includes(q.toLowerCase()));
+  if (type === "folders") rows = rows.filter((r) => r.type === "dir");
+  if (type === "books") rows = rows.filter((r) => r.type === "file" && !r.isPaper);
+  if (type === "papers") rows = rows.filter((r) => r.type === "file" && r.isPaper);
+  rows = [...rows].sort((a, b) => {
+    if (a.type !== b.type) return a.type === "dir" ? -1 : 1;
+    if (sort === "size") {
+      const av = a.type === "dir" ? a.totalBytes : a.bytes;
+      const bv = b.type === "dir" ? b.totalBytes : b.bytes;
+      return bv - av;
+    }
+    if (sort === "files") {
+      const av = a.type === "dir" ? a.fileCount : 1;
+      const bv = b.type === "dir" ? b.fileCount : 1;
+      return bv - av;
+    }
+    return a.name.localeCompare(b.name);
+  });
+
+  const crumbs = dir ? dir.split("/").filter(Boolean) : [];
 
   return (
     <div>
-      <h1>{dir || "Books"}</h1>
-      <hr />
-      <input
-        type="text"
-        placeholder="search..."
-        value={q}
-        onChange={(e) => setQuery(e.target.value)}
-      />
-      <hr />
-      <table>
-        <tr>
-          <th align="left">Name</th>
-          <th align="right">Size</th>
-        </tr>
-        {dir && (
-          <tr>
-            <td>
-              <a
-                href={`${BASE}/files?dir=${encodeURIComponent(parent)}${q ? `&q=${encodeURIComponent(q)}` : ""}`}
-                onClick={(e) => { e.preventDefault(); setDir(parent); }}
-              >
-                📁 ../
-              </a>
-            </td>
-            <td align="right">-</td>
-          </tr>
-        )}
-        {rows.map((r) => {
-          const isDir = r.type === "dir";
-          const name = isDir ? `${escHtml(r.name)}/` : escHtml(r.name);
-          const size = isDir ? `${r.fileCount} files` : fmtSize(r.bytes);
-          const link = isDir
-            ? `${BASE}/files?dir=${encodeURIComponent(r.path)}${q ? `&q=${encodeURIComponent(q)}` : ""}`
-            : r.url;
+      <h1>📚 {dir || "Books"}</h1>
+      <p>
+        <a href={`${BASE}/`} onClick={(e) => { e.preventDefault(); router.replace(`${BASE}/`); }}>Home</a>
+        {" / "}
+        <a href={`${BASE}/files`} onClick={(e) => { e.preventDefault(); setDir(""); }}>Books</a>
+        {crumbs.map((c, i) => {
+          const p = crumbs.slice(0, i + 1).join("/");
           return (
-            <tr key={r.path || r.name}>
-              <td>
-                <a
-                  href={link}
-                  target={isDir ? undefined : "_blank"}
-                  rel={isDir ? undefined : "noopener"}
-                  onClick={
-                    isDir
-                      ? (e) => { e.preventDefault(); setDir(r.path); }
-                      : undefined
-                  }
-                >
-                  {isDir ? "📁 " : "📄 "}{name}
-                </a>
-                {!isDir && (
-                  <>
-                    {" "}
-                    <a href={r.url} download>
-                      <button type="button">⬇ download</button>
-                    </a>
-                  </>
-                )}
-              </td>
-              <td align="right">{isDir ? `${r.fileCount} files` : fmtSize(r.bytes)}</td>
-            </tr>
+            <span key={p}>
+              {" / "}
+              <a
+                href={`${BASE}/files?dir=${encodeURIComponent(p)}`}
+                onClick={(e) => { e.preventDefault(); setDir(p); }}
+              >
+                {c}
+              </a>
+            </span>
           );
         })}
-        <tr>
-          <td><b>Total</b></td>
-          <td align="right"><b>{node.fileCount} files</b></td>
-        </tr>
+      </p>
+      <p>
+        Total: {node.fileCount} files · {fmtSize(node.totalBytes)} · {rows.length} items here
+      </p>
+      <p>
+        <input
+          type="search"
+          placeholder="Search files and folders..."
+          value={q}
+          onChange={(e) => setQuery(e.target.value)}
+          size="40"
+        />{" "}
+        <select value={type} onChange={(e) => setType(e.target.value)}>
+          <option value="">All Types</option>
+          <option value="folders">Folders</option>
+          <option value="books">Books</option>
+          <option value="papers">Papers</option>
+        </select>{" "}
+        <select value={sort} onChange={(e) => setSort(e.target.value)}>
+          <option value="name">Sort: Name</option>
+          <option value="size">Sort: Size</option>
+          <option value="files">Sort: File Count</option>
+        </select>
+      </p>
+      <hr />
+      <table border="1" cellPadding="8" width="100%">
+        <thead>
+          <tr>
+            <th align="left">Name</th>
+            <th align="left">Description</th>
+            <th align="left">Type</th>
+            <th align="right">Files</th>
+            <th align="right">Size</th>
+            <th align="left">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          {dir && (
+            <tr>
+              <td>
+                <a
+                  href={`${BASE}/files?dir=${encodeURIComponent(parent)}`}
+                  onClick={(e) => { e.preventDefault(); setDir(parent); }}
+                >
+                  📁 ../
+                </a>
+              </td>
+              <td>Parent directory</td>
+              <td>Folder</td>
+              <td align="right">-</td>
+              <td align="right">-</td>
+              <td>
+                <a
+                  href={`${BASE}/files?dir=${encodeURIComponent(parent)}`}
+                  onClick={(e) => { e.preventDefault(); setDir(parent); }}
+                >
+                  Open
+                </a>
+              </td>
+            </tr>
+          )}
+          {rows.map((r) => {
+            const isDir = r.type === "dir";
+            const link = isDir ? `${BASE}/files?dir=${encodeURIComponent(r.path)}` : r.url;
+            return (
+              <tr key={r.path || r.name}>
+                <td>
+                  <a
+                    href={link}
+                    target={isDir ? undefined : "_blank"}
+                    rel={isDir ? undefined : "noopener"}
+                    onClick={isDir ? (e) => { e.preventDefault(); setDir(r.path); } : undefined}
+                  >
+                    {isDir ? "📁 " : r.isPaper ? "📄 " : "📖 "}
+                    {isDir ? `${r.name}/` : r.name}
+                  </a>
+                </td>
+                <td>{isDir ? (r.name === "papers" ? "Research papers" : "") : r.isPaper ? "Research paper" : "Book"}</td>
+                <td>{isDir ? "Folder" : "PDF"}</td>
+                <td align="right">{isDir ? r.fileCount : "-"}</td>
+                <td align="right">{isDir ? fmtSize(r.totalBytes) : r.size || fmtSize(r.bytes)}</td>
+                <td>
+                  {isDir ? (
+                    <a href={link} onClick={(e) => { e.preventDefault(); setDir(r.path); }}>Open</a>
+                  ) : (
+                    <>
+                      <a href={r.url} target="_blank" rel="noopener">Open</a>{" "}
+                      <a href={r.url} download>⬇ download</a>
+                    </>
+                  )}
+                </td>
+              </tr>
+            );
+          })}
+          <tr>
+            <td><b>Total</b></td>
+            <td></td>
+            <td></td>
+            <td align="right"><b>{node.fileCount}</b></td>
+            <td align="right"><b>{fmtSize(node.totalBytes)}</b></td>
+            <td></td>
+          </tr>
+        </tbody>
       </table>
       <hr />
       <p>{node.fileCount} file(s), {fmtSize(node.totalBytes)} total</p>
