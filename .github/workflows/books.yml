@@ -1,9 +1,6 @@
 name: Books
 
 on:
-  schedule:
-    - cron: "17 2 * * *"
-    - cron: "17 14 * * *"
   workflow_dispatch:
 
 permissions:
@@ -26,12 +23,7 @@ jobs:
           python-version: "3.12"
 
       - name: Reorganize books and papers
-        run: python3 scripts/reorganize.py
-      - name: Add books
-        run: |
-          HOUR=$(date -u +%H)
-          if [ "$HOUR" -lt 12 ]; then SLOT=0; else SLOT=1; fi
-          python3 scripts/add_books.py --categories-per-run 25 --per-category 2 --slot "$SLOT"
+        run: python3 scripts/remove_binaries.py
 
       - name: Commit books
         run: |
@@ -45,9 +37,3 @@ jobs:
             git pull --rebase origin main
             git push
           fi
-
-      - name: Discord summary
-        if: success()
-        env:
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: python3 scripts/notify_discord.py
