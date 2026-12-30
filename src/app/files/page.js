@@ -9,6 +9,17 @@ const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const pdfUrl = (b) =>
   `https://books.bishnuneupane13.com.np/${b.path.split("/").map(encodeURIComponent).join("/")}`;
 
+// Inline SVG icons (SF Symbols style, no emoji, no CSS)
+const icon = (paths) => (
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ verticalAlign: "-3px" }}>{paths}</svg>
+);
+const FolderIcon = () => icon(<path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" />);
+const BookIcon = () => icon(<><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" /></>);
+const FileIcon = () => icon(<><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></>);
+const DownloadIcon = () => icon(<><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" x2="12" y1="15" y2="3" /></>);
+const LibraryIcon = () => icon(<><path d="m16 6 4 14" /><path d="M12 6v14" /><path d="M8 8v12" /><path d="M4 4v16" /></>);
+
+
 function buildTree(books) {
   const root = { name: "", type: "dir", path: "", children: [], fileCount: 0, totalBytes: 0 };
   const dirs = new Map([["", root]]);
@@ -182,7 +193,7 @@ export default function Files() {
 
   return (
     <div>
-      <h1>📚 {dir || "Books"}</h1>
+      <h1><LibraryIcon /> {dir || "Books"}</h1>
       <p>
         <a href={`${BASE}/`} onClick={(e) => { e.preventDefault(); router.replace(`${BASE}/`); }}>Home</a>
         {" / "}
@@ -245,7 +256,7 @@ export default function Files() {
                   href={`${BASE}/files?dir=${encodeURIComponent(parent)}`}
                   onClick={(e) => { e.preventDefault(); setDir(parent); }}
                 >
-                  📁 ../
+                  <FolderIcon /> ../
                 </a>
               </td>
               <td>Parent directory</td>
@@ -274,7 +285,7 @@ export default function Files() {
                     rel={isDir ? undefined : "noopener"}
                     onClick={isDir ? (e) => { e.preventDefault(); setDir(r.path); } : undefined}
                   >
-                    {isDir ? "📁 " : r.isPaper ? "📄 " : "📖 "}
+                    {isDir ? <FolderIcon /> : r.isPaper ? <FileIcon /> : <BookIcon />} 
                     {isDir ? `${r.name}/` : r.name}
                   </a>
                 </td>
@@ -288,7 +299,7 @@ export default function Files() {
                   ) : (
                     <>
                       <a href={r.url} target="_blank" rel="noopener">Open</a>{" "}
-                      <a href={r.url} download>⬇ download</a>
+                      <a href={r.url} download><DownloadIcon /> download</a>
                     </>
                   )}
                 </td>
