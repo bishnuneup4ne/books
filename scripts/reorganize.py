@@ -41,6 +41,8 @@ for pdf in sorted(ROOT.rglob("*.pdf")):
         continue
     # destination: parent of the papers/ folder
     idx = parts.index("papers")
+    if idx == 0:
+        continue  # root papers/ category: keep here, never back to repo root
     dest_dir = ROOT.joinpath(*parts[:idx])
     dest = dest_dir / pdf.name
     if dest.exists():
