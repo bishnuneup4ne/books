@@ -76,6 +76,22 @@ CATEGORIES: dict[str, list[str]] = {
     "virtual-reality": ["virtual reality survey", "immersive technology survey"],
     "web-development": ["web application development survey", "web technologies survey"],
     "web-security": ["web application security survey", "cross site scripting survey"],
+    "ai-agents": ["ai agents survey", "multi agent systems survey"],
+    "data-engineering": ["data engineering survey", "data pipelines survey"],
+    "devops": ["devops survey", "continuous integration survey"],
+    "mlops": ["machine learning operations survey", "mlops survey"],
+    "information-retrieval": ["information retrieval survey", "search engines survey"],
+    "signal-processing": ["signal processing survey", "digital signal processing survey"],
+    "control-systems": ["control systems survey", "feedback control survey"],
+    "electronics": ["electronics survey", "circuit design survey"],
+    "telecommunications": ["telecommunications survey", "5g networks survey"],
+    "health-informatics": ["health informatics survey", "medical imaging survey"],
+    "fintech": ["fintech survey", "digital payments survey"],
+    "smart-cities": ["smart cities survey", "urban computing survey"],
+    "space-technology": ["space technology survey", "satellite systems survey"],
+    "automotive": ["autonomous vehicles survey", "automotive software survey"],
+    "digital-twin": ["digital twin survey", "digital twins survey"],
+    "accessibility": ["accessibility technology survey", "assistive technology survey"],
 }
 
 ATOM = {"atom": "http://www.w3.org/2005/Atom"}
@@ -556,10 +572,12 @@ def main() -> int:
                     if paper["id"] in known_ids:
                         continue
                     filename = f"{slugify(paper['title'])}-{paper['id']}.pdf"
-                    is_book = score >= 6.0 and any(
+                    is_book = any(
                         word in paper["title"].lower()
                         for word in ("survey", "tutorial", "review", "handbook", "overview",
-                                     "guide", "introduction", "comprehensive", "advances")
+                                     "guide", "introduction", "comprehensive", "advances",
+                                     "fundamentals", "principles", "textbook", "primer",
+                                     "essentials", "state of the art", "taxonomy")
                     )
                     if not is_book and papers_added >= paper_budget:
                         continue
@@ -589,6 +607,40 @@ def main() -> int:
                         else:
                             papers_added += 1
                         picked += 1
+        # Fill the quota: broader phrases, new subfolders created as needed
+        for phrase in (f"{category.replace('-', ' ')} survey",
+                       f"{category.replace('-', ' ')} review",
+                       f"{category.replace('-', ' ')} tutorial"):
+            if picked >= args.per_category:
+                break
+            try:
+                candidates = fetch_candidates(phrase)
+            except Exception as exc:
+                print(f"warning: arXiv query failed for {category!r} ({phrase!r}): {exc}")
+                continue
+            time.sleep(3)
+            rated = sorted(((score_paper(paper, phrase), paper) for paper in candidates),
+                           key=lambda item: item[0], reverse=True)
+            for score, paper in rated:
+                if picked >= args.per_category or paper["id"] in known_ids:
+                    continue
+                filename = f"{slugify(paper['title'])}-{paper['id']}.pdf"
+                topic = slugify(phrase)
+                dest = book_dest(category, filename, topic=topic)
+                if dest.exists():
+                    known_ids.add(paper["id"]); continue
+                if args.dry_run:
+                    print(f"[dry-run] {category} [{score}/10]: {paper['title']}")
+                    known_ids.add(paper["id"]); picked += 1; continue
+                try:
+                    ok = download_pdf(paper["pdf_url"], dest)
+                except Exception as exc:
+                    print(f"warning: download failed for {paper['id']}: {exc}"); ok = False
+                time.sleep(1)
+                if ok:
+                    print(f"added book [{score}/10] {dest.relative_to(ROOT)}")
+                    known_ids.add(paper["id"])
+                    added.append((category, paper, dest)); books_added += 1; picked += 1
         if picked == 0:
             print(f"warning: nothing new found for {category}")
 
