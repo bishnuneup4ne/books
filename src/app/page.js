@@ -287,32 +287,9 @@ export default function Home() {
             <li>Total size: {fmt(totalBytes)}</li>
             <li>New books and papers are added twice a day.</li>
           </ul>
-          <PersonalLibrary />
         </div>
       )}
     </div>
   );
 }
 
-function PersonalLibrary() {
-  const [items, setItems] = useState([]);
-  const [form, setForm] = useState({ title: "", author: "", description: "", category: "", year: "", isbn: "", cover: "", sourceUrl: "", fileLocation: "", status: "unread", notes: "" });
-  useEffect(() => { try { setItems(JSON.parse(localStorage.getItem("personal-library") || "[]")); } catch {} }, []);
-  const save = (next) => { setItems(next); localStorage.setItem("personal-library", JSON.stringify(next)); };
-  const add = () => { if (!form.title.trim()) return; save([...items, { ...form, id: Date.now() }]); setForm({ title: "", author: "", description: "", category: "", year: "", isbn: "", cover: "", sourceUrl: "", fileLocation: "", status: "unread", notes: "" }); };
-  const field = (k, label) => (<label>{label}<br /><input value={form[k]} onChange={(e) => setForm({ ...form, [k]: e.target.value })} /></label>);
-  return (
-    <div>
-      <hr /><h3>My Personal Library (private, this device only)</h3>
-      <p>Stored only in this browser. Private files stay on your computer — never uploaded or exposed.</p>
-      {field("title", "Title")} {field("author", "Author")} {field("category", "Category")} {field("year", "Publication year")}<br />
-      {field("isbn", "ISBN")} {field("cover", "Cover image URL")} {field("sourceUrl", "Source URL")} {field("fileLocation", "Personal file location (private)")}<br />
-      {field("description", "Description")} {field("notes", "Notes / bookmarks")}
-      <label>Reading status<br /><select value={form.status} onChange={(e) => setForm({ ...form, status: e.target.value })}><option value="unread">Unread</option><option value="reading">Currently reading</option><option value="read">Read</option></select></label>{" "}
-      <button onClick={add}>Add Book</button>
-      <ul>{items.map((b) => (<li key={b.id}><b>{b.title}</b>{b.author ? ` — ${b.author}` : ""} [{b.status}] {b.category} {b.notes}
-        {" "}<button onClick={() => save(items.map((x) => x.id === b.id ? { ...x, status: x.status === "read" ? "unread" : x.status === "unread" ? "reading" : "read" } : x))}>status</button>
-        {" "}<button onClick={() => save(items.filter((x) => x.id !== b.id))}>delete</button></li>))}</ul>
-    </div>
-  );
-}
