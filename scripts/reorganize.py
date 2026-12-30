@@ -20,6 +20,14 @@ BOOK_WORDS = re.compile(
 )
 
 moved = 0
+# root-level PDFs belong in a category folder, never loose at root
+for pdf in sorted(ROOT.glob("*.pdf")):
+    dest_dir = ROOT / "papers"
+    dest_dir.mkdir(exist_ok=True)
+    dest = dest_dir / pdf.name
+    if not dest.exists():
+        shutil.move(str(pdf), str(dest))
+        moved += 1
 for pdf in sorted(ROOT.rglob("*.pdf")):
     parts = pdf.relative_to(ROOT).parts
     if "papers" not in parts[:-1]:
