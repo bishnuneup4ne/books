@@ -50,10 +50,18 @@
   {
     "title": "Auditing The Validity Of Llm Generated Survey Responses An Exploratory 2612.09959",
     "category": "ai-ml",
-    "subcategory": "evaluation",
-    "path": "ai-ml/evaluation/auditing-the-validity-of-llm-generated-survey-responses-an-exploratory-2612.09959.pdf",
+    "subcategory": "",
+    "path": "ai-ml/auditing-the-validity-of-llm-generated-survey-responses-an-exploratory-2612.09959.pdf",
     "size": "541.6 KB",
     "bytes": 554619
+  },
+  {
+    "title": "Curriculum Graph Machine Learning A Survey 2302.02926",
+    "category": "ai-ml",
+    "subcategory": "machine-learning",
+    "path": "ai-ml/machine-learning/curriculum-graph-machine-learning-a-survey-2302.02926.pdf",
+    "size": "264.8 KB",
+    "bytes": 271130
   },
   {
     "title": "Discovering Physical Mechanisms From Experiment Simulation Mismatches 2604.26703",
@@ -70,6 +78,14 @@
     "path": "ai-ml/evalsafetygap-a-hybrid-survey-and-conceptual-framework-for-llm-evaluat-2606.30219.pdf",
     "size": "875.5 KB",
     "bytes": 896521
+  },
+  {
+    "title": "Evaluation And Benchmarking Of Llm Agents A Survey 2507.21504",
+    "category": "ai-ml",
+    "subcategory": "evaluation",
+    "path": "ai-ml/evaluation/evaluation-and-benchmarking-of-llm-agents-a-survey-2507.21504.pdf",
+    "size": "1.1 MB",
+    "bytes": 1166066
   },
   {
     "title": "Learning Curves For Decision Making In Supervised Machine Learning A S 2201.12150",
@@ -122,10 +138,18 @@
   {
     "title": "Adversarial Attacks And Defenses In Machine Learning Powered Networks 2303.06302",
     "category": "ai-security",
-    "subcategory": "adversarial",
-    "path": "ai-security/adversarial/adversarial-attacks-and-defenses-in-machine-learning-powered-networks-2303.06302.pdf",
+    "subcategory": "adversarial/papers",
+    "path": "ai-security/adversarial/papers/adversarial-attacks-and-defenses-in-machine-learning-powered-networks-2303.06302.pdf",
     "size": "6.7 MB",
     "bytes": 7074910
+  },
+  {
+    "title": "Adversarial Attacks On Multimodal Large Language Models A Comprehensiv 2603.27918",
+    "category": "ai-security",
+    "subcategory": "llm-security",
+    "path": "ai-security/llm-security/adversarial-attacks-on-multimodal-large-language-models-a-comprehensiv-2603.27918.pdf",
+    "size": "5.4 MB",
+    "bytes": 5665702
   },
   {
     "title": "Agentic Ai Red Teaming Framework In The Military Domain 2612.13035",
@@ -170,8 +194,8 @@
   {
     "title": "Blockchain For Large Language Model Security And Safety A Holistic Sur 2407.20181",
     "category": "ai-security",
-    "subcategory": "llm-security",
-    "path": "ai-security/llm-security/blockchain-for-large-language-model-security-and-safety-a-holistic-sur-2407.20181.pdf",
+    "subcategory": "llm-security/papers",
+    "path": "ai-security/llm-security/papers/blockchain-for-large-language-model-security-and-safety-a-holistic-sur-2407.20181.pdf",
     "size": "842.7 KB",
     "bytes": 862942
   },
@@ -182,6 +206,14 @@
     "path": "ai-security/adversarial/papers/certified-adversarial-robustness-1706.06083.pdf",
     "size": "1.5 MB",
     "bytes": 1581780
+  },
+  {
+    "title": "Defenses In Adversarial Machine Learning A Survey 2312.08890",
+    "category": "ai-security",
+    "subcategory": "adversarial",
+    "path": "ai-security/adversarial/defenses-in-adversarial-machine-learning-a-survey-2312.08890.pdf",
+    "size": "1.7 MB",
+    "bytes": 1812454
   },
   {
     "title": "Dive Into Deep Learning",
@@ -312,6 +344,14 @@
     "bytes": 512103
   },
   {
+    "title": "Enhancing Graphql Security By Detecting Malicious Queries Using Large 2508.11711",
+    "category": "api-security",
+    "subcategory": "graphql-security/papers",
+    "path": "api-security/graphql-security/papers/enhancing-graphql-security-by-detecting-malicious-queries-using-large-2508.11711.pdf",
+    "size": "995.0 KB",
+    "bytes": 1018841
+  },
+  {
     "title": "From Entry Point To Impact A Survey Of In Vehicle Cybersecurity Threat 2611.35033",
     "category": "api-security",
     "subcategory": "api-security-survey",
@@ -326,6 +366,14 @@
     "path": "api-security/oauth-security-survey/oauthguard-protecting-user-security-and-privacy-with-oauth-2-0-and-ope-1901.08960.pdf",
     "size": "785.8 KB",
     "bytes": 804685
+  },
+  {
+    "title": "Software Security In Software Defined Networking A Systematic Literatu 2502.13828",
+    "category": "api-security",
+    "subcategory": "api-security-survey",
+    "path": "api-security/api-security-survey/software-security-in-software-defined-networking-a-systematic-literatu-2502.13828.pdf",
+    "size": "1.7 MB",
+    "bytes": 1748225
   },
   {
     "title": "Web Technologies Security In The Ai Era A Survey Of Cdn Enhanced Defen 2512.06390",
@@ -344,12 +392,28 @@
     "bytes": 4763058
   },
   {
+    "title": "A Survey On Applications Of Augmented Mixed And Virtual Reality For Na 2008.12024",
+    "category": "augmented-reality",
+    "subcategory": "augmented-reality-survey",
+    "path": "augmented-reality/augmented-reality-survey/a-survey-on-applications-of-augmented-mixed-and-virtual-reality-for-na-2008.12024.pdf",
+    "size": "2.9 MB",
+    "bytes": 3070090
+  },
+  {
     "title": "Ai Smart Glasses For Wearable Intelligence From Egocentric Sensing To 2609.19793",
     "category": "augmented-reality",
     "subcategory": "wearable-displays-survey",
     "path": "augmented-reality/wearable-displays-survey/ai-smart-glasses-for-wearable-intelligence-from-egocentric-sensing-to-2609.19793.pdf",
     "size": "3.6 MB",
     "bytes": 3786063
+  },
+  {
+    "title": "Augmented Reality And Mixed Reality Measurement Under Different Enviro 2210.16463",
+    "category": "augmented-reality",
+    "subcategory": "mixed-reality-survey",
+    "path": "augmented-reality/mixed-reality-survey/augmented-reality-and-mixed-reality-measurement-under-different-enviro-2210.16463.pdf",
+    "size": "6.7 MB",
+    "bytes": 7077589
   },
   {
     "title": "Augmented Reality And Robotics A Survey And Taxonomy For Ar Enhanced H 2203.03254",
@@ -376,6 +440,14 @@
     "bytes": 2553969
   },
   {
+    "title": "A Survey On Energy Consumption And Environmental Impact Of Video Strea 2401.09854",
+    "category": "big-data",
+    "subcategory": "data-streaming-survey",
+    "path": "big-data/data-streaming-survey/a-survey-on-energy-consumption-and-environmental-impact-of-video-strea-2401.09854.pdf",
+    "size": "1.4 MB",
+    "bytes": 1478954
+  },
+  {
     "title": "A Taxonomy On Big Data Survey 1808.08474",
     "category": "big-data",
     "subcategory": "big-data-survey",
@@ -394,8 +466,8 @@
   {
     "title": "Deep Learning For Iot Big Data And Streaming Analytics A Survey 1712.04301",
     "category": "big-data",
-    "subcategory": "data-streaming-survey",
-    "path": "big-data/data-streaming-survey/deep-learning-for-iot-big-data-and-streaming-analytics-a-survey-1712.04301.pdf",
+    "subcategory": "big-data-survey",
+    "path": "big-data/big-data-survey/deep-learning-for-iot-big-data-and-streaming-analytics-a-survey-1712.04301.pdf",
     "size": "1.6 MB",
     "bytes": 1653374
   },
@@ -406,6 +478,14 @@
     "path": "big-data/papers/exploring-the-morphologies-of-high-redshift-galaxies-with-machine-lear-2302.11482.pdf",
     "size": "1.1 MB",
     "bytes": 1178083
+  },
+  {
+    "title": "Galaxy Morphological Classification In Deep Wide Surveys Via Unsupervi 1909.10537",
+    "category": "big-data",
+    "subcategory": "big-data-survey",
+    "path": "big-data/big-data-survey/galaxy-morphological-classification-in-deep-wide-surveys-via-unsupervi-1909.10537.pdf",
+    "size": "4.0 MB",
+    "bytes": 4215450
   },
   {
     "title": "Geospatial Big Data Survey And Challenges 2404.18428",
@@ -424,6 +504,14 @@
     "bytes": 8403148
   },
   {
+    "title": "A Survey Of Deep Learning Methods In Protein Bioinformatics And Its Im 2501.01477",
+    "category": "bioinformatics",
+    "subcategory": "bioinformatics-survey",
+    "path": "bioinformatics/bioinformatics-survey/a-survey-of-deep-learning-methods-in-protein-bioinformatics-and-its-im-2501.01477.pdf",
+    "size": "2.8 MB",
+    "bytes": 2958548
+  },
+  {
     "title": "Computational Methods For Cancer Driver Discovery A Survey 2007.00887",
     "category": "bioinformatics",
     "subcategory": "computational-biology-survey",
@@ -440,12 +528,36 @@
     "bytes": 1522492
   },
   {
+    "title": "Survey Of Consciousness Theory From Computational Perspective 2309.10063",
+    "category": "bioinformatics",
+    "subcategory": "computational-biology-survey",
+    "path": "bioinformatics/computational-biology-survey/survey-of-consciousness-theory-from-computational-perspective-2309.10063.pdf",
+    "size": "1.9 MB",
+    "bytes": 2000146
+  },
+  {
+    "title": "A Survey On Blockchain Cloud Integration 2012.02644",
+    "category": "blockchain",
+    "subcategory": "blockchain-survey",
+    "path": "blockchain/blockchain-survey/a-survey-on-blockchain-cloud-integration-2012.02644.pdf",
+    "size": "484.7 KB",
+    "bytes": 496333
+  },
+  {
     "title": "Blockchain In Environmental Sustainability Measures A Survey 2412.15261",
     "category": "blockchain",
     "subcategory": "blockchain-survey",
     "path": "blockchain/blockchain-survey/blockchain-in-environmental-sustainability-measures-a-survey-2412.15261.pdf",
     "size": "2.3 MB",
     "bytes": 2417435
+  },
+  {
+    "title": "Security Analysis Methods On Ethereum Smart Contract Vulnerabilities A 1908.08605",
+    "category": "blockchain",
+    "subcategory": "smart-contract-security-survey",
+    "path": "blockchain/smart-contract-security-survey/security-analysis-methods-on-ethereum-smart-contract-vulnerabilities-a-1908.08605.pdf",
+    "size": "913.2 KB",
+    "bytes": 935167
   },
   {
     "title": "Security Defense For Smart Contracts A Comprehensive Survey 2302.07347",
@@ -502,6 +614,22 @@
     "path": "blue-team/cisa-zero-trust-maturity-model-v2.pdf",
     "size": "1.4 MB",
     "bytes": 1466397
+  },
+  {
+    "title": "Deep Learning Based Intrusion Detection Systems A Survey 2504.07839",
+    "category": "blue-team",
+    "subcategory": "intrusion-detection-survey",
+    "path": "blue-team/intrusion-detection-survey/deep-learning-based-intrusion-detection-systems-a-survey-2504.07839.pdf",
+    "size": "3.2 MB",
+    "bytes": 3330389
+  },
+  {
+    "title": "Exploring The Role Of Large Language Models In Cybersecurity A Systema 2504.15622",
+    "category": "blue-team",
+    "subcategory": "cyber-threat-intelligence-survey",
+    "path": "blue-team/cyber-threat-intelligence-survey/exploring-the-role-of-large-language-models-in-cybersecurity-a-systema-2504.15622.pdf",
+    "size": "3.6 MB",
+    "bytes": 3780272
   },
   {
     "title": "Introducing A Comprehensive Continuous And Collaborative Survey Of Int 2408.02521",
@@ -592,12 +720,68 @@
     "bytes": 829995
   },
   {
+    "title": "Cloud Native Computing A Survey From The Perspective Of Services 2306.14402",
+    "category": "cloud-computing",
+    "subcategory": "cloud-computing-survey",
+    "path": "cloud-computing/cloud-computing-survey/cloud-native-computing-a-survey-from-the-perspective-of-services-2306.14402.pdf",
+    "size": "2.7 MB",
+    "bytes": 2825955
+  },
+  {
+    "title": "The Serverless Computing Survey A Technical Primer For Design Architec 2112.12921",
+    "category": "cloud-computing",
+    "subcategory": "serverless-computing-survey",
+    "path": "cloud-computing/serverless-computing-survey/the-serverless-computing-survey-a-technical-primer-for-design-architec-2112.12921.pdf",
+    "size": "1.2 MB",
+    "bytes": 1278232
+  },
+  {
+    "title": "A Survey On Cloud Based 6G Deployments Current Solutions Future Direct 2603.09894",
+    "category": "cloud-security",
+    "subcategory": "kubernetes-security-survey",
+    "path": "cloud-security/kubernetes-security-survey/a-survey-on-cloud-based-6g-deployments-current-solutions-future-direct-2603.09894.pdf",
+    "size": "6.6 MB",
+    "bytes": 6927757
+  },
+  {
+    "title": "Privacy And Security Implications Of Cloud Based Ai Services A Survey 2402.00896",
+    "category": "cloud-security",
+    "subcategory": "cloud-security-survey",
+    "path": "cloud-security/cloud-security-survey/privacy-and-security-implications-of-cloud-based-ai-services-a-survey-2402.00896.pdf",
+    "size": "1.1 MB",
+    "bytes": 1106651
+  },
+  {
+    "title": "A Survey On Compiler Autotuning Using Machine Learning 1801.04405",
+    "category": "compilers",
+    "subcategory": "compiler-survey",
+    "path": "compilers/compiler-survey/a-survey-on-compiler-autotuning-using-machine-learning-1801.04405.pdf",
+    "size": "1.2 MB",
+    "bytes": 1249665
+  },
+  {
+    "title": "The New Compiler Stack A Survey On The Synergy Of Llms And Compilers 2601.02045",
+    "category": "compilers",
+    "subcategory": "compiler-optimization-survey",
+    "path": "compilers/compiler-optimization-survey/the-new-compiler-stack-a-survey-on-the-synergy-of-llms-and-compilers-2601.02045.pdf",
+    "size": "1.2 MB",
+    "bytes": 1234795
+  },
+  {
     "title": "A Survey Of Hardy Type Inequalities On Homogeneous Groups 2005.03614",
     "category": "computer-science",
     "subcategory": "type-theory-survey",
     "path": "computer-science/type-theory-survey/a-survey-of-hardy-type-inequalities-on-homogeneous-groups-2005.03614.pdf",
     "size": "257.5 KB",
     "bytes": 263726
+  },
+  {
+    "title": "A Survey Of Llm Times Data 2505.18458",
+    "category": "computer-science",
+    "subcategory": "data-structures-survey",
+    "path": "computer-science/data-structures-survey/a-survey-of-llm-times-data-2505.18458.pdf",
+    "size": "6.1 MB",
+    "bytes": 6353622
   },
   {
     "title": "Algorithms Erickson",
@@ -710,6 +894,14 @@
     "path": "computer-science/data-structures-survey/instruction-based-image-editing-a-survey-on-data-models-evaluation-and-2607.25642.pdf",
     "size": "10.9 MB",
     "bytes": 11405219
+  },
+  {
+    "title": "Lamost Spectroscopic Survey Of The Galactic Anti Centre Lss Gac Target 1412.6628",
+    "category": "computer-science",
+    "subcategory": "algorithms-survey",
+    "path": "computer-science/algorithms-survey/lamost-spectroscopic-survey-of-the-galactic-anti-centre-lss-gac-target-1412.6628.pdf",
+    "size": "4.3 MB",
+    "bytes": 4531704
   },
   {
     "title": "Open Data Structures Python",
@@ -912,6 +1104,14 @@
     "bytes": 5549217
   },
   {
+    "title": "A Survey On Incorporating Domain Knowledge Into Deep Learning For Medi 2004.12150",
+    "category": "computer-vision",
+    "subcategory": "image-recognition-survey",
+    "path": "computer-vision/image-recognition-survey/a-survey-on-incorporating-domain-knowledge-into-deep-learning-for-medi-2004.12150.pdf",
+    "size": "6.3 MB",
+    "bytes": 6621188
+  },
+  {
     "title": "A Survey On Segment Anything Model Sam Vision Foundation Model Meets P 2306.06211",
     "category": "computer-vision",
     "subcategory": "computer-vision-survey",
@@ -1000,6 +1200,14 @@
     "bytes": 8345089
   },
   {
+    "title": "Recent Advances Of Local Mechanisms In Computer Vision A Survey And Ou 2306.01929",
+    "category": "computer-vision",
+    "subcategory": "computer-vision-survey",
+    "path": "computer-vision/computer-vision-survey/recent-advances-of-local-mechanisms-in-computer-vision-a-survey-and-ou-2306.01929.pdf",
+    "size": "6.3 MB",
+    "bytes": 6556763
+  },
+  {
     "title": "Self Supervised Learning For Real World Object Detection A Survey 2410.07442",
     "category": "computer-vision",
     "subcategory": "object-detection-survey",
@@ -1062,6 +1270,14 @@
     "path": "cryptography/homomorphic/a-survey-on-homomorphic-encryption-schemes-theory-and-implementation-1704.03578.pdf",
     "size": "891.8 KB",
     "bytes": 913181
+  },
+  {
+    "title": "A Survey On Post Quantum Cryptography State Of The Art And Challenges 2312.10430",
+    "category": "cryptography",
+    "subcategory": "post-quantum",
+    "path": "cryptography/post-quantum/a-survey-on-post-quantum-cryptography-state-of-the-art-and-challenges-2312.10430.pdf",
+    "size": "312.0 KB",
+    "bytes": 319506
   },
   {
     "title": "A Survey On Reconfigurable Intelligent Surfaces Towards Practical Depl 2512.15754",
@@ -1174,6 +1390,14 @@
     "path": "cryptography/fips-202-sha3.pdf",
     "size": "1.4 MB",
     "bytes": 1459683
+  },
+  {
+    "title": "From Algorithm To Hardware A Survey On Efficient And Safe Deployment O 2405.06038",
+    "category": "cryptography",
+    "subcategory": "homomorphic",
+    "path": "cryptography/homomorphic/from-algorithm-to-hardware-a-survey-on-efficient-and-safe-deployment-o-2405.06038.pdf",
+    "size": "935.5 KB",
+    "bytes": 957948
   },
   {
     "title": "Generative Ai Empowered Secure Communications In Space Air Ground Inte 2508.01983",
@@ -6768,6 +6992,14 @@
     "bytes": 1482775
   },
   {
+    "title": "Cssampling An R Package For Bayesian Models For Complex Survey Data 2308.06845",
+    "category": "programming",
+    "subcategory": "functional",
+    "path": "programming/functional/cssampling-an-r-package-for-bayesian-models-for-complex-survey-data-2308.06845.pdf",
+    "size": "6.9 MB",
+    "bytes": 7226528
+  },
+  {
     "title": "Eloquent Javascript",
     "category": "programming",
     "subcategory": "",
@@ -6794,8 +7026,8 @@
   {
     "title": "Is Unsafe An Achilles Heel A Comprehensive Study Of Safety Requirement 2308.04785",
     "category": "programming",
-    "subcategory": "rust",
-    "path": "programming/rust/is-unsafe-an-achilles-heel-a-comprehensive-study-of-safety-requirement-2308.04785.pdf",
+    "subcategory": "",
+    "path": "programming/is-unsafe-an-achilles-heel-a-comprehensive-study-of-safety-requirement-2308.04785.pdf",
     "size": "864.4 KB",
     "bytes": 885113
   },
@@ -6842,8 +7074,8 @@
   {
     "title": "Programming On Bitcoin A Survey Of Layer 1 And Layer 2 Technologies In 2409.19622",
     "category": "programming",
-    "subcategory": "functional",
-    "path": "programming/functional/programming-on-bitcoin-a-survey-of-layer-1-and-layer-2-technologies-in-2409.19622.pdf",
+    "subcategory": "",
+    "path": "programming/programming-on-bitcoin-a-survey-of-layer-1-and-layer-2-technologies-in-2409.19622.pdf",
     "size": "6.4 MB",
     "bytes": 6709574
   },
@@ -6880,6 +7112,14 @@
     "bytes": 2130820
   },
   {
+    "title": "Surveying The Rust Verification Landscape 2410.01981",
+    "category": "programming",
+    "subcategory": "rust",
+    "path": "programming/rust/surveying-the-rust-verification-landscape-2410.01981.pdf",
+    "size": "491.1 KB",
+    "bytes": 502843
+  },
+  {
     "title": "Think C Plus Plus Downey",
     "category": "programming",
     "subcategory": "",
@@ -6912,6 +7152,14 @@
     "bytes": 1955250
   },
   {
+    "title": "Evolution Of Quantum Computing A Systematic Survey On The Use Of Quant 2204.01856",
+    "category": "quantum-computing",
+    "subcategory": "quantum-computing-survey",
+    "path": "quantum-computing/quantum-computing-survey/evolution-of-quantum-computing-a-systematic-survey-on-the-use-of-quant-2204.01856.pdf",
+    "size": "1.2 MB",
+    "bytes": 1252474
+  },
+  {
     "title": "Fault Tolerant Quantum Algorithms For Quantum Molecular Systems A Surv 2502.02139",
     "category": "quantum-computing",
     "subcategory": "quantum-algorithms-survey",
@@ -6926,6 +7174,14 @@
     "path": "quantum-computing/quantum-algorithms-survey/quantum-algorithms-a-survey-of-applications-and-end-to-end-complexitie-2310.03011.pdf",
     "size": "2.6 MB",
     "bytes": 2762236
+  },
+  {
+    "title": "Quantum Linear System Solvers A Survey Of Algorithms And Applications 2411.02522",
+    "category": "quantum-computing",
+    "subcategory": "quantum-algorithms-survey",
+    "path": "quantum-computing/quantum-algorithms-survey/quantum-linear-system-solvers-a-survey-of-algorithms-and-applications-2411.02522.pdf",
+    "size": "1.5 MB",
+    "bytes": 1540298
   },
   {
     "title": "When Federated Learning Meets Quantum Computing Survey And Research Op 2504.08814",
@@ -6960,6 +7216,14 @@
     "bytes": 2352077
   },
   {
+    "title": "Constrained Design Of A Binary Instrument In A Partially Linear Model 2406.05592",
+    "category": "reversing",
+    "subcategory": "instrumentation/papers",
+    "path": "reversing/instrumentation/papers/constrained-design-of-a-binary-instrument-in-a-partially-linear-model-2406.05592.pdf",
+    "size": "741.7 KB",
+    "bytes": 759491
+  },
+  {
     "title": "Dwarf Debugging Standard V5",
     "category": "reversing",
     "subcategory": "anti-debugging",
@@ -6976,6 +7240,14 @@
     "bytes": 345215
   },
   {
+    "title": "From Heuristics To Transformers A Comprehensive Survey Of Type Inferen 2606.23692",
+    "category": "reversing",
+    "subcategory": "decompilation",
+    "path": "reversing/decompilation/from-heuristics-to-transformers-a-comprehensive-survey-of-type-inferen-2606.23692.pdf",
+    "size": "1.1 MB",
+    "bytes": 1125035
+  },
+  {
     "title": "Mastering Reverse Engineering Wong",
     "category": "reversing",
     "subcategory": "",
@@ -6986,8 +7258,8 @@
   {
     "title": "Pear A Static Binary Rewriting Framework For Binary Only Fuzzing 2606.02126",
     "category": "reversing",
-    "subcategory": "instrumentation/papers",
-    "path": "reversing/instrumentation/papers/pear-a-static-binary-rewriting-framework-for-binary-only-fuzzing-2606.02126.pdf",
+    "subcategory": "binary-analysis/papers",
+    "path": "reversing/binary-analysis/papers/pear-a-static-binary-rewriting-framework-for-binary-only-fuzzing-2606.02126.pdf",
     "size": "722.1 KB",
     "bytes": 739454
   },
@@ -7090,10 +7362,18 @@
   {
     "title": "A Virtual Testbed For Critical Incident Investigation With Autonomous 1809.06244",
     "category": "robotics",
-    "subcategory": "robotics-survey",
-    "path": "robotics/robotics-survey/a-virtual-testbed-for-critical-incident-investigation-with-autonomous-1809.06244.pdf",
+    "subcategory": "autonomous-robots-survey",
+    "path": "robotics/autonomous-robots-survey/a-virtual-testbed-for-critical-incident-investigation-with-autonomous-1809.06244.pdf",
     "size": "1.6 MB",
     "bytes": 1686774
+  },
+  {
+    "title": "Autonomous Aerial Robotic Surveying And Mapping With Application To Co 2005.04335",
+    "category": "robotics",
+    "subcategory": "robotics-survey",
+    "path": "robotics/robotics-survey/autonomous-aerial-robotic-surveying-and-mapping-with-application-to-co-2005.04335.pdf",
+    "size": "628.6 KB",
+    "bytes": 643673
   },
   {
     "title": "Autonomous Cave Surveying With An Aerial Robot 2003.13883",
@@ -7102,6 +7382,14 @@
     "path": "robotics/autonomous-robots-survey/autonomous-cave-surveying-with-an-aerial-robot-2003.13883.pdf",
     "size": "7.4 MB",
     "bytes": 7710489
+  },
+  {
+    "title": "Benchmarking Neural Radiance Fields For Autonomous Robots An Overview 2405.05526",
+    "category": "robotics",
+    "subcategory": "autonomous-robots-survey",
+    "path": "robotics/autonomous-robots-survey/benchmarking-neural-radiance-fields-for-autonomous-robots-an-overview-2405.05526.pdf",
+    "size": "2.2 MB",
+    "bytes": 2284093
   },
   {
     "title": "Revisiting Formal Methods For Autonomous Robots A Structured Survey 2509.20488",
@@ -7118,6 +7406,14 @@
     "path": "security/computer-security-survey/a-survey-on-explainable-artificial-intelligence-for-cybersecurity-2303.12942.pdf",
     "size": "2.9 MB",
     "bytes": 3090409
+  },
+  {
+    "title": "A Survey On The Application Of Generative Adversarial Networks In Cybe 2407.08839",
+    "category": "security",
+    "subcategory": "cybersecurity-survey",
+    "path": "security/cybersecurity-survey/a-survey-on-the-application-of-generative-adversarial-networks-in-cybe-2407.08839.pdf",
+    "size": "1.2 MB",
+    "bytes": 1238299
   },
   {
     "title": "Ai Agents Under Threat A Survey Of Key Security Challenges And Future 2406.02630",
@@ -7146,8 +7442,8 @@
   {
     "title": "Collaborative Cybersecurity Using Blockchain A Survey 2403.04410",
     "category": "security",
-    "subcategory": "cybersecurity-survey",
-    "path": "security/cybersecurity-survey/collaborative-cybersecurity-using-blockchain-a-survey-2403.04410.pdf",
+    "subcategory": "computer-security-survey",
+    "path": "security/computer-security-survey/collaborative-cybersecurity-using-blockchain-a-survey-2403.04410.pdf",
     "size": "1.2 MB",
     "bytes": 1213457
   },
@@ -7360,6 +7656,14 @@
     "bytes": 9149696
   },
   {
+    "title": "Towards Assessing Critical Infrastructures Cyber Security Culture Duri 2012.13718",
+    "category": "security",
+    "subcategory": "computer-security-survey",
+    "path": "security/computer-security-survey/towards-assessing-critical-infrastructures-cyber-security-culture-duri-2012.13718.pdf",
+    "size": "533.0 KB",
+    "bytes": 545786
+  },
+  {
     "title": "A Survey On Automated Log Analysis For Reliability Engineering 2009.07237",
     "category": "site-reliability",
     "subcategory": "site-reliability-engineering",
@@ -7376,10 +7680,18 @@
     "bytes": 1178138
   },
   {
+    "title": "Reliability In Software Engineering Qualitative Research Through Inter 2008.00977",
+    "category": "site-reliability",
+    "subcategory": "software-reliability-survey",
+    "path": "site-reliability/software-reliability-survey/reliability-in-software-engineering-qualitative-research-through-inter-2008.00977.pdf",
+    "size": "649.9 KB",
+    "bytes": 665545
+  },
+  {
     "title": "Sre Llama Fine Tuned Meta S Llama Llm Federated Learning Blockchain An 2511.08282",
     "category": "site-reliability",
-    "subcategory": "site-reliability-engineering/papers",
-    "path": "site-reliability/site-reliability-engineering/papers/sre-llama-fine-tuned-meta-s-llama-llm-federated-learning-blockchain-an-2511.08282.pdf",
+    "subcategory": "papers",
+    "path": "site-reliability/papers/sre-llama-fine-tuned-meta-s-llama-llm-federated-learning-blockchain-an-2511.08282.pdf",
     "size": "9.0 MB",
     "bytes": 9477462
   },
@@ -7392,12 +7704,28 @@
     "bytes": 615982
   },
   {
+    "title": "Stratus A Multi Agent System For Autonomous Reliability Engineering Of 2506.02009",
+    "category": "site-reliability",
+    "subcategory": "site-reliability-engineering/papers",
+    "path": "site-reliability/site-reliability-engineering/papers/stratus-a-multi-agent-system-for-autonomous-reliability-engineering-of-2506.02009.pdf",
+    "size": "1.1 MB",
+    "bytes": 1107201
+  },
+  {
     "title": "A Survey Of The Metrics Uses And Subjects Of Diversity Based Technique 2311.09714",
     "category": "software-engineering",
     "subcategory": "software-engineering-survey",
     "path": "software-engineering/software-engineering-survey/a-survey-of-the-metrics-uses-and-subjects-of-diversity-based-technique-2311.09714.pdf",
     "size": "1.1 MB",
     "bytes": 1136866
+  },
+  {
+    "title": "A Survey On Testing And Analysis Of Quantum Software 2410.00650",
+    "category": "software-engineering",
+    "subcategory": "software-testing-survey",
+    "path": "software-engineering/software-testing-survey/a-survey-on-testing-and-analysis-of-quantum-software-2410.00650.pdf",
+    "size": "2.2 MB",
+    "bytes": 2278297
   },
   {
     "title": "Agents In Software Engineering Survey Landscape And Vision 2409.09030",
@@ -7440,6 +7768,14 @@
     "bytes": 173088
   },
   {
+    "title": "Modern Code Reviews Survey Of Literature And Practice 2403.00088",
+    "category": "software-engineering",
+    "subcategory": "code-review-survey",
+    "path": "software-engineering/code-review-survey/modern-code-reviews-survey-of-literature-and-practice-2403.00088.pdf",
+    "size": "1.5 MB",
+    "bytes": 1553198
+  },
+  {
     "title": "Testing Research Software An In Depth Survey Of Practices Methods And 2501.17739",
     "category": "software-engineering",
     "subcategory": "software-testing-survey",
@@ -7466,8 +7802,8 @@
   {
     "title": "A Survey On Large Language Model Acceleration Based On Kv Cache Manage 2412.19442",
     "category": "systems",
-    "subcategory": "memory-management-survey",
-    "path": "systems/memory-management-survey/a-survey-on-large-language-model-acceleration-based-on-kv-cache-manage-2412.19442.pdf",
+    "subcategory": "operating-systems-survey",
+    "path": "systems/operating-systems-survey/a-survey-on-large-language-model-acceleration-based-on-kv-cache-manage-2412.19442.pdf",
     "size": "1.7 MB",
     "bytes": 1813790
   },
@@ -7486,6 +7822,22 @@
     "path": "systems/beejs-guide-ipc.pdf",
     "size": "445.6 KB",
     "bytes": 456328
+  },
+  {
+    "title": "Deep Learning For Anomaly Detection In Railway Systems A Structured Su 2610.00363",
+    "category": "systems",
+    "subcategory": "operating-systems-survey",
+    "path": "systems/operating-systems-survey/deep-learning-for-anomaly-detection-in-railway-systems-a-structured-su-2610.00363.pdf",
+    "size": "8.6 MB",
+    "bytes": 9046450
+  },
+  {
+    "title": "From Sliding Windows To Self Evolving Lifelong Memory A Dual Perspecti 2610.23319",
+    "category": "systems",
+    "subcategory": "memory-management-survey",
+    "path": "systems/memory-management-survey/from-sliding-windows-to-self-evolving-lifelong-memory-a-dual-perspecti-2610.23319.pdf",
+    "size": "314.2 KB",
+    "bytes": 321704
   },
   {
     "title": "From Tensor Buffer To Distributed Memory Hierarchy A Survey Of Kv Cach 2607.02574",
@@ -7632,6 +7984,22 @@
     "bytes": 5303766
   },
   {
+    "title": "Eye Tracked Virtual Reality A Comprehensive Survey On Methods And Priv 2305.14080",
+    "category": "virtual-reality",
+    "subcategory": "virtual-reality-survey",
+    "path": "virtual-reality/virtual-reality-survey/eye-tracked-virtual-reality-a-comprehensive-survey-on-methods-and-priv-2305.14080.pdf",
+    "size": "14.8 MB",
+    "bytes": 15538891
+  },
+  {
+    "title": "Interaction In Metaverse A Survey 2310.13699",
+    "category": "virtual-reality",
+    "subcategory": "immersive-technology-survey",
+    "path": "virtual-reality/immersive-technology-survey/interaction-in-metaverse-a-survey-2310.13699.pdf",
+    "size": "904.2 KB",
+    "bytes": 925895
+  },
+  {
     "title": "Pseudo Haptics Survey Human Computer Interaction In Extended Reality T 2406.01102",
     "category": "virtual-reality",
     "subcategory": "virtual-reality-survey",
@@ -7672,6 +8040,14 @@
     "bytes": 2561426
   },
   {
+    "title": "Artificial Intelligence For Web 3 0 A Comprehensive Survey 2309.09972",
+    "category": "web-development",
+    "subcategory": "web-application-development-survey",
+    "path": "web-development/web-application-development-survey/artificial-intelligence-for-web-3-0-a-comprehensive-survey-2309.09972.pdf",
+    "size": "1.8 MB",
+    "bytes": 1846928
+  },
+  {
     "title": "Fuzzing Frameworks For Server Side Web Applications A Survey 2406.03208",
     "category": "web-development",
     "subcategory": "web-application-development-survey",
@@ -7686,6 +8062,14 @@
     "path": "web-development/web-technologies-survey/impact-of-web-2-0-technologies-on-academic-libraries-a-survey-on-affil-2102.11413.pdf",
     "size": "490.0 KB",
     "bytes": 501710
+  },
+  {
+    "title": "Machine Translation Using Semantic Web Technologies A Survey 1711.09476",
+    "category": "web-development",
+    "subcategory": "web-technologies-survey",
+    "path": "web-development/web-technologies-survey/machine-translation-using-semantic-web-technologies-a-survey-1711.09476.pdf",
+    "size": "579.0 KB",
+    "bytes": 592909
   },
   {
     "title": "Smart Profit Aware Crop Advisory System Kisan Ai 2605.00133",
@@ -7722,8 +8106,8 @@
   {
     "title": "A Survey On Cross Site Scripting Attacks 0905.4850",
     "category": "web-security",
-    "subcategory": "xss",
-    "path": "web-security/xss/a-survey-on-cross-site-scripting-attacks-0905.4850.pdf",
+    "subcategory": "api-attacks",
+    "path": "web-security/api-attacks/a-survey-on-cross-site-scripting-attacks-0905.4850.pdf",
     "size": "122.0 KB",
     "bytes": 124878
   },
@@ -7738,10 +8122,26 @@
   {
     "title": "Agents That Know Too Much A Data Centric Survey Of Privacy In Llm Agen 2606.26627",
     "category": "web-security",
-    "subcategory": "sql-injection",
-    "path": "web-security/sql-injection/agents-that-know-too-much-a-data-centric-survey-of-privacy-in-llm-agen-2606.26627.pdf",
+    "subcategory": "",
+    "path": "web-security/agents-that-know-too-much-a-data-centric-survey-of-privacy-in-llm-agen-2606.26627.pdf",
     "size": "628.3 KB",
     "bytes": 643337
+  },
+  {
+    "title": "Enhancing Web Application Firewalls With Machine Learning For Sql Inje 2608.28889",
+    "category": "web-security",
+    "subcategory": "sql-injection/papers",
+    "path": "web-security/sql-injection/papers/enhancing-web-application-firewalls-with-machine-learning-for-sql-inje-2608.28889.pdf",
+    "size": "578.1 KB",
+    "bytes": 591972
+  },
+  {
+    "title": "Improving Test Automation Maturity A Multivocal Literature Review 2202.09076",
+    "category": "web-security",
+    "subcategory": "xss",
+    "path": "web-security/xss/improving-test-automation-maturity-a-multivocal-literature-review-2202.09076.pdf",
+    "size": "1.5 MB",
+    "bytes": 1542847
   },
   {
     "title": "Owasp Asvs 4.0.3",
