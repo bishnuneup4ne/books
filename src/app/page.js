@@ -199,7 +199,7 @@ export default function Home() {
                 {results.slice(0, 200).map((b) => (
                   <tr key={b.path}>
                     <td>
-                      {b.path.includes("/papers/") ? 📄 : 📖}{" "}
+                      {b.path.includes("/papers/") ? "📄" : "📖"}{" "}
                       <a href={pdfUrl(b)} target="_blank" rel="noopener">{b.title}</a>
                     </td>
                     <td>{b.category}{b.subcategory ? ` / ${b.subcategory}` : ""}</td>
