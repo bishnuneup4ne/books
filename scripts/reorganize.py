@@ -55,7 +55,10 @@ for pdf in sorted(ROOT.rglob("*.pdf")):
 
 # flatten papers/papers/ and remove tooling strays
 for pdf in sorted(ROOT.glob("papers/papers/*.pdf")):
-    dest = ROOT / "papers" / pdf.name
+    dest_dir = ROOT / "papers"
+    dest = dest_dir / pdf.name
+    if dest.exists():
+        dest = dest_dir / (pdf.stem + "-book.pdf")
     if not dest.exists():
         shutil.move(str(pdf), str(dest)); moved += 1
 stray = ROOT / ".freebuff" / "project-id"
