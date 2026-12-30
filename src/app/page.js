@@ -13,6 +13,22 @@ const pdfUrl = (b) =>
 
 
 const DESCRIPTIONS = {
+  "ai-agents": "AI agents and multi-agent systems",
+  "data-engineering": "Data engineering and pipelines",
+  devops: "DevOps and continuous delivery",
+  mlops: "Machine learning operations",
+  "information-retrieval": "Information retrieval and search",
+  "signal-processing": "Signal processing",
+  "control-systems": "Control systems",
+  electronics: "Electronics and circuit design",
+  telecommunications: "Telecommunications and 5G",
+  "health-informatics": "Health informatics",
+  fintech: "Fintech and digital payments",
+  "smart-cities": "Smart cities and urban computing",
+  "space-technology": "Space technology and satellites",
+  automotive: "Automotive and autonomous vehicles",
+  "digital-twin": "Digital twins",
+  accessibility: "Accessibility and assistive technology",
   bioinformatics: "Bioinformatics and computational biology",
   blockchain: "Blockchain and distributed ledgers",
   "cloud-computing": "Cloud computing platforms",
