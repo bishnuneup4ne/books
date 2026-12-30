@@ -302,7 +302,7 @@ export default function Files() {
                     rel={isDir ? undefined : "noopener"}
                     onClick={isDir ? (e) => { e.preventDefault(); setDir(r.path); } : undefined}
                   >
-                    {isDir ? 📁 : r.isPaper ? "📄" : "📖"} 
+                    {isDir ? "📁" : r.isPaper ? "📄" : "📖"} 
                     {isDir ? `${r.name}/` : r.name}
                   </a>
                 </td>
