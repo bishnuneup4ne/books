@@ -28,6 +28,3 @@ from the home page.
 
 New books and papers are added twice a day, about 50 a day, sorted
 into the right category and topic.
-
-Want to add one? Use the upload page on the site, or open a pull
-request with the PDF in the right topic folder.
