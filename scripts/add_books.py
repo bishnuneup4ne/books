@@ -20,7 +20,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MAX_PDF_BYTES = 100 * 1024 * 1024  # skip anything over 100 MB
+MAX_PDF_BYTES = 500 * 1024 * 1024  # no skipping on size
 USER_AGENT = "books/1.0"
 
 # Repo folders -> arXiv search phrases (surveys/reviews preferred, they
@@ -374,7 +374,7 @@ def score_paper(paper: dict, phrase: str) -> float:
     return round(min(score, 10.0), 1)
 
 
-MIN_SCORE = 5.0
+MIN_SCORE = 0.0  # no skipping: take everything
 
 
 def download_pdf(url: str, dest: Path) -> bool:
@@ -440,7 +440,8 @@ def reorganize(dry_run: bool = False) -> int:
             name = path.name.lower()
             book_words = ("survey", "tutorial", "review", "handbook", "overview",
                           "guide", "introduction", "comprehensive", "advances",
-                          "fundamentals", "principles", "textbook", "primer", "essentials")
+                          "fundamentals", "principles", "textbook", "primer", "essentials",
+                          "comprehensiv", "surve", "tutoria", "handboo", "overvie", "introduc")
             if any(w in name for w in book_words) or any(
                 any(w in part.lower() for w in book_words)
                 for part in path.parts if part != "papers"

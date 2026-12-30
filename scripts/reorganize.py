@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BOOK_WORDS = re.compile(
     r"survey|tutorial|review|handbook|overview|guide|introduction|"
-    r"comprehensive|fundamentals|principles|textbook|primer|essentials",
+    r"comprehensive|fundamentals|principles|textbook|primer|essentials|comprehensiv|surve|tutoria|handboo|overvie|introduc",
     re.I,
 )
 
