@@ -13,6 +13,14 @@ const pdfUrl = (b) =>
 
 
 const DESCRIPTIONS = {
+  bioinformatics: "Bioinformatics and computational biology",
+  blockchain: "Blockchain and distributed ledgers",
+  "cloud-computing": "Cloud computing platforms",
+  "cloud-security": "Cloud security",
+  compilers: "Compilers and programming languages",
+  "quantum-computing": "Quantum computing",
+  robotics: "Robotics and autonomous systems",
+  "site-reliability": "Site reliability engineering",
   "ai-ml": "Artificial intelligence and machine learning",
   "ai-security": "AI security, adversarial ML and LLM attacks",
   "api-security": "API security and testing",
