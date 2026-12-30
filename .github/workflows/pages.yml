@@ -18,9 +18,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      NEXT_PUBLIC_BASE_PATH: ""  
-      # Set this secret in repo settings for upload login to work:
-      NEXT_PUBLIC_GITHUB_CLIENT_ID: ${{ secrets.NEXT_PUBLIC_GITHUB_CLIENT_ID }}
+      NEXT_PUBLIC_BASE_PATH: ""
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -36,10 +34,6 @@ jobs:
         run: npm ci
       - name: Build
         run: npm run build
-      - name: Copy big PDFs into site
-        run: |
-          find . -name '*.pdf' -size +20M -not -path './out/*' -not -path './node_modules/*' -not -path './.git/*' | while read f; do mkdir -p "out/$(dirname "$f")"; cp "$f" "out/$f"; done
-          du -sh out
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
