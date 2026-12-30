@@ -80,6 +80,9 @@ export default function Home() {
                     <td>
                       <a href={pdfUrl(b)} target="_blank" rel="noopener">
                         {b.title}
+                      </a>{" "}
+                      <a href={pdfUrl(b)} download>
+                        <button type="button">⬇ download</button>
                       </a>
                     </td>
                     <td>{b.category}</td>

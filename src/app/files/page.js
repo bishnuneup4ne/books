@@ -230,6 +230,14 @@ export default function Files() {
                 >
                   {isDir ? "📁 " : "📄 "}{name}
                 </a>
+                {!isDir && (
+                  <>
+                    {" "}
+                    <a href={r.url} download>
+                      <button type="button">⬇ download</button>
+                    </a>
+                  </>
+                )}
               </td>
               <td align="right">{isDir ? `${r.fileCount} files` : fmtSize(r.bytes)}</td>
             </tr>

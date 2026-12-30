@@ -440,7 +440,7 @@ def reorganize(dry_run: bool = False) -> int:
             name = path.name.lower()
             if "papers" in path.parts:
                 kind = "papers"
-            elif any(w in name for w in ("survey", "tutorial", "review", "handbook", "overview")):
+            elif any(w in name for w in ("survey", "tutorial", "review", "handbook", "overview", "guide", "introduction", "comprehensive", "advances")):
                 kind = "books"
             else:
                 kind = "papers" if ARXIV_ID.search(path.name) else "books"
@@ -494,7 +494,7 @@ def main() -> int:
     known_ids = existing_arxiv_ids()
     added: list[tuple[str, dict, Path]] = []
     total_target = args.categories_per_run * args.per_category
-    paper_budget = max(1, round(total_target * 0.30))  # 70 books / 30 papers
+    paper_budget = max(1, round(total_target * 0.10))  # 90 books / 10 papers
     papers_added = 0
     books_added = 0
     print(f"target {total_target}: about {total_target - paper_budget} books, {paper_budget} papers")
@@ -549,9 +549,10 @@ def main() -> int:
                     if paper["id"] in known_ids:
                         continue
                     filename = f"{slugify(paper['title'])}-{paper['id']}.pdf"
-                    is_book = score >= 7.5 and any(
+                    is_book = score >= 6.0 and any(
                         word in paper["title"].lower()
-                        for word in ("survey", "tutorial", "review", "handbook", "overview")
+                        for word in ("survey", "tutorial", "review", "handbook", "overview",
+                                     "guide", "introduction", "comprehensive", "advances")
                     )
                     if not is_book and papers_added >= paper_budget:
                         continue
