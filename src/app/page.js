@@ -107,6 +107,7 @@ export default function Home() {
   const cats = useMemo(() => {
     const m = {};
     books.forEach((b) => {
+      if (b.category.toLowerCase().endsWith(".pdf")) return; // loose root file, never a folder
       if (!m[b.category]) m[b.category] = { count: 0, bytes: 0, books: 0, papers: 0 };
       m[b.category].count += 1;
       m[b.category].bytes += b.bytes || 0;
