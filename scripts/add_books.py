@@ -243,11 +243,85 @@ TOPICS: dict[str, dict[str, list[str]]] = {
 }
 
 
+TOPICS["web-development"] = {
+    "how-the-web-works": ["how the web works survey", "web architecture survey", "http protocol survey"],
+    "html": ["html5 survey", "semantic html tutorial"],
+    "css": ["css survey", "responsive web design survey", "css layout tutorial"],
+    "javascript": ["javascript survey", "javascript programming tutorial", "ecmascript survey"],
+    "typescript": ["typescript survey", "typescript programming tutorial"],
+    "frontend": ["frontend frameworks survey", "react survey", "vue angular survey", "web components survey"],
+    "backend": ["backend development survey", "node js survey", "server side programming survey"],
+    "apis": ["rest api design survey", "graphql survey", "api design best practices"],
+    "databases": ["web databases survey", "sql nosql survey"],
+    "authentication": ["web authentication survey", "oauth openid survey"],
+    "performance": ["web performance survey", "web caching survey", "content delivery networks survey"],
+    "testing": ["web application testing survey", "frontend testing survey"],
+    "deployment": ["web deployment survey", "continuous deployment web survey"],
+    "accessibility": ["web accessibility survey", "inclusive web design survey"],
+    "seo": ["search engine optimization survey", "web analytics survey"],
+    "pwa": ["progressive web apps survey", "service workers survey"],
+    "webassembly": ["webassembly survey", "wasm tutorial"],
+    "browsers": ["web browser architecture survey", "browser rendering engine survey"],
+    "full-stack": ["full stack development survey", "web application development survey"],
+    "security-basics": ["secure web development survey", "owasp survey"],
+}
+TOPICS["web-security"] = {
+    "methodology": ["web application penetration testing survey", "owasp testing guide survey", "bug bounty survey"],
+    "recon": ["web reconnaissance survey", "attack surface survey"],
+    "xss": ["cross site scripting survey", "xss detection survey", "dom xss survey"],
+    "sql-injection": ["sql injection survey", "nosql injection survey"],
+    "injection": ["command injection survey", "template injection survey", "ldap injection survey"],
+    "csrf": ["csrf protection survey", "cross site request forgery survey"],
+    "ssrf": ["server side request forgery survey", "ssrf detection survey"],
+    "xxe": ["xml external entity survey", "xxe attacks survey"],
+    "authentication": ["web authentication security survey", "session management security survey", "jwt security survey", "oauth security survey"],
+    "access-control": ["broken access control survey", "idor survey", "privilege escalation web survey"],
+    "file-upload": ["file upload vulnerabilities survey", "unrestricted file upload survey"],
+    "deserialization": ["insecure deserialization survey", "deserialization attacks survey"],
+    "api-attacks": ["web api vulnerabilities survey", "graphql security survey", "api abuse survey"],
+    "race-conditions": ["race condition vulnerabilities survey", "web race conditions survey"],
+    "cache-poisoning": ["web cache poisoning survey", "http cache deception survey"],
+    "request-smuggling": ["http request smuggling survey", "http desync survey"],
+    "websocket": ["websocket security survey", "websocket attacks survey"],
+    "cors-csp": ["cors security survey", "content security policy survey"],
+    "browser-security": ["browser security survey", "same origin policy survey", "clickjacking survey"],
+    "business-logic": ["business logic vulnerabilities survey", "logic flaws web survey"],
+    "supply-chain": ["web supply chain security survey", "javascript supply chain survey"],
+    "waf-evasion": ["web application firewall survey", "waf evasion survey"],
+    "defense": ["secure coding survey", "web application defense survey", "input validation survey"],
+}
+TOPICS["programming"] = {
+    "c": ["c programming survey", "c language tutorial"],
+    "cpp": ["c++ programming survey", "modern c++ survey"],
+    "python": ["python programming survey", "python tutorial survey"],
+    "rust": ["rust programming survey", "rust systems programming survey"],
+    "go": ["go programming language survey", "golang survey"],
+    "java": ["java programming survey", "jvm survey"],
+    "javascript": ["javascript programming survey"],
+    "assembly": ["assembly language survey", "x86 assembly tutorial"],
+    "functional": ["functional programming survey"],
+    "concurrency": ["concurrent programming survey", "parallel programming survey"],
+    "compilers": ["compiler design survey", "programming language implementation survey"],
+    "data-structures": ["data structures survey", "algorithms survey"],
+    "design-patterns": ["software design patterns survey"],
+    "debugging": ["debugging techniques survey", "program analysis survey"],
+}
+
+PHASES = ["fundamentals", "how it works", "architecture", "tools",
+          "best practices", "testing", "security", "performance",
+          "advanced", "case studies"]
+
 def topics_for(category: str) -> dict[str, list[str]]:
-    """Curated topics, or one topic folder per search phrase."""
-    if category in TOPICS:
-        return TOPICS[category]
-    return {slugify(phrase, 48): [phrase] for phrase in CATEGORIES[category]}
+    """Curated topics + every search phrase + universal phases, so every
+    section grows subfolders for each phase of the subject."""
+    topics = dict(TOPICS.get(category, {}))
+    for phrase in CATEGORIES[category]:
+        topics.setdefault(slugify(phrase, 48), [phrase])
+    name = category.replace("-", " ")
+    for phase in PHASES:
+        topics.setdefault(slugify(f"{name} {phase}", 48),
+                          [f"{name} {phase} survey", f"{name} {phase} tutorial"])
+    return topics
 
 
 def classify(category: str, filename: str) -> str | None:
@@ -510,14 +584,17 @@ def main() -> int:
     args = parser.parse_args()
 
     day = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(dt.timezone.utc).date()
-    categories = todays_categories(day, args.categories_per_run, slot=args.slot)
+    counts = {c: len(list((ROOT / c).rglob("*.pdf"))) if (ROOT / c).exists() else 0
+              for c in CATEGORIES}
+    categories = sorted(CATEGORIES, key=lambda c: counts[c])[:args.categories_per_run]
+    print("emptiest first:", {c: counts[c] for c in categories})
     if not args.dry_run:
         cleanup()
     reorganize(dry_run=args.dry_run)
     known_ids = existing_arxiv_ids()
     added: list[tuple[str, dict, Path]] = []
     total_target = args.categories_per_run * args.per_category
-    paper_budget = max(1, round(total_target * 0.10))  # 90 books / 10 papers
+    paper_budget = 0  # books only: everything lands as a book, no papers/
     papers_added = 0
     books_added = 0
     print(f"target {total_target}: about {total_target - paper_budget} books, {paper_budget} papers")
@@ -572,13 +649,7 @@ def main() -> int:
                     if paper["id"] in known_ids:
                         continue
                     filename = f"{slugify(paper['title'])}-{paper['id']}.pdf"
-                    is_book = any(
-                        word in paper["title"].lower()
-                        for word in ("survey", "tutorial", "review", "handbook", "overview",
-                                     "guide", "introduction", "comprehensive", "advances",
-                                     "fundamentals", "principles", "textbook", "primer",
-                                     "essentials", "state of the art", "taxonomy")
-                    )
+                    is_book = True  # books only
                     if not is_book and papers_added >= paper_budget:
                         continue
                     dest = (book_dest(category, filename, topic=topic) if is_book
