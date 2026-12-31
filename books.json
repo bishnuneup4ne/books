@@ -634,8 +634,8 @@
   {
     "title": "The Southern Stellar Stream Spectroscopic Survey S 5 Overview Target S 1907.09481",
     "category": "big-data",
-    "subcategory": "data-streaming-survey",
-    "path": "big-data/data-streaming-survey/the-southern-stellar-stream-spectroscopic-survey-s-5-overview-target-s-1907.09481.pdf",
+    "subcategory": "stream-processing-survey",
+    "path": "big-data/stream-processing-survey/the-southern-stellar-stream-spectroscopic-survey-s-5-overview-target-s-1907.09481.pdf",
     "size": "3.0 MB",
     "bytes": 3142341
   },
@@ -650,8 +650,8 @@
   {
     "title": "What Went Wrong With Data Lakes A 15 Year Reality Check From The Field 2606.08266",
     "category": "big-data",
-    "subcategory": "data-lakehouse-survey",
-    "path": "big-data/data-lakehouse-survey/what-went-wrong-with-data-lakes-a-15-year-reality-check-from-the-field-2606.08266.pdf",
+    "subcategory": "big-data-survey",
+    "path": "big-data/big-data-survey/what-went-wrong-with-data-lakes-a-15-year-reality-check-from-the-field-2606.08266.pdf",
     "size": "845.4 KB",
     "bytes": 865667
   },
@@ -922,8 +922,8 @@
   {
     "title": "Llm Unlearning For Cyber Defense A Survey On Methods Challenges And Em 2607.16227",
     "category": "blue-team",
-    "subcategory": "incident-response-survey",
-    "path": "blue-team/incident-response-survey/llm-unlearning-for-cyber-defense-a-survey-on-methods-challenges-and-em-2607.16227.pdf",
+    "subcategory": "cyber-threat-intelligence-survey",
+    "path": "blue-team/cyber-threat-intelligence-survey/llm-unlearning-for-cyber-defense-a-survey-on-methods-challenges-and-em-2607.16227.pdf",
     "size": "334.6 KB",
     "bytes": 342588
   },
@@ -4272,6 +4272,14 @@
     "bytes": 3615443
   },
   {
+    "title": "A Dense Gas Survey Of The Gamma Ray Sources Hess J1731 347 And Hess J1 1503.06717",
+    "category": "graphics",
+    "subcategory": "ray-tracing-survey",
+    "path": "graphics/ray-tracing-survey/a-dense-gas-survey-of-the-gamma-ray-sources-hess-j1731-347-and-hess-j1-1503.06717.pdf",
+    "size": "169.7 KB",
+    "bytes": 173798
+  },
+  {
     "title": "A Hamiltonian Post Born Three Dimensional On The Fly Ray Tracing Algor 2405.12913",
     "category": "graphics",
     "subcategory": "ray-tracing-survey",
@@ -4414,6 +4422,14 @@
     "path": "graphics/papers/investigating-a-geometrical-solution-to-the-vergence-accommodation-con-2505.23310.pdf",
     "size": "3.4 MB",
     "bytes": 3589131
+  },
+  {
+    "title": "Neural Fields In Robotics A Survey 2410.20220",
+    "category": "graphics",
+    "subcategory": "neural-rendering-survey",
+    "path": "graphics/neural-rendering-survey/neural-fields-in-robotics-a-survey-2410.20220.pdf",
+    "size": "19.7 MB",
+    "bytes": 20673265
   },
   {
     "title": "Neural Natural Language Processing For Long Texts A Survey On Classifi 2305.16259",
@@ -4640,6 +4656,14 @@
     "bytes": 1182301
   },
   {
+    "title": "Embedded Blockchain Infrastructure Management Ebim A Risc V Empowered 2607.07625",
+    "category": "hardware",
+    "subcategory": "risc-v-survey",
+    "path": "hardware/risc-v-survey/embedded-blockchain-infrastructure-management-ebim-a-risc-v-empowered-2607.07625.pdf",
+    "size": "1.5 MB",
+    "bytes": 1567842
+  },
+  {
     "title": "Emerging Threats And Countermeasures In Neuromorphic Systems A Survey 2601.16589",
     "category": "hardware",
     "subcategory": "hardware-security-survey",
@@ -4766,6 +4790,14 @@
     "path": "hardware/papers/mipsbleed-uncovering-microarchitectural-timing-leaks-in-pervasive-embe-2606.16372.pdf",
     "size": "1.4 MB",
     "bytes": 1453009
+  },
+  {
+    "title": "Model Compression And Hardware Aware Acceleration For Deep Learning On 2608.21657",
+    "category": "hardware",
+    "subcategory": "fpga-design-survey",
+    "path": "hardware/fpga-design-survey/model-compression-and-hardware-aware-acceleration-for-deep-learning-on-2608.21657.pdf",
+    "size": "2.2 MB",
+    "bytes": 2269047
   },
   {
     "title": "Neural Network Quantization For Microcontrollers A Comprehensive Surve 2508.15008",
@@ -4896,6 +4928,22 @@
     "bytes": 377111
   },
   {
+    "title": "Clip In Medical Imaging A Survey 2312.07353",
+    "category": "health-informatics",
+    "subcategory": "medical-imaging-survey",
+    "path": "health-informatics/medical-imaging-survey/clip-in-medical-imaging-a-survey-2312.07353.pdf",
+    "size": "3.7 MB",
+    "bytes": 3856910
+  },
+  {
+    "title": "Large Language Models In Biomedical And Health Informatics A Review Wi 2403.16303",
+    "category": "health-informatics",
+    "subcategory": "health-informatics-survey",
+    "path": "health-informatics/health-informatics-survey/large-language-models-in-biomedical-and-health-informatics-a-review-wi-2403.16303.pdf",
+    "size": "4.4 MB",
+    "bytes": 4611691
+  },
+  {
     "title": "A Framing And Analysis Of Applicative Tangible Interfaces 2512.24237",
     "category": "human-computer-interaction",
     "subcategory": "tangible-interfaces/papers",
@@ -4936,6 +4984,14 @@
     "bytes": 980761
   },
   {
+    "title": "A Survey On Fmri Based Brain Decoding For Reconstructing Multimodal St 2503.15978",
+    "category": "human-computer-interaction",
+    "subcategory": "brain-computer-interface-survey",
+    "path": "human-computer-interaction/brain-computer-interface-survey/a-survey-on-fmri-based-brain-decoding-for-reconstructing-multimodal-st-2503.15978.pdf",
+    "size": "5.1 MB",
+    "bytes": 5347398
+  },
+  {
     "title": "A Survey On Human Computer Interaction Mechanism Using Finger Tracking 1402.0693",
     "category": "human-computer-interaction",
     "subcategory": "human-computer-interaction-survey",
@@ -4958,6 +5014,14 @@
     "path": "human-computer-interaction/human-computer-interaction-survey/a-survey-on-multimodal-wearable-sensor-based-human-action-recognition-2404.15349.pdf",
     "size": "822.0 KB",
     "bytes": 841699
+  },
+  {
+    "title": "A Survey On Radio Frequency Identification As A Scalable Technology To 2108.11223",
+    "category": "human-computer-interaction",
+    "subcategory": "accessibility-technology-survey",
+    "path": "human-computer-interaction/accessibility-technology-survey/a-survey-on-radio-frequency-identification-as-a-scalable-technology-to-2108.11223.pdf",
+    "size": "15.1 MB",
+    "bytes": 15786185
   },
   {
     "title": "Advanced Spike Sorting Approaches In Implantable Vlsi Wireless Brain C 2309.00913",
@@ -5168,6 +5232,22 @@
     "bytes": 1652917
   },
   {
+    "title": "A Survey Of Conversational Search 2410.15576",
+    "category": "information-retrieval",
+    "subcategory": "search-engines-survey",
+    "path": "information-retrieval/search-engines-survey/a-survey-of-conversational-search-2410.15576.pdf",
+    "size": "2.5 MB",
+    "bytes": 2656525
+  },
+  {
+    "title": "Utilizing Bert For Information Retrieval Survey Applications Resources 2403.00784",
+    "category": "information-retrieval",
+    "subcategory": "information-retrieval-survey",
+    "path": "information-retrieval/information-retrieval-survey/utilizing-bert-for-information-retrieval-survey-applications-resources-2403.00784.pdf",
+    "size": "1.6 MB",
+    "bytes": 1728341
+  },
+  {
     "title": "A Comprehensive Survey On The Internet Of Things With The Industrial M 2202.03142",
     "category": "internet-of-things",
     "subcategory": "internet-of-things-survey",
@@ -5286,6 +5366,14 @@
     "path": "internet-of-things/iot-security-survey/ask-the-experts-what-should-be-on-an-iot-privacy-and-security-label-2002.04631.pdf",
     "size": "3.0 MB",
     "bytes": 3160343
+  },
+  {
+    "title": "Challenges In Blockchain As A Solution For Iot Ecosystem Threats And A 2311.15290",
+    "category": "internet-of-things",
+    "subcategory": "iot-protocols-survey",
+    "path": "internet-of-things/iot-protocols-survey/challenges-in-blockchain-as-a-solution-for-iot-ecosystem-threats-and-a-2311.15290.pdf",
+    "size": "1.9 MB",
+    "bytes": 2014554
   },
   {
     "title": "Channel Access Methods For Rf Powered Iot Networks A Survey 2404.14826",
@@ -5422,6 +5510,14 @@
     "path": "internet-of-things/iot-security-survey/rtfm-how-hard-are-iot-platform-providers-making-it-for-their-developer-2409.02735.pdf",
     "size": "1.4 MB",
     "bytes": 1419056
+  },
+  {
+    "title": "Smart Home Security Concerns Of Iot 2007.02628",
+    "category": "internet-of-things",
+    "subcategory": "smart-home-security/papers",
+    "path": "internet-of-things/smart-home-security/papers/smart-home-security-concerns-of-iot-2007.02628.pdf",
+    "size": "717.9 KB",
+    "bytes": 735112
   },
   {
     "title": "Survey On Enterprise Internet Of Things Systems E Iot A Security Persp 2102.10695",
@@ -9194,8 +9290,8 @@
   {
     "title": "Artificial Intelligence Driven Channel Coding And Resource Optimizatio 2601.06796",
     "category": "telecommunications",
-    "subcategory": "",
-    "path": "telecommunications/artificial-intelligence-driven-channel-coding-and-resource-optimizatio-2601.06796.pdf",
+    "subcategory": "papers",
+    "path": "telecommunications/papers/artificial-intelligence-driven-channel-coding-and-resource-optimizatio-2601.06796.pdf",
     "size": "2.9 MB",
     "bytes": 3051091
   },
