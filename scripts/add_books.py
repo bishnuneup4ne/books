@@ -371,7 +371,7 @@ DEEP: dict[str, list[str]] = {
 for _cat, _subs in DEEP.items():
     TOPICS.setdefault(_cat, {})
     for _sub in _subs:
-        TOPICS[_cat].setdefault(slugify(_sub, 48),
+        TOPICS[_cat].setdefault(_sub.lower().replace(' ', '-')[:48],
             [f"{_sub} survey", f"{_sub} tutorial", f"{_sub} handbook"])
 
 PHASES = ["fundamentals", "how it works", "architecture", "tools",
