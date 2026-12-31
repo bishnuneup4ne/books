@@ -632,12 +632,28 @@
     "bytes": 8403148
   },
   {
+    "title": "The Southern Stellar Stream Spectroscopic Survey S 5 Overview Target S 1907.09481",
+    "category": "big-data",
+    "subcategory": "data-streaming-survey",
+    "path": "big-data/data-streaming-survey/the-southern-stellar-stream-spectroscopic-survey-s-5-overview-target-s-1907.09481.pdf",
+    "size": "3.0 MB",
+    "bytes": 3142341
+  },
+  {
     "title": "Transfer Learning For Galaxy Morphology From One Survey To Another 1807.00807",
     "category": "big-data",
     "subcategory": "big-data-survey",
     "path": "big-data/big-data-survey/transfer-learning-for-galaxy-morphology-from-one-survey-to-another-1807.00807.pdf",
     "size": "1.0 MB",
     "bytes": 1096491
+  },
+  {
+    "title": "What Went Wrong With Data Lakes A 15 Year Reality Check From The Field 2606.08266",
+    "category": "big-data",
+    "subcategory": "data-lakehouse-survey",
+    "path": "big-data/data-lakehouse-survey/what-went-wrong-with-data-lakes-a-15-year-reality-check-from-the-field-2606.08266.pdf",
+    "size": "845.4 KB",
+    "bytes": 865667
   },
   {
     "title": "A Comprehensive Survey On Evaluating Large Language Model Applications 2404.15777",
@@ -680,6 +696,14 @@
     "bytes": 2202404
   },
   {
+    "title": "Genome Wide Survey Of Microrna Transcription Factor Feed Forward Regul 0907.4115",
+    "category": "bioinformatics",
+    "subcategory": "genome-assembly-survey",
+    "path": "bioinformatics/genome-assembly-survey/genome-wide-survey-of-microrna-transcription-factor-feed-forward-regul-0907.4115.pdf",
+    "size": "681.3 KB",
+    "bytes": 697606
+  },
+  {
     "title": "Large Language Models In Bioinformatics A Survey 2503.04490",
     "category": "bioinformatics",
     "subcategory": "bioinformatics-survey",
@@ -704,6 +728,22 @@
     "bytes": 2000146
   },
   {
+    "title": "Trace Reconstruction Problems In Computational Biology 2010.06083",
+    "category": "bioinformatics",
+    "subcategory": "computational-biology-survey",
+    "path": "bioinformatics/computational-biology-survey/trace-reconstruction-problems-in-computational-biology-2010.06083.pdf",
+    "size": "1.4 MB",
+    "bytes": 1473365
+  },
+  {
+    "title": "A Survey Of Zero Knowledge Proof Based Verifiable Machine Learning 2502.18535",
+    "category": "blockchain",
+    "subcategory": "zero-knowledge-proofs-survey",
+    "path": "blockchain/zero-knowledge-proofs-survey/a-survey-of-zero-knowledge-proof-based-verifiable-machine-learning-2502.18535.pdf",
+    "size": "777.1 KB",
+    "bytes": 795770
+  },
+  {
     "title": "A Survey On Blockchain Cloud Integration 2012.02644",
     "category": "blockchain",
     "subcategory": "blockchain-survey",
@@ -726,6 +766,14 @@
     "path": "blockchain/blockchain-survey/blockchain-in-environmental-sustainability-measures-a-survey-2412.15261.pdf",
     "size": "2.3 MB",
     "bytes": 2417435
+  },
+  {
+    "title": "Dissecting Smart Contract Languages A Survey 2310.02799",
+    "category": "blockchain",
+    "subcategory": "smart-contract-security-survey",
+    "path": "blockchain/smart-contract-security-survey/dissecting-smart-contract-languages-a-survey-2310.02799.pdf",
+    "size": "800.2 KB",
+    "bytes": 819380
   },
   {
     "title": "Performance Modeling Of Public Permissionless Blockchains A Survey 2402.18049",
@@ -774,6 +822,14 @@
     "path": "blue-team/cyber-threat-intelligence-survey/a-comprehensive-survey-of-advanced-persistent-threat-attribution-taxon-2409.11415.pdf",
     "size": "1.5 MB",
     "bytes": 1552474
+  },
+  {
+    "title": "Applications Of Artificial Intelligence Techniques To Combating Cyber 1502.03552",
+    "category": "blue-team",
+    "subcategory": "cyber-threat-intelligence-survey",
+    "path": "blue-team/cyber-threat-intelligence-survey/applications-of-artificial-intelligence-techniques-to-combating-cyber-1502.03552.pdf",
+    "size": "254.2 KB",
+    "bytes": 260309
   },
   {
     "title": "Blue A Threat Intelligence Event Extraction Conceptual Model For 2506.03551",
@@ -862,6 +918,14 @@
     "path": "blue-team/intrusion-detection-survey/llm-agents-security-duality-a-comprehensive-survey-of-self-security-an-2606.28450.pdf",
     "size": "2.8 MB",
     "bytes": 2919058
+  },
+  {
+    "title": "Llm Unlearning For Cyber Defense A Survey On Methods Challenges And Em 2607.16227",
+    "category": "blue-team",
+    "subcategory": "incident-response-survey",
+    "path": "blue-team/incident-response-survey/llm-unlearning-for-cyber-defense-a-survey-on-methods-challenges-and-em-2607.16227.pdf",
+    "size": "334.6 KB",
+    "bytes": 342588
   },
   {
     "title": "Nist Sp800 123 Server Security",
@@ -7130,8 +7194,8 @@
   {
     "title": "Raft Consensus",
     "category": "papers",
-    "subcategory": "distributed-consensus-survey/papers",
-    "path": "papers/distributed-consensus-survey/papers/raft-consensus.pdf",
+    "subcategory": "distributed-consensus-survey",
+    "path": "papers/distributed-consensus-survey/raft-consensus.pdf",
     "size": "554.2 KB",
     "bytes": 567533
   },
@@ -7370,8 +7434,8 @@
   {
     "title": "Zero Trust Applications Challenges And Opportunities 2309.03582",
     "category": "pentesting",
-    "subcategory": "privilege-escalation/papers",
-    "path": "pentesting/privilege-escalation/papers/zero-trust-applications-challenges-and-opportunities-2309.03582.pdf",
+    "subcategory": "papers",
+    "path": "pentesting/papers/zero-trust-applications-challenges-and-opportunities-2309.03582.pdf",
     "size": "363.4 KB",
     "bytes": 372072
   },
@@ -7706,8 +7770,8 @@
   {
     "title": "Provabgs The Probabilistic Stellar Mass Function Of The Bgs One Percen 2306.06318",
     "category": "programming",
-    "subcategory": "functional",
-    "path": "programming/functional/provabgs-the-probabilistic-stellar-mass-function-of-the-bgs-one-percen-2306.06318.pdf",
+    "subcategory": "papers",
+    "path": "programming/papers/provabgs-the-probabilistic-stellar-mass-function-of-the-bgs-one-percen-2306.06318.pdf",
     "size": "1.3 MB",
     "bytes": 1382546
   },
@@ -7834,8 +7898,8 @@
   {
     "title": "Generalization Error Bound For Quantum Machine Learning In Nisq Era A 2409.07626",
     "category": "quantum-computing",
-    "subcategory": "quantum-algorithms-survey",
-    "path": "quantum-computing/quantum-algorithms-survey/generalization-error-bound-for-quantum-machine-learning-in-nisq-era-a-2409.07626.pdf",
+    "subcategory": "quantum-error-correction-survey",
+    "path": "quantum-computing/quantum-error-correction-survey/generalization-error-bound-for-quantum-machine-learning-in-nisq-era-a-2409.07626.pdf",
     "size": "1.6 MB",
     "bytes": 1654544
   },
@@ -7994,8 +8058,8 @@
   {
     "title": "Potential And Challenges Of Large Language Models For Reverse Engineer 2509.21821",
     "category": "reversing",
-    "subcategory": "decompilation/papers",
-    "path": "reversing/decompilation/papers/potential-and-challenges-of-large-language-models-for-reverse-engineer-2509.21821.pdf",
+    "subcategory": "papers",
+    "path": "reversing/papers/potential-and-challenges-of-large-language-models-for-reverse-engineer-2509.21821.pdf",
     "size": "1.9 MB",
     "bytes": 1949848
   },
@@ -8186,8 +8250,8 @@
   {
     "title": "Perceived Safety In Physical Human Robot Interaction A Survey 2105.14499",
     "category": "robotics",
-    "subcategory": "autonomous-robots-survey",
-    "path": "robotics/autonomous-robots-survey/perceived-safety-in-physical-human-robot-interaction-a-survey-2105.14499.pdf",
+    "subcategory": "robot-manipulation-survey",
+    "path": "robotics/robot-manipulation-survey/perceived-safety-in-physical-human-robot-interaction-a-survey-2105.14499.pdf",
     "size": "1000.6 KB",
     "bytes": 1024617
   },
@@ -8538,8 +8602,8 @@
   {
     "title": "The Role Of Deep Learning In Advancing Proactive Cybersecurity Measure 2401.05896",
     "category": "security",
-    "subcategory": "cybersecurity-survey",
-    "path": "security/cybersecurity-survey/the-role-of-deep-learning-in-advancing-proactive-cybersecurity-measure-2401.05896.pdf",
+    "subcategory": "computer-security-survey",
+    "path": "security/computer-security-survey/the-role-of-deep-learning-in-advancing-proactive-cybersecurity-measure-2401.05896.pdf",
     "size": "4.3 MB",
     "bytes": 4552402
   },
@@ -8626,8 +8690,8 @@
   {
     "title": "Possible Observational Survey Strategies To Maximize Exoplanet Yields 2609.25540",
     "category": "site-reliability",
-    "subcategory": "observability-survey",
-    "path": "site-reliability/observability-survey/possible-observational-survey-strategies-to-maximize-exoplanet-yields-2609.25540.pdf",
+    "subcategory": "software-reliability-survey",
+    "path": "site-reliability/software-reliability-survey/possible-observational-survey-strategies-to-maximize-exoplanet-yields-2609.25540.pdf",
     "size": "1.4 MB",
     "bytes": 1512373
   },
@@ -8842,8 +8906,8 @@
   {
     "title": "Survey Research In Software Engineering Problems And Strategies 1704.01090",
     "category": "software-engineering",
-    "subcategory": "software-testing-survey",
-    "path": "software-engineering/software-testing-survey/survey-research-in-software-engineering-problems-and-strategies-1704.01090.pdf",
+    "subcategory": "software-engineering-survey",
+    "path": "software-engineering/software-engineering-survey/survey-research-in-software-engineering-problems-and-strategies-1704.01090.pdf",
     "size": "573.5 KB",
     "bytes": 587272
   },
@@ -8890,8 +8954,8 @@
   {
     "title": "Joint Communications Sensing And Positioning In 6G Multi Functional Sa 2509.25937",
     "category": "space-technology",
-    "subcategory": "",
-    "path": "space-technology/joint-communications-sensing-and-positioning-in-6g-multi-functional-sa-2509.25937.pdf",
+    "subcategory": "papers",
+    "path": "space-technology/papers/joint-communications-sensing-and-positioning-in-6g-multi-functional-sa-2509.25937.pdf",
     "size": "2.9 MB",
     "bytes": 3073762
   },
@@ -9130,8 +9194,8 @@
   {
     "title": "Artificial Intelligence Driven Channel Coding And Resource Optimizatio 2601.06796",
     "category": "telecommunications",
-    "subcategory": "telecommunications-survey",
-    "path": "telecommunications/telecommunications-survey/artificial-intelligence-driven-channel-coding-and-resource-optimizatio-2601.06796.pdf",
+    "subcategory": "",
+    "path": "telecommunications/artificial-intelligence-driven-channel-coding-and-resource-optimizatio-2601.06796.pdf",
     "size": "2.9 MB",
     "bytes": 3051091
   },
@@ -9194,8 +9258,8 @@
   {
     "title": "All One Needs To Know About Metaverse A Complete Survey On Technologic 2110.05352",
     "category": "virtual-reality",
-    "subcategory": "immersive-technology-survey",
-    "path": "virtual-reality/immersive-technology-survey/all-one-needs-to-know-about-metaverse-a-complete-survey-on-technologic-2110.05352.pdf",
+    "subcategory": "metaverse-survey",
+    "path": "virtual-reality/metaverse-survey/all-one-needs-to-know-about-metaverse-a-complete-survey-on-technologic-2110.05352.pdf",
     "size": "21.0 MB",
     "bytes": 22027158
   },
@@ -9330,8 +9394,8 @@
   {
     "title": "Comprehensive Classification Of Web Tracking Systems Technological In 2504.13922",
     "category": "web-development",
-    "subcategory": "web-technologies-survey",
-    "path": "web-development/web-technologies-survey/comprehensive-classification-of-web-tracking-systems-technological-in-2504.13922.pdf",
+    "subcategory": "web-application-development-survey",
+    "path": "web-development/web-application-development-survey/comprehensive-classification-of-web-tracking-systems-technological-in-2504.13922.pdf",
     "size": "626.3 KB",
     "bytes": 641360
   },
