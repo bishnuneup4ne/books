@@ -1,11 +1,27 @@
 [
   {
+    "title": "A Brief Survey Of Current Software Engineering Practices In Continuous 2103.00097",
+    "category": "accessibility",
+    "subcategory": "accessibility-testing",
+    "path": "accessibility/accessibility-testing/a-brief-survey-of-current-software-engineering-practices-in-continuous-2103.00097.pdf",
+    "size": "236.0 KB",
+    "bytes": 241615
+  },
+  {
     "title": "Sdn Enabled Mobility Management In Multi Radio Access Technology 5G Ne 2304.03346",
     "category": "accessibility",
-    "subcategory": "assistive-tech",
-    "path": "accessibility/assistive-tech/sdn-enabled-mobility-management-in-multi-radio-access-technology-5g-ne-2304.03346.pdf",
+    "subcategory": "assistive-tech/papers",
+    "path": "accessibility/assistive-tech/papers/sdn-enabled-mobility-management-in-multi-radio-access-technology-5g-ne-2304.03346.pdf",
     "size": "7.9 MB",
     "bytes": 8257519
+  },
+  {
+    "title": "Survey Of Spectrum Sharing For Inter Technology Coexistence 1712.08589",
+    "category": "accessibility",
+    "subcategory": "accessibility-technology-survey",
+    "path": "accessibility/accessibility-technology-survey/survey-of-spectrum-sharing-for-inter-technology-coexistence-1712.08589.pdf",
+    "size": "2.0 MB",
+    "bytes": 2129318
   },
   {
     "title": "A Survey Of Agentic Reasoning For Large Language Models Towards Recurs 2601.12538",
@@ -18,8 +34,8 @@
   {
     "title": "A Survey Of Data Agents Emerging Paradigm Or Overstated Hype 2510.23587",
     "category": "ai-agents",
-    "subcategory": "ai-agents-architecture",
-    "path": "ai-agents/ai-agents-architecture/a-survey-of-data-agents-emerging-paradigm-or-overstated-hype-2510.23587.pdf",
+    "subcategory": "ai-agents-survey",
+    "path": "ai-agents/ai-agents-survey/a-survey-of-data-agents-emerging-paradigm-or-overstated-hype-2510.23587.pdf",
     "size": "5.3 MB",
     "bytes": 5556947
   },
@@ -34,8 +50,8 @@
   {
     "title": "Os Agents A Survey On Mllm Based Agents For General Computing Devices 2508.04482",
     "category": "ai-agents",
-    "subcategory": "ai-agents-fundamentals",
-    "path": "ai-agents/ai-agents-fundamentals/os-agents-a-survey-on-mllm-based-agents-for-general-computing-devices-2508.04482.pdf",
+    "subcategory": "ai-agents-survey",
+    "path": "ai-agents/ai-agents-survey/os-agents-a-survey-on-mllm-based-agents-for-general-computing-devices-2508.04482.pdf",
     "size": "3.4 MB",
     "bytes": 3593633
   },
@@ -298,8 +314,8 @@
   {
     "title": "Indirect Prompt Injection 2302.12173",
     "category": "ai-security",
-    "subcategory": "prompt-injection",
-    "path": "ai-security/prompt-injection/indirect-prompt-injection-2302.12173.pdf",
+    "subcategory": "prompt-injection/papers",
+    "path": "ai-security/prompt-injection/papers/indirect-prompt-injection-2302.12173.pdf",
     "size": "7.0 MB",
     "bytes": 7306999
   },
@@ -586,16 +602,16 @@
   {
     "title": "Surround View Fisheye Optics In Computer Vision And Simulation Survey 2402.12041",
     "category": "automotive",
-    "subcategory": "automotive-testing",
-    "path": "automotive/automotive-testing/surround-view-fisheye-optics-in-computer-vision-and-simulation-survey-2402.12041.pdf",
+    "subcategory": "autonomous-vehicles-survey",
+    "path": "automotive/autonomous-vehicles-survey/surround-view-fisheye-optics-in-computer-vision-and-simulation-survey-2402.12041.pdf",
     "size": "10.5 MB",
     "bytes": 11020561
   },
   {
     "title": "Vehicular Visible Light Positioning For Collision Avoidance And Platoo 2010.09858",
     "category": "automotive",
-    "subcategory": "automotive-best-practices",
-    "path": "automotive/automotive-best-practices/vehicular-visible-light-positioning-for-collision-avoidance-and-platoo-2010.09858.pdf",
+    "subcategory": "papers",
+    "path": "automotive/papers/vehicular-visible-light-positioning-for-collision-avoidance-and-platoo-2010.09858.pdf",
     "size": "4.3 MB",
     "bytes": 4502786
   },
@@ -642,8 +658,8 @@
   {
     "title": "An End To End Pipeline Perspective On Video Streaming In Best Effort N 2403.05192",
     "category": "big-data",
-    "subcategory": "stream-processing",
-    "path": "big-data/stream-processing/an-end-to-end-pipeline-perspective-on-video-streaming-in-best-effort-n-2403.05192.pdf",
+    "subcategory": "stream-processing/papers",
+    "path": "big-data/stream-processing/papers/an-end-to-end-pipeline-perspective-on-video-streaming-in-best-effort-n-2403.05192.pdf",
     "size": "5.2 MB",
     "bytes": 5411150
   },
@@ -682,8 +698,8 @@
   {
     "title": "Modeling Photometric Reverberation Mapping Data For The Next Generatio 2212.09161",
     "category": "big-data",
-    "subcategory": "data-lakehouse",
-    "path": "big-data/data-lakehouse/modeling-photometric-reverberation-mapping-data-for-the-next-generatio-2212.09161.pdf",
+    "subcategory": "data-lakehouse/papers",
+    "path": "big-data/data-lakehouse/papers/modeling-photometric-reverberation-mapping-data-for-the-next-generatio-2212.09161.pdf",
     "size": "8.0 MB",
     "bytes": 8403148
   },
@@ -706,8 +722,8 @@
   {
     "title": "What Went Wrong With Data Lakes A 15 Year Reality Check From The Field 2606.08266",
     "category": "big-data",
-    "subcategory": "data-lakehouse",
-    "path": "big-data/data-lakehouse/what-went-wrong-with-data-lakes-a-15-year-reality-check-from-the-field-2606.08266.pdf",
+    "subcategory": "data-lakehouse/papers",
+    "path": "big-data/data-lakehouse/papers/what-went-wrong-with-data-lakes-a-15-year-reality-check-from-the-field-2606.08266.pdf",
     "size": "845.4 KB",
     "bytes": 865667
   },
@@ -866,8 +882,8 @@
   {
     "title": "Vulnerabilities Of Smart Contracts And Mitigation Schemes A Comprehens 2403.19805",
     "category": "blockchain",
-    "subcategory": "smart-contracts",
-    "path": "blockchain/smart-contracts/vulnerabilities-of-smart-contracts-and-mitigation-schemes-a-comprehens-2403.19805.pdf",
+    "subcategory": "smart-contracts/papers",
+    "path": "blockchain/smart-contracts/papers/vulnerabilities-of-smart-contracts-and-mitigation-schemes-a-comprehens-2403.19805.pdf",
     "size": "1.4 MB",
     "bytes": 1484322
   },
@@ -890,16 +906,16 @@
   {
     "title": "Blue A Threat Intelligence Event Extraction Conceptual Model For 2506.03551",
     "category": "blue-team",
-    "subcategory": "threat-intelligence",
-    "path": "blue-team/threat-intelligence/blue-a-threat-intelligence-event-extraction-conceptual-model-for--2506.03551.pdf",
+    "subcategory": "threat-intelligence/papers",
+    "path": "blue-team/threat-intelligence/papers/blue-a-threat-intelligence-event-extraction-conceptual-model-for--2506.03551.pdf",
     "size": "542.1 KB",
     "bytes": 555096
   },
   {
     "title": "Blue Automated Traffic Incident Response Plans Using Generative A 2506.03381",
     "category": "blue-team",
-    "subcategory": "incident-response",
-    "path": "blue-team/incident-response/blue-automated-traffic-incident-response-plans-using-generative-a-2506.03381.pdf",
+    "subcategory": "incident-response/papers",
+    "path": "blue-team/incident-response/papers/blue-automated-traffic-incident-response-plans-using-generative-a-2506.03381.pdf",
     "size": "652.1 KB",
     "bytes": 667756
   },
@@ -914,8 +930,8 @@
   {
     "title": "Blue Security Incident Response Criteria A Practitioner S Perspec 1508.02526",
     "category": "blue-team",
-    "subcategory": "incident-response",
-    "path": "blue-team/incident-response/blue-security-incident-response-criteria-a-practitioner-s-perspec-1508.02526.pdf",
+    "subcategory": "incident-response/papers",
+    "path": "blue-team/incident-response/papers/blue-security-incident-response-criteria-a-practitioner-s-perspec-1508.02526.pdf",
     "size": "281.0 KB",
     "bytes": 287723
   },
@@ -1186,8 +1202,8 @@
   {
     "title": "Combining Neural Architecture Search And Automatic Code Optimization A 2408.04116",
     "category": "compilers",
-    "subcategory": "optimization",
-    "path": "compilers/optimization/combining-neural-architecture-search-and-automatic-code-optimization-a-2408.04116.pdf",
+    "subcategory": "optimization/papers",
+    "path": "compilers/optimization/papers/combining-neural-architecture-search-and-automatic-code-optimization-a-2408.04116.pdf",
     "size": "538.1 KB",
     "bytes": 551057
   },
@@ -1266,8 +1282,8 @@
   {
     "title": "Cs Local Data Structures 2303.01415",
     "category": "computer-science",
-    "subcategory": "data-structures",
-    "path": "computer-science/data-structures/cs-local-data-structures-2303.01415.pdf",
+    "subcategory": "data-structures/papers",
+    "path": "computer-science/data-structures/papers/cs-local-data-structures-2303.01415.pdf",
     "size": "234.0 KB",
     "bytes": 239616
   },
@@ -1690,8 +1706,8 @@
   {
     "title": "Oriented Object Detection In Optical Remote Sensing Images Using Deep 2302.10473",
     "category": "computer-vision",
-    "subcategory": "object-detection",
-    "path": "computer-vision/object-detection/oriented-object-detection-in-optical-remote-sensing-images-using-deep-2302.10473.pdf",
+    "subcategory": "object-detection/papers",
+    "path": "computer-vision/object-detection/papers/oriented-object-detection-in-optical-remote-sensing-images-using-deep-2302.10473.pdf",
     "size": "8.0 MB",
     "bytes": 8345089
   },
@@ -1706,8 +1722,8 @@
   {
     "title": "Road Surface Defect Detection From Image Based To Non Image Based A Su 2402.04297",
     "category": "computer-vision",
-    "subcategory": "object-detection",
-    "path": "computer-vision/object-detection/road-surface-defect-detection-from-image-based-to-non-image-based-a-su-2402.04297.pdf",
+    "subcategory": "object-detection/papers",
+    "path": "computer-vision/object-detection/papers/road-surface-defect-detection-from-image-based-to-non-image-based-a-su-2402.04297.pdf",
     "size": "12.9 MB",
     "bytes": 13557928
   },
@@ -1770,16 +1786,16 @@
   {
     "title": "A Survey On Industrial Control System Testbeds And Datasets For Securi 2102.05631",
     "category": "control-systems",
-    "subcategory": "control-systems-best-practices",
-    "path": "control-systems/control-systems-best-practices/a-survey-on-industrial-control-system-testbeds-and-datasets-for-securi-2102.05631.pdf",
+    "subcategory": "industrial-control",
+    "path": "control-systems/industrial-control/a-survey-on-industrial-control-system-testbeds-and-datasets-for-securi-2102.05631.pdf",
     "size": "6.6 MB",
     "bytes": 6962617
   },
   {
     "title": "Xlm For Autonomous Driving Systems A Comprehensive Review 2409.10484",
     "category": "control-systems",
-    "subcategory": "control-systems-tools",
-    "path": "control-systems/control-systems-tools/xlm-for-autonomous-driving-systems-a-comprehensive-review-2409.10484.pdf",
+    "subcategory": "control-systems-survey",
+    "path": "control-systems/control-systems-survey/xlm-for-autonomous-driving-systems-a-comprehensive-review-2409.10484.pdf",
     "size": "10.5 MB",
     "bytes": 11018151
   },
@@ -2154,16 +2170,16 @@
   {
     "title": "Foundation Models For Weather And Climate Data Understanding A Compreh 2312.03014",
     "category": "data-engineering",
-    "subcategory": "data-engineering-architecture",
-    "path": "data-engineering/data-engineering-architecture/foundation-models-for-weather-and-climate-data-understanding-a-compreh-2312.03014.pdf",
+    "subcategory": "data-modeling/papers",
+    "path": "data-engineering/data-modeling/papers/foundation-models-for-weather-and-climate-data-understanding-a-compreh-2312.03014.pdf",
     "size": "10.4 MB",
     "bytes": 10857535
   },
   {
     "title": "Towards Addressing Training Data Scarcity Challenge In Emerging Radio 2304.12480",
     "category": "data-engineering",
-    "subcategory": "data-engineering-fundamentals",
-    "path": "data-engineering/data-engineering-fundamentals/towards-addressing-training-data-scarcity-challenge-in-emerging-radio-2304.12480.pdf",
+    "subcategory": "data-modeling",
+    "path": "data-engineering/data-modeling/towards-addressing-training-data-scarcity-challenge-in-emerging-radio-2304.12480.pdf",
     "size": "22.0 MB",
     "bytes": 23052935
   },
@@ -2442,8 +2458,8 @@
   {
     "title": "Support Vector Machines And Kd Tree For Separating Quasars From Large 0802.0537",
     "category": "databases",
-    "subcategory": "vector-databases",
-    "path": "databases/vector-databases/support-vector-machines-and-kd-tree-for-separating-quasars-from-large-0802.0537.pdf",
+    "subcategory": "vector-databases/papers",
+    "path": "databases/vector-databases/papers/support-vector-machines-and-kd-tree-for-separating-quasars-from-large-0802.0537.pdf",
     "size": "923.1 KB",
     "bytes": 945237
   },
@@ -2488,12 +2504,28 @@
     "bytes": 931113
   },
   {
+    "title": "A Web Based Ide For Devops Learning In Software Engineering Higher Edu 2501.10363",
+    "category": "devops",
+    "subcategory": "devops-best-practices",
+    "path": "devops/devops-best-practices/a-web-based-ide-for-devops-learning-in-software-engineering-higher-edu-2501.10363.pdf",
+    "size": "1.5 MB",
+    "bytes": 1594872
+  },
+  {
     "title": "Agile Network Access Control In The Container Age 1903.00720",
     "category": "devops",
-    "subcategory": "",
-    "path": "devops/agile-network-access-control-in-the-container-age-1903.00720.pdf",
+    "subcategory": "papers",
+    "path": "devops/papers/agile-network-access-control-in-the-container-age-1903.00720.pdf",
     "size": "496.6 KB",
     "bytes": 508491
+  },
+  {
+    "title": "How Is Performance Addressed In Devops A Survey On Industrial Practice 1808.06915",
+    "category": "devops",
+    "subcategory": "devops-testing",
+    "path": "devops/devops-testing/how-is-performance-addressed-in-devops-a-survey-on-industrial-practice-1808.06915.pdf",
+    "size": "714.3 KB",
+    "bytes": 731430
   },
   {
     "title": "A Survey Of Digital Manufacturing Hardware And Software Trojans 2301.10336",
@@ -2626,8 +2658,8 @@
   {
     "title": "Mfdpg Multi Factor Authenticated Password Management With Zero Stored 2306.14746",
     "category": "devsecops",
-    "subcategory": "secrets-management",
-    "path": "devsecops/secrets-management/mfdpg-multi-factor-authenticated-password-management-with-zero-stored-2306.14746.pdf",
+    "subcategory": "secrets-management/papers",
+    "path": "devsecops/secrets-management/papers/mfdpg-multi-factor-authenticated-password-management-with-zero-stored-2306.14746.pdf",
     "size": "400.0 KB",
     "bytes": 409628
   },
@@ -2714,8 +2746,8 @@
   {
     "title": "Security First Evaluation Of Text To Terraform Benchmarking Llms And S 2608.02672",
     "category": "devsecops",
-    "subcategory": "ci-cd-security",
-    "path": "devsecops/ci-cd-security/security-first-evaluation-of-text-to-terraform-benchmarking-llms-and-s-2608.02672.pdf",
+    "subcategory": "ci-cd-security/papers",
+    "path": "devsecops/ci-cd-security/papers/security-first-evaluation-of-text-to-terraform-benchmarking-llms-and-s-2608.02672.pdf",
     "size": "286.2 KB",
     "bytes": 293040
   },
@@ -2754,8 +2786,8 @@
   {
     "title": "Understanding The Motivations Challenges And Needs Of Blockchain Softw 1811.04169",
     "category": "devsecops",
-    "subcategory": "supply-chain",
-    "path": "devsecops/supply-chain/understanding-the-motivations-challenges-and-needs-of-blockchain-softw-1811.04169.pdf",
+    "subcategory": "supply-chain/papers",
+    "path": "devsecops/supply-chain/papers/understanding-the-motivations-challenges-and-needs-of-blockchain-softw-1811.04169.pdf",
     "size": "507.9 KB",
     "bytes": 520063
   },
@@ -2786,8 +2818,8 @@
   {
     "title": "Clorofor Cloud Robust Forensics 1506.01739",
     "category": "digital-forensics",
-    "subcategory": "cloud-forensics",
-    "path": "digital-forensics/cloud-forensics/clorofor-cloud-robust-forensics-1506.01739.pdf",
+    "subcategory": "cloud-forensics/papers",
+    "path": "digital-forensics/cloud-forensics/papers/clorofor-cloud-robust-forensics-1506.01739.pdf",
     "size": "719.9 KB",
     "bytes": 737156
   },
@@ -2866,8 +2898,8 @@
   {
     "title": "Intelligent Forensics In Next Generation Mobile Networks Evidence Meth 2603.29364",
     "category": "digital-forensics",
-    "subcategory": "mobile-forensics",
-    "path": "digital-forensics/mobile-forensics/intelligent-forensics-in-next-generation-mobile-networks-evidence-meth-2603.29364.pdf",
+    "subcategory": "mobile-forensics/papers",
+    "path": "digital-forensics/mobile-forensics/papers/intelligent-forensics-in-next-generation-mobile-networks-evidence-meth-2603.29364.pdf",
     "size": "6.5 MB",
     "bytes": 6856650
   },
@@ -2906,16 +2938,16 @@
   {
     "title": "Perlustration On Mobile Forensics Tools 2204.03786",
     "category": "digital-forensics",
-    "subcategory": "mobile-forensics",
-    "path": "digital-forensics/mobile-forensics/perlustration-on-mobile-forensics-tools-2204.03786.pdf",
+    "subcategory": "mobile-forensics/papers",
+    "path": "digital-forensics/mobile-forensics/papers/perlustration-on-mobile-forensics-tools-2204.03786.pdf",
     "size": "177.4 KB",
     "bytes": 181612
   },
   {
     "title": "Privacy Aware Memory Forensics 2406.09005",
     "category": "digital-forensics",
-    "subcategory": "memory-forensics",
-    "path": "digital-forensics/memory-forensics/privacy-aware-memory-forensics-2406.09005.pdf",
+    "subcategory": "memory-forensics/papers",
+    "path": "digital-forensics/memory-forensics/papers/privacy-aware-memory-forensics-2406.09005.pdf",
     "size": "313.9 KB",
     "bytes": 321383
   },
@@ -2978,8 +3010,8 @@
   {
     "title": "The State Of The Art Forensic Techniques In Mobile Cloud Environment A 1611.09566",
     "category": "digital-forensics",
-    "subcategory": "mobile-forensics",
-    "path": "digital-forensics/mobile-forensics/the-state-of-the-art-forensic-techniques-in-mobile-cloud-environment-a-1611.09566.pdf",
+    "subcategory": "mobile-forensics/papers",
+    "path": "digital-forensics/mobile-forensics/papers/the-state-of-the-art-forensic-techniques-in-mobile-cloud-environment-a-1611.09566.pdf",
     "size": "395.0 KB",
     "bytes": 404484
   },
@@ -2998,6 +3030,22 @@
     "path": "digital-forensics/digital-forensics-survey/using-deep-learning-to-solve-computer-security-challenges-a-survey-1912.05721.pdf",
     "size": "708.8 KB",
     "bytes": 725785
+  },
+  {
+    "title": "A Survey On Digital Twins Architecture Enabling Technologies Security 2301.13350",
+    "category": "digital-twin",
+    "subcategory": "digital-twin-security",
+    "path": "digital-twin/digital-twin-security/a-survey-on-digital-twins-architecture-enabling-technologies-security-2301.13350.pdf",
+    "size": "2.0 MB",
+    "bytes": 2096763
+  },
+  {
+    "title": "From Simulators To Digital Twins For Enabling Emerging Cellular Networ 2411.08907",
+    "category": "digital-twin",
+    "subcategory": "digital-twin-testing",
+    "path": "digital-twin/digital-twin-testing/from-simulators-to-digital-twins-for-enabling-emerging-cellular-networ-2411.08907.pdf",
+    "size": "3.0 MB",
+    "bytes": 3126505
   },
   {
     "title": "A Comprehensive Survey On Edge Data Integrity Verification Fundamental 2210.10978",
@@ -3146,8 +3194,8 @@
   {
     "title": "Distributed Algorithms For Filtering Estimation And Fault Detection Ov 2609.29640",
     "category": "distributed-systems",
-    "subcategory": "distributed-storage",
-    "path": "distributed-systems/distributed-storage/distributed-algorithms-for-filtering-estimation-and-fault-detection-ov-2609.29640.pdf",
+    "subcategory": "distributed-storage/papers",
+    "path": "distributed-systems/distributed-storage/papers/distributed-algorithms-for-filtering-estimation-and-fault-detection-ov-2609.29640.pdf",
     "size": "6.0 MB",
     "bytes": 6307361
   },
@@ -3162,8 +3210,8 @@
   {
     "title": "Efficient Training Of Large Language Models On Distributed Infrastruct 2407.20018",
     "category": "distributed-systems",
-    "subcategory": "distributed-storage",
-    "path": "distributed-systems/distributed-storage/efficient-training-of-large-language-models-on-distributed-infrastruct-2407.20018.pdf",
+    "subcategory": "distributed-storage/papers",
+    "path": "distributed-systems/distributed-storage/papers/efficient-training-of-large-language-models-on-distributed-infrastruct-2407.20018.pdf",
     "size": "1.8 MB",
     "bytes": 1866434
   },
@@ -3354,24 +3402,24 @@
   {
     "title": "All One Needs To Know About Fog Computing And Related Edge Computing P 1808.05283",
     "category": "edge-computing",
-    "subcategory": "fog-computing",
-    "path": "edge-computing/fog-computing/all-one-needs-to-know-about-fog-computing-and-related-edge-computing-p-1808.05283.pdf",
+    "subcategory": "fog-computing/papers",
+    "path": "edge-computing/fog-computing/papers/all-one-needs-to-know-about-fog-computing-and-related-edge-computing-p-1808.05283.pdf",
     "size": "2.7 MB",
     "bytes": 2875849
   },
   {
     "title": "Characterizing Application Scheduling On Edge Fog And Cloud Computing 1904.10125",
     "category": "edge-computing",
-    "subcategory": "fog-computing",
-    "path": "edge-computing/fog-computing/characterizing-application-scheduling-on-edge-fog-and-cloud-computing-1904.10125.pdf",
+    "subcategory": "fog-computing/papers",
+    "path": "edge-computing/fog-computing/papers/characterizing-application-scheduling-on-edge-fog-and-cloud-computing-1904.10125.pdf",
     "size": "1.5 MB",
     "bytes": 1539647
   },
   {
     "title": "Collaborative Inference And Learning Between Edge Slms And Cloud Llms 2507.16731",
     "category": "edge-computing",
-    "subcategory": "edge-inference",
-    "path": "edge-computing/edge-inference/collaborative-inference-and-learning-between-edge-slms-and-cloud-llms-2507.16731.pdf",
+    "subcategory": "edge-inference/papers",
+    "path": "edge-computing/edge-inference/papers/collaborative-inference-and-learning-between-edge-slms-and-cloud-llms-2507.16731.pdf",
     "size": "5.6 MB",
     "bytes": 5845741
   },
@@ -3394,8 +3442,8 @@
   {
     "title": "Dag Based Task Orchestration For Edge Computing 2301.09278",
     "category": "edge-computing",
-    "subcategory": "edge-orchestration",
-    "path": "edge-computing/edge-orchestration/dag-based-task-orchestration-for-edge-computing-2301.09278.pdf",
+    "subcategory": "edge-orchestration/papers",
+    "path": "edge-computing/edge-orchestration/papers/dag-based-task-orchestration-for-edge-computing-2301.09278.pdf",
     "size": "3.0 MB",
     "bytes": 3170233
   },
@@ -3410,8 +3458,8 @@
   {
     "title": "Edge Intelligence Paving The Last Mile Of Artificial Intelligence With 1905.10083",
     "category": "edge-computing",
-    "subcategory": "edge-inference",
-    "path": "edge-computing/edge-inference/edge-intelligence-paving-the-last-mile-of-artificial-intelligence-with-1905.10083.pdf",
+    "subcategory": "edge-inference/papers",
+    "path": "edge-computing/edge-inference/papers/edge-intelligence-paving-the-last-mile-of-artificial-intelligence-with-1905.10083.pdf",
     "size": "3.6 MB",
     "bytes": 3814744
   },
@@ -3434,8 +3482,8 @@
   {
     "title": "Energy Efficient Deployment And Orchestration Of Computing Resources A 2209.14141",
     "category": "edge-computing",
-    "subcategory": "fog-computing",
-    "path": "edge-computing/fog-computing/energy-efficient-deployment-and-orchestration-of-computing-resources-a-2209.14141.pdf",
+    "subcategory": "fog-computing/papers",
+    "path": "edge-computing/fog-computing/papers/energy-efficient-deployment-and-orchestration-of-computing-resources-a-2209.14141.pdf",
     "size": "856.1 KB",
     "bytes": 876619
   },
@@ -3498,8 +3546,8 @@
   {
     "title": "Joint Quantization And Dynamic Partitioning For Context Aware Edge Vis 2611.14196",
     "category": "edge-computing",
-    "subcategory": "edge-inference",
-    "path": "edge-computing/edge-inference/joint-quantization-and-dynamic-partitioning-for-context-aware-edge-vis-2611.14196.pdf",
+    "subcategory": "edge-inference/papers",
+    "path": "edge-computing/edge-inference/papers/joint-quantization-and-dynamic-partitioning-for-context-aware-edge-vis-2611.14196.pdf",
     "size": "1.2 MB",
     "bytes": 1211329
   },
@@ -3538,8 +3586,8 @@
   {
     "title": "Reducing Cold Start Latency On The Webassembly Edge Via Locality And N 2611.12620",
     "category": "edge-computing",
-    "subcategory": "edge-inference",
-    "path": "edge-computing/edge-inference/reducing-cold-start-latency-on-the-webassembly-edge-via-locality-and-n-2611.12620.pdf",
+    "subcategory": "edge-inference/papers",
+    "path": "edge-computing/edge-inference/papers/reducing-cold-start-latency-on-the-webassembly-edge-via-locality-and-n-2611.12620.pdf",
     "size": "512.2 KB",
     "bytes": 524478
   },
@@ -3578,16 +3626,16 @@
   {
     "title": "Completeness Recall And Negation In Open World Knowledge Bases A Surve 2305.05403",
     "category": "electronics",
-    "subcategory": "digital-logic",
-    "path": "electronics/digital-logic/completeness-recall-and-negation-in-open-world-knowledge-bases-a-surve-2305.05403.pdf",
+    "subcategory": "",
+    "path": "electronics/completeness-recall-and-negation-in-open-world-knowledge-bases-a-surve-2305.05403.pdf",
     "size": "1.9 MB",
     "bytes": 2014799
   },
   {
     "title": "Surveying Genai Based Automation In Printed Circuit Board Design And T 2606.17074",
     "category": "electronics",
-    "subcategory": "pcb",
-    "path": "electronics/pcb/surveying-genai-based-automation-in-printed-circuit-board-design-and-t-2606.17074.pdf",
+    "subcategory": "circuit-design-survey",
+    "path": "electronics/circuit-design-survey/surveying-genai-based-automation-in-printed-circuit-board-design-and-t-2606.17074.pdf",
     "size": "851.8 KB",
     "bytes": 872194
   },
@@ -3602,8 +3650,8 @@
   {
     "title": "A Construction Kit For Efficient Low Power Neural Network Accelerator 2106.12810",
     "category": "embedded-systems",
-    "subcategory": "low-power",
-    "path": "embedded-systems/low-power/a-construction-kit-for-efficient-low-power-neural-network-accelerator-2106.12810.pdf",
+    "subcategory": "low-power/papers",
+    "path": "embedded-systems/low-power/papers/a-construction-kit-for-efficient-low-power-neural-network-accelerator-2106.12810.pdf",
     "size": "1.1 MB",
     "bytes": 1191740
   },
@@ -3810,8 +3858,8 @@
   {
     "title": "Mitigating Foreground Bias To The Cmb Lensing Power Spectrum For A Cmb 2112.02109",
     "category": "embedded-systems",
-    "subcategory": "low-power",
-    "path": "embedded-systems/low-power/mitigating-foreground-bias-to-the-cmb-lensing-power-spectrum-for-a-cmb-2112.02109.pdf",
+    "subcategory": "low-power/papers",
+    "path": "embedded-systems/low-power/papers/mitigating-foreground-bias-to-the-cmb-lensing-power-spectrum-for-a-cmb-2112.02109.pdf",
     "size": "1.7 MB",
     "bytes": 1785175
   },
@@ -3826,8 +3874,8 @@
   {
     "title": "On Benchmarking Embedded Linux Flash File Systems 1208.6391",
     "category": "embedded-systems",
-    "subcategory": "embedded-linux",
-    "path": "embedded-systems/embedded-linux/on-benchmarking-embedded-linux-flash-file-systems-1208.6391.pdf",
+    "subcategory": "embedded-linux/papers",
+    "path": "embedded-systems/embedded-linux/papers/on-benchmarking-embedded-linux-flash-file-systems-1208.6391.pdf",
     "size": "426.6 KB",
     "bytes": 436821
   },
@@ -3882,16 +3930,16 @@
   {
     "title": "Generative Ai In Financial Institution A Global Survey Of Opportunitie 2504.21574",
     "category": "fintech",
-    "subcategory": "fintech-best-practices",
-    "path": "fintech/fintech-best-practices/generative-ai-in-financial-institution-a-global-survey-of-opportunitie-2504.21574.pdf",
+    "subcategory": "fintech-survey",
+    "path": "fintech/fintech-survey/generative-ai-in-financial-institution-a-global-survey-of-opportunitie-2504.21574.pdf",
     "size": "1.7 MB",
     "bytes": 1804378
   },
   {
     "title": "When Ai Meets Wall Street A Survey On Trustworthy Ai In Fintech 2605.30650",
     "category": "fintech",
-    "subcategory": "fintech-tools",
-    "path": "fintech/fintech-tools/when-ai-meets-wall-street-a-survey-on-trustworthy-ai-in-fintech-2605.30650.pdf",
+    "subcategory": "fintech-survey",
+    "path": "fintech/fintech-survey/when-ai-meets-wall-street-a-survey-on-trustworthy-ai-in-fintech-2605.30650.pdf",
     "size": "1.1 MB",
     "bytes": 1128728
   },
@@ -3906,8 +3954,8 @@
   {
     "title": "A Multi Interface Firmware Acquisition And Validation Methodology For 2605.11040",
     "category": "firmware",
-    "subcategory": "iot-firmware",
-    "path": "firmware/iot-firmware/a-multi-interface-firmware-acquisition-and-validation-methodology-for-2605.11040.pdf",
+    "subcategory": "iot-firmware/papers",
+    "path": "firmware/iot-firmware/papers/a-multi-interface-firmware-acquisition-and-validation-methodology-for-2605.11040.pdf",
     "size": "634.4 KB",
     "bytes": 649662
   },
@@ -3930,8 +3978,8 @@
   {
     "title": "Argxtract Deriving Iot Security Configurations Via Automated Static An 2105.03135",
     "category": "firmware",
-    "subcategory": "iot-firmware",
-    "path": "firmware/iot-firmware/argxtract-deriving-iot-security-configurations-via-automated-static-an-2105.03135.pdf",
+    "subcategory": "iot-firmware/papers",
+    "path": "firmware/iot-firmware/papers/argxtract-deriving-iot-security-configurations-via-automated-static-an-2105.03135.pdf",
     "size": "425.3 KB",
     "bytes": 435508
   },
@@ -3962,8 +4010,8 @@
   {
     "title": "Detecting Architectural Drift In Safety Critical Firmware Through Runt 2607.03135",
     "category": "firmware",
-    "subcategory": "iot-firmware",
-    "path": "firmware/iot-firmware/detecting-architectural-drift-in-safety-critical-firmware-through-runt-2607.03135.pdf",
+    "subcategory": "iot-firmware/papers",
+    "path": "firmware/iot-firmware/papers/detecting-architectural-drift-in-safety-critical-firmware-through-runt-2607.03135.pdf",
     "size": "1.0 MB",
     "bytes": 1067571
   },
@@ -4042,8 +4090,8 @@
   {
     "title": "Peacock Uefi Firmware Runtime Observability Layer For Detection And Re 2601.07402",
     "category": "firmware",
-    "subcategory": "uefi",
-    "path": "firmware/uefi/peacock-uefi-firmware-runtime-observability-layer-for-detection-and-re-2601.07402.pdf",
+    "subcategory": "uefi/papers",
+    "path": "firmware/uefi/papers/peacock-uefi-firmware-runtime-observability-layer-for-detection-and-re-2601.07402.pdf",
     "size": "485.0 KB",
     "bytes": 496691
   },
@@ -4090,8 +4138,8 @@
   {
     "title": "Uefi Memory Forensics A Framework For Uefi Threat Analysis 2501.16962",
     "category": "firmware",
-    "subcategory": "uefi",
-    "path": "firmware/uefi/uefi-memory-forensics-a-framework-for-uefi-threat-analysis-2501.16962.pdf",
+    "subcategory": "uefi/papers",
+    "path": "firmware/uefi/papers/uefi-memory-forensics-a-framework-for-uefi-threat-analysis-2501.16962.pdf",
     "size": "7.2 MB",
     "bytes": 7575840
   },
@@ -4218,8 +4266,8 @@
   {
     "title": "Comparing The Structures And Characteristics Of Different Game Social 2106.12264",
     "category": "game-development",
-    "subcategory": "game-engines",
-    "path": "game-development/game-engines/comparing-the-structures-and-characteristics-of-different-game-social-2106.12264.pdf",
+    "subcategory": "game-engines/papers",
+    "path": "game-development/game-engines/papers/comparing-the-structures-and-characteristics-of-different-game-social-2106.12264.pdf",
     "size": "1.1 MB",
     "bytes": 1131228
   },
@@ -4234,8 +4282,8 @@
   {
     "title": "Exploring Gender And Racial Ethnic Bias Against Video Game Streamers C 2312.00610",
     "category": "game-development",
-    "subcategory": "game-engines",
-    "path": "game-development/game-engines/exploring-gender-and-racial-ethnic-bias-against-video-game-streamers-c-2312.00610.pdf",
+    "subcategory": "game-engines/papers",
+    "path": "game-development/game-engines/papers/exploring-gender-and-racial-ethnic-bias-against-video-game-streamers-c-2312.00610.pdf",
     "size": "509.4 KB",
     "bytes": 521582
   },
@@ -4250,8 +4298,8 @@
   {
     "title": "General Video Game Ai A Multi Track Framework For Evaluating Agents Ga 1802.10363",
     "category": "game-development",
-    "subcategory": "game-engines",
-    "path": "game-development/game-engines/general-video-game-ai-a-multi-track-framework-for-evaluating-agents-ga-1802.10363.pdf",
+    "subcategory": "game-engines/papers",
+    "path": "game-development/game-engines/papers/general-video-game-ai-a-multi-track-framework-for-evaluating-agents-ga-1802.10363.pdf",
     "size": "836.8 KB",
     "bytes": 856842
   },
@@ -4370,8 +4418,8 @@
   {
     "title": "The Morality Game An Online Multiplayer Platform To Standardize Expedi 2606.24037",
     "category": "game-development",
-    "subcategory": "game-engines",
-    "path": "game-development/game-engines/the-morality-game-an-online-multiplayer-platform-to-standardize-expedi-2606.24037.pdf",
+    "subcategory": "game-engines/papers",
+    "path": "game-development/game-engines/papers/the-morality-game-an-online-multiplayer-platform-to-standardize-expedi-2606.24037.pdf",
     "size": "991.1 KB",
     "bytes": 1014884
   },
@@ -4426,8 +4474,8 @@
   {
     "title": "A Hamiltonian Post Born Three Dimensional On The Fly Ray Tracing Algor 2405.12913",
     "category": "graphics",
-    "subcategory": "ray-tracing",
-    "path": "graphics/ray-tracing/a-hamiltonian-post-born-three-dimensional-on-the-fly-ray-tracing-algor-2405.12913.pdf",
+    "subcategory": "ray-tracing/papers",
+    "path": "graphics/ray-tracing/papers/a-hamiltonian-post-born-three-dimensional-on-the-fly-ray-tracing-algor-2405.12913.pdf",
     "size": "2.7 MB",
     "bytes": 2849104
   },
@@ -4610,8 +4658,8 @@
   {
     "title": "Rtgpu Real Time Computing With Graphics Processing Units 2507.06069",
     "category": "graphics",
-    "subcategory": "gpu",
-    "path": "graphics/gpu/rtgpu-real-time-computing-with-graphics-processing-units-2507.06069.pdf",
+    "subcategory": "gpu/papers",
+    "path": "graphics/gpu/papers/rtgpu-real-time-computing-with-graphics-processing-units-2507.06069.pdf",
     "size": "380.1 KB",
     "bytes": 389252
   },
@@ -4634,8 +4682,8 @@
   {
     "title": "State Of The Art On Neural Rendering 2004.03805",
     "category": "graphics",
-    "subcategory": "neural-rendering",
-    "path": "graphics/neural-rendering/state-of-the-art-on-neural-rendering-2004.03805.pdf",
+    "subcategory": "neural-rendering/papers",
+    "path": "graphics/neural-rendering/papers/state-of-the-art-on-neural-rendering-2004.03805.pdf",
     "size": "3.8 MB",
     "bytes": 3964343
   },
@@ -4802,8 +4850,8 @@
   {
     "title": "Embedded Blockchain Infrastructure Management Ebim A Risc V Empowered 2607.07625",
     "category": "hardware",
-    "subcategory": "risc-v",
-    "path": "hardware/risc-v/embedded-blockchain-infrastructure-management-ebim-a-risc-v-empowered-2607.07625.pdf",
+    "subcategory": "risc-v/papers",
+    "path": "hardware/risc-v/papers/embedded-blockchain-infrastructure-management-ebim-a-risc-v-empowered-2607.07625.pdf",
     "size": "1.5 MB",
     "bytes": 1567842
   },
@@ -4978,8 +5026,8 @@
   {
     "title": "Real Time Fpga Based Cnns For Detection Classification And Tracking In 2509.04153",
     "category": "hardware",
-    "subcategory": "fpga",
-    "path": "hardware/fpga/real-time-fpga-based-cnns-for-detection-classification-and-tracking-in-2509.04153.pdf",
+    "subcategory": "fpga/papers",
+    "path": "hardware/fpga/papers/real-time-fpga-based-cnns-for-detection-classification-and-tracking-in-2509.04153.pdf",
     "size": "1.7 MB",
     "bytes": 1791452
   },
@@ -5066,8 +5114,8 @@
   {
     "title": "Test Driving Risc V Vector Hardware For Hpc 2304.10319",
     "category": "hardware",
-    "subcategory": "risc-v",
-    "path": "hardware/risc-v/test-driving-risc-v-vector-hardware-for-hpc-2304.10319.pdf",
+    "subcategory": "risc-v/papers",
+    "path": "hardware/risc-v/papers/test-driving-risc-v-vector-hardware-for-hpc-2304.10319.pdf",
     "size": "368.3 KB",
     "bytes": 377111
   },
@@ -5098,8 +5146,8 @@
   {
     "title": "User Intent To Use Deepseek For Healthcare Purposes And Their Trust In 2502.17487",
     "category": "health-informatics",
-    "subcategory": "genomics-health",
-    "path": "health-informatics/genomics-health/user-intent-to-use-deepseek-for-healthcare-purposes-and-their-trust-in-2502.17487.pdf",
+    "subcategory": "genomics-health/papers",
+    "path": "health-informatics/genomics-health/papers/user-intent-to-use-deepseek-for-healthcare-purposes-and-their-trust-in-2502.17487.pdf",
     "size": "599.6 KB",
     "bytes": 614010
   },
@@ -5186,8 +5234,8 @@
   {
     "title": "Advanced Spike Sorting Approaches In Implantable Vlsi Wireless Brain C 2309.00913",
     "category": "human-computer-interaction",
-    "subcategory": "brain-computer-interface",
-    "path": "human-computer-interaction/brain-computer-interface/advanced-spike-sorting-approaches-in-implantable-vlsi-wireless-brain-c-2309.00913.pdf",
+    "subcategory": "brain-computer-interface/papers",
+    "path": "human-computer-interaction/brain-computer-interface/papers/advanced-spike-sorting-approaches-in-implantable-vlsi-wireless-brain-c-2309.00913.pdf",
     "size": "1.6 MB",
     "bytes": 1720714
   },
@@ -5314,8 +5362,8 @@
   {
     "title": "Modular 3D Interface Design For Accessible Vr Applications 2304.10541",
     "category": "human-computer-interaction",
-    "subcategory": "ux-design",
-    "path": "human-computer-interaction/ux-design/modular-3d-interface-design-for-accessible-vr-applications-2304.10541.pdf",
+    "subcategory": "ux-design/papers",
+    "path": "human-computer-interaction/ux-design/papers/modular-3d-interface-design-for-accessible-vr-applications-2304.10541.pdf",
     "size": "221.9 KB",
     "bytes": 227247
   },
@@ -5386,8 +5434,8 @@
   {
     "title": "Vocabuild An Accessible Augmented Tangible Interface For Gamified Voca 2509.11027",
     "category": "human-computer-interaction",
-    "subcategory": "brain-computer-interface",
-    "path": "human-computer-interaction/brain-computer-interface/vocabuild-an-accessible-augmented-tangible-interface-for-gamified-voca-2509.11027.pdf",
+    "subcategory": "brain-computer-interface/papers",
+    "path": "human-computer-interaction/brain-computer-interface/papers/vocabuild-an-accessible-augmented-tangible-interface-for-gamified-voca-2509.11027.pdf",
     "size": "1.6 MB",
     "bytes": 1652917
   },
@@ -5522,8 +5570,8 @@
   {
     "title": "Analyzing Consumer Iot Traffic From Security And Privacy Perspectives 2403.16149",
     "category": "internet-of-things",
-    "subcategory": "iot-security",
-    "path": "internet-of-things/iot-security/analyzing-consumer-iot-traffic-from-security-and-privacy-perspectives-2403.16149.pdf",
+    "subcategory": "iot-security/papers",
+    "path": "internet-of-things/iot-security/papers/analyzing-consumer-iot-traffic-from-security-and-privacy-perspectives-2403.16149.pdf",
     "size": "4.7 MB",
     "bytes": 4906367
   },
@@ -5538,16 +5586,16 @@
   {
     "title": "Ask The Experts What Should Be On An Iot Privacy And Security Label 2002.04631",
     "category": "internet-of-things",
-    "subcategory": "iot-security",
-    "path": "internet-of-things/iot-security/ask-the-experts-what-should-be-on-an-iot-privacy-and-security-label-2002.04631.pdf",
+    "subcategory": "iot-security/papers",
+    "path": "internet-of-things/iot-security/papers/ask-the-experts-what-should-be-on-an-iot-privacy-and-security-label-2002.04631.pdf",
     "size": "3.0 MB",
     "bytes": 3160343
   },
   {
     "title": "Challenges In Blockchain As A Solution For Iot Ecosystem Threats And A 2311.15290",
     "category": "internet-of-things",
-    "subcategory": "iot-protocols",
-    "path": "internet-of-things/iot-protocols/challenges-in-blockchain-as-a-solution-for-iot-ecosystem-threats-and-a-2311.15290.pdf",
+    "subcategory": "iot-protocols/papers",
+    "path": "internet-of-things/iot-protocols/papers/challenges-in-blockchain-as-a-solution-for-iot-ecosystem-threats-and-a-2311.15290.pdf",
     "size": "1.9 MB",
     "bytes": 2014554
   },
@@ -5562,16 +5610,16 @@
   {
     "title": "Current Lightweight Cryptography Protocols In Smart City Iot Networks 2010.00852",
     "category": "internet-of-things",
-    "subcategory": "iot-protocols",
-    "path": "internet-of-things/iot-protocols/current-lightweight-cryptography-protocols-in-smart-city-iot-networks-2010.00852.pdf",
+    "subcategory": "iot-protocols/papers",
+    "path": "internet-of-things/iot-protocols/papers/current-lightweight-cryptography-protocols-in-smart-city-iot-networks-2010.00852.pdf",
     "size": "528.8 KB",
     "bytes": 541531
   },
   {
     "title": "Discovering And Understanding The Security Hazards In The Interactions 1811.03241",
     "category": "internet-of-things",
-    "subcategory": "iot-security",
-    "path": "internet-of-things/iot-security/discovering-and-understanding-the-security-hazards-in-the-interactions-1811.03241.pdf",
+    "subcategory": "iot-security/papers",
+    "path": "internet-of-things/iot-security/papers/discovering-and-understanding-the-security-hazards-in-the-interactions-1811.03241.pdf",
     "size": "5.6 MB",
     "bytes": 5894385
   },
@@ -5658,16 +5706,16 @@
   {
     "title": "Perspectives Of Non Expert Users On Cyber Security And Privacy An Anal 2206.02156",
     "category": "internet-of-things",
-    "subcategory": "iot-security",
-    "path": "internet-of-things/iot-security/perspectives-of-non-expert-users-on-cyber-security-and-privacy-an-anal-2206.02156.pdf",
+    "subcategory": "iot-security/papers",
+    "path": "internet-of-things/iot-security/papers/perspectives-of-non-expert-users-on-cyber-security-and-privacy-an-anal-2206.02156.pdf",
     "size": "1.8 MB",
     "bytes": 1860826
   },
   {
     "title": "Reducing Communication Overhead In The Iot Edge Cloud Continuum A Surv 2404.19492",
     "category": "internet-of-things",
-    "subcategory": "iot-protocols",
-    "path": "internet-of-things/iot-protocols/reducing-communication-overhead-in-the-iot-edge-cloud-continuum-a-surv-2404.19492.pdf",
+    "subcategory": "iot-protocols/papers",
+    "path": "internet-of-things/iot-protocols/papers/reducing-communication-overhead-in-the-iot-edge-cloud-continuum-a-surv-2404.19492.pdf",
     "size": "1.6 MB",
     "bytes": 1720803
   },
@@ -5682,8 +5730,8 @@
   {
     "title": "Rtfm How Hard Are Iot Platform Providers Making It For Their Developer 2409.02735",
     "category": "internet-of-things",
-    "subcategory": "iot-protocols",
-    "path": "internet-of-things/iot-protocols/rtfm-how-hard-are-iot-platform-providers-making-it-for-their-developer-2409.02735.pdf",
+    "subcategory": "iot-protocols/papers",
+    "path": "internet-of-things/iot-protocols/papers/rtfm-how-hard-are-iot-platform-providers-making-it-for-their-developer-2409.02735.pdf",
     "size": "1.4 MB",
     "bytes": 1419056
   },
@@ -5938,8 +5986,8 @@
   {
     "title": "Recent Advancements In Distributed System Communications 2107.01381",
     "category": "linux",
-    "subcategory": "system-calls",
-    "path": "linux/system-calls/recent-advancements-in-distributed-system-communications-2107.01381.pdf",
+    "subcategory": "system-calls/papers",
+    "path": "linux/system-calls/papers/recent-advancements-in-distributed-system-communications-2107.01381.pdf",
     "size": "311.6 KB",
     "bytes": 319057
   },
@@ -6434,8 +6482,8 @@
   {
     "title": "Constructive Graph Theory Generation Methods Structure And Dynamic Cha 2011.10984",
     "category": "math",
-    "subcategory": "graph-theory",
-    "path": "math/graph-theory/constructive-graph-theory-generation-methods-structure-and-dynamic-cha-2011.10984.pdf",
+    "subcategory": "graph-theory/papers",
+    "path": "math/graph-theory/papers/constructive-graph-theory-generation-methods-structure-and-dynamic-cha-2011.10984.pdf",
     "size": "202.9 KB",
     "bytes": 207730
   },
@@ -6666,8 +6714,8 @@
   {
     "title": "The Probability Of Vacuum Metastability And Artificial Vacuum Decay Ex 2510.16043",
     "category": "math",
-    "subcategory": "probability",
-    "path": "math/probability/the-probability-of-vacuum-metastability-and-artificial-vacuum-decay-ex-2510.16043.pdf",
+    "subcategory": "probability/papers",
+    "path": "math/probability/papers/the-probability-of-vacuum-metastability-and-artificial-vacuum-decay-ex-2510.16043.pdf",
     "size": "483.6 KB",
     "bytes": 495169
   },
@@ -6706,18 +6754,26 @@
   {
     "title": "Initial Insights On Mlops Perception And Adoption By Practitioners 2408.00463",
     "category": "mlops",
-    "subcategory": "mlops-best-practices",
-    "path": "mlops/mlops-best-practices/initial-insights-on-mlops-perception-and-adoption-by-practitioners-2408.00463.pdf",
+    "subcategory": "mlops-survey",
+    "path": "mlops/mlops-survey/initial-insights-on-mlops-perception-and-adoption-by-practitioners-2408.00463.pdf",
     "size": "209.8 KB",
     "bytes": 214838
   },
   {
     "title": "Machine Learning Operations A Survey On Mlops Tool Support 2202.10169",
     "category": "mlops",
-    "subcategory": "mlops-tools",
-    "path": "mlops/mlops-tools/machine-learning-operations-a-survey-on-mlops-tool-support-2202.10169.pdf",
+    "subcategory": "machine-learning-operations-survey",
+    "path": "mlops/machine-learning-operations-survey/machine-learning-operations-a-survey-on-mlops-tool-support-2202.10169.pdf",
     "size": "859.1 KB",
     "bytes": 879688
+  },
+  {
+    "title": "Who Needs Mlops What Data Scientists Seek To Accomplish And How Can Ml 2103.08942",
+    "category": "mlops",
+    "subcategory": "mlops-best-practices",
+    "path": "mlops/mlops-best-practices/who-needs-mlops-what-data-scientists-seek-to-accomplish-and-how-can-ml-2103.08942.pdf",
+    "size": "439.3 KB",
+    "bytes": 449849
   },
   {
     "title": "A Mobility Centered Survey Of Federated Learning In Mobile Networks Ch 2612.34170",
@@ -6754,8 +6810,8 @@
   {
     "title": "Automated Assessment In Mobile Programming Courses Leveraging Github C 2504.04230",
     "category": "mobile-development",
-    "subcategory": "mobile-ui",
-    "path": "mobile-development/mobile-ui/automated-assessment-in-mobile-programming-courses-leveraging-github-c-2504.04230.pdf",
+    "subcategory": "mobile-ui/papers",
+    "path": "mobile-development/mobile-ui/papers/automated-assessment-in-mobile-programming-courses-leveraging-github-c-2504.04230.pdf",
     "size": "1020.2 KB",
     "bytes": 1044663
   },
@@ -6810,8 +6866,8 @@
   {
     "title": "Reconfigurable Antennas For Next Generation Mobile Communication Netwo 2606.12139",
     "category": "mobile-development",
-    "subcategory": "mobile-ui",
-    "path": "mobile-development/mobile-ui/reconfigurable-antennas-for-next-generation-mobile-communication-netwo-2606.12139.pdf",
+    "subcategory": "mobile-ui/papers",
+    "path": "mobile-development/mobile-ui/papers/reconfigurable-antennas-for-next-generation-mobile-communication-netwo-2606.12139.pdf",
     "size": "10.2 MB",
     "bytes": 10741664
   },
@@ -7794,8 +7850,8 @@
   {
     "title": "Data Poisoning Attacks And Defenses To Local Differential Privacy Prot 2612.02541",
     "category": "privacy",
-    "subcategory": "differential-privacy",
-    "path": "privacy/differential-privacy/data-poisoning-attacks-and-defenses-to-local-differential-privacy-prot-2612.02541.pdf",
+    "subcategory": "differential-privacy/papers",
+    "path": "privacy/differential-privacy/papers/data-poisoning-attacks-and-defenses-to-local-differential-privacy-prot-2612.02541.pdf",
     "size": "981.8 KB",
     "bytes": 1005363
   },
@@ -8178,8 +8234,8 @@
   {
     "title": "Fault Tolerant Quantum Algorithms For Quantum Molecular Systems A Surv 2502.02139",
     "category": "quantum-computing",
-    "subcategory": "quantum-algorithms",
-    "path": "quantum-computing/quantum-algorithms/fault-tolerant-quantum-algorithms-for-quantum-molecular-systems-a-surv-2502.02139.pdf",
+    "subcategory": "quantum-algorithms/papers",
+    "path": "quantum-computing/quantum-algorithms/papers/fault-tolerant-quantum-algorithms-for-quantum-molecular-systems-a-surv-2502.02139.pdf",
     "size": "805.5 KB",
     "bytes": 824839
   },
@@ -8194,8 +8250,8 @@
   {
     "title": "On Benchmarking Quantum Algorithms Without Quantum Computers 2612.01736",
     "category": "quantum-computing",
-    "subcategory": "quantum-algorithms",
-    "path": "quantum-computing/quantum-algorithms/on-benchmarking-quantum-algorithms-without-quantum-computers-2612.01736.pdf",
+    "subcategory": "quantum-algorithms/papers",
+    "path": "quantum-computing/quantum-algorithms/papers/on-benchmarking-quantum-algorithms-without-quantum-computers-2612.01736.pdf",
     "size": "531.8 KB",
     "bytes": 544572
   },
@@ -8482,8 +8538,8 @@
   {
     "title": "A Virtual Testbed For Critical Incident Investigation With Autonomous 1809.06244",
     "category": "robotics",
-    "subcategory": "autonomous-vehicles",
-    "path": "robotics/autonomous-vehicles/a-virtual-testbed-for-critical-incident-investigation-with-autonomous-1809.06244.pdf",
+    "subcategory": "autonomous-vehicles/papers",
+    "path": "robotics/autonomous-vehicles/papers/a-virtual-testbed-for-critical-incident-investigation-with-autonomous-1809.06244.pdf",
     "size": "1.6 MB",
     "bytes": 1686774
   },
@@ -8530,8 +8586,8 @@
   {
     "title": "Foundation Models In Robotics Applications Challenges And The Future 2312.07843",
     "category": "robotics",
-    "subcategory": "robot-learning",
-    "path": "robotics/robot-learning/foundation-models-in-robotics-applications-challenges-and-the-future-2312.07843.pdf",
+    "subcategory": "robot-learning/papers",
+    "path": "robotics/robot-learning/papers/foundation-models-in-robotics-applications-challenges-and-the-future-2312.07843.pdf",
     "size": "600.8 KB",
     "bytes": 615208
   },
@@ -9066,8 +9122,8 @@
   {
     "title": "Spatio Temporal Graph Neural Networks For Predictive Learning In Urban 2303.14483",
     "category": "smart-cities",
-    "subcategory": "urban-computing",
-    "path": "smart-cities/urban-computing/spatio-temporal-graph-neural-networks-for-predictive-learning-in-urban-2303.14483.pdf",
+    "subcategory": "urban-computing/papers",
+    "path": "smart-cities/urban-computing/papers/spatio-temporal-graph-neural-networks-for-predictive-learning-in-urban-2303.14483.pdf",
     "size": "9.9 MB",
     "bytes": 10370771
   },
@@ -9314,8 +9370,8 @@
   {
     "title": "Deep Learning For Anomaly Detection In Railway Systems A Structured Su 2610.00363",
     "category": "systems",
-    "subcategory": "operating-systems",
-    "path": "systems/operating-systems/deep-learning-for-anomaly-detection-in-railway-systems-a-structured-su-2610.00363.pdf",
+    "subcategory": "operating-systems/papers",
+    "path": "systems/operating-systems/papers/deep-learning-for-anomaly-detection-in-railway-systems-a-structured-su-2610.00363.pdf",
     "size": "8.6 MB",
     "bytes": 9046450
   },
@@ -9330,8 +9386,8 @@
   {
     "title": "From Sliding Windows To Self Evolving Lifelong Memory A Dual Perspecti 2610.23319",
     "category": "systems",
-    "subcategory": "memory-management",
-    "path": "systems/memory-management/from-sliding-windows-to-self-evolving-lifelong-memory-a-dual-perspecti-2610.23319.pdf",
+    "subcategory": "memory-management/papers",
+    "path": "systems/memory-management/papers/from-sliding-windows-to-self-evolving-lifelong-memory-a-dual-perspecti-2610.23319.pdf",
     "size": "314.2 KB",
     "bytes": 321704
   },
@@ -9426,8 +9482,8 @@
   {
     "title": "Sys Expos A Simple Pedagogical Operating System For Undergraduat 2008.03563",
     "category": "systems",
-    "subcategory": "operating-systems",
-    "path": "systems/operating-systems/sys-expos-a-simple-pedagogical-operating-system-for-undergraduat-2008.03563.pdf",
+    "subcategory": "operating-systems/papers",
+    "path": "systems/operating-systems/papers/sys-expos-a-simple-pedagogical-operating-system-for-undergraduat-2008.03563.pdf",
     "size": "266.6 KB",
     "bytes": 273002
   },
