@@ -2,8 +2,8 @@
   {
     "title": "A Brief Survey Of Current Software Engineering Practices In Continuous 2103.00097",
     "category": "accessibility",
-    "subcategory": "accessibility-testing",
-    "path": "accessibility/accessibility-testing/a-brief-survey-of-current-software-engineering-practices-in-continuous-2103.00097.pdf",
+    "subcategory": "accessibility-technology-survey",
+    "path": "accessibility/accessibility-technology-survey/a-brief-survey-of-current-software-engineering-practices-in-continuous-2103.00097.pdf",
     "size": "236.0 KB",
     "bytes": 241615
   },
@@ -600,12 +600,28 @@
     "bytes": 19647038
   },
   {
+    "title": "A Comprehensive Survey On Machine Learning Driven Material Defect Dete 2406.07880",
+    "category": "automotive",
+    "subcategory": "automotive-performance",
+    "path": "automotive/automotive-performance/a-comprehensive-survey-on-machine-learning-driven-material-defect-dete-2406.07880.pdf",
+    "size": "1.3 MB",
+    "bytes": 1345513
+  },
+  {
     "title": "Surround View Fisheye Optics In Computer Vision And Simulation Survey 2402.12041",
     "category": "automotive",
     "subcategory": "autonomous-vehicles-survey",
     "path": "automotive/autonomous-vehicles-survey/surround-view-fisheye-optics-in-computer-vision-and-simulation-survey-2402.12041.pdf",
     "size": "10.5 MB",
     "bytes": 11020561
+  },
+  {
+    "title": "Survey On Security Attacks In Connected And Autonomous Vehicular Syste 2310.09510",
+    "category": "automotive",
+    "subcategory": "automotive-security",
+    "path": "automotive/automotive-security/survey-on-security-attacks-in-connected-and-autonomous-vehicular-syste-2310.09510.pdf",
+    "size": "143.6 KB",
+    "bytes": 147018
   },
   {
     "title": "Vehicular Visible Light Positioning For Collision Avoidance And Platoo 2010.09858",
@@ -1792,6 +1808,22 @@
     "bytes": 6962617
   },
   {
+    "title": "Cybersecurity For Industrial Control Systems A Survey 2002.04124",
+    "category": "control-systems",
+    "subcategory": "control-systems-security",
+    "path": "control-systems/control-systems-security/cybersecurity-for-industrial-control-systems-a-survey-2002.04124.pdf",
+    "size": "576.9 KB",
+    "bytes": 590793
+  },
+  {
+    "title": "Survey Of Computerized Adaptive Testing A Machine Learning Perspective 2404.00712",
+    "category": "control-systems",
+    "subcategory": "control-systems-testing",
+    "path": "control-systems/control-systems-testing/survey-of-computerized-adaptive-testing-a-machine-learning-perspective-2404.00712.pdf",
+    "size": "4.6 MB",
+    "bytes": 4868688
+  },
+  {
     "title": "Xlm For Autonomous Driving Systems A Comprehensive Review 2409.10484",
     "category": "control-systems",
     "subcategory": "control-systems-survey",
@@ -2178,8 +2210,8 @@
   {
     "title": "Towards Addressing Training Data Scarcity Challenge In Emerging Radio 2304.12480",
     "category": "data-engineering",
-    "subcategory": "data-modeling",
-    "path": "data-engineering/data-modeling/towards-addressing-training-data-scarcity-challenge-in-emerging-radio-2304.12480.pdf",
+    "subcategory": "data-modeling/papers",
+    "path": "data-engineering/data-modeling/papers/towards-addressing-training-data-scarcity-challenge-in-emerging-radio-2304.12480.pdf",
     "size": "22.0 MB",
     "bytes": 23052935
   },
@@ -2506,8 +2538,8 @@
   {
     "title": "A Web Based Ide For Devops Learning In Software Engineering Higher Edu 2501.10363",
     "category": "devops",
-    "subcategory": "devops-best-practices",
-    "path": "devops/devops-best-practices/a-web-based-ide-for-devops-learning-in-software-engineering-higher-edu-2501.10363.pdf",
+    "subcategory": "containers-devops/papers",
+    "path": "devops/containers-devops/papers/a-web-based-ide-for-devops-learning-in-software-engineering-higher-edu-2501.10363.pdf",
     "size": "1.5 MB",
     "bytes": 1594872
   },
@@ -2522,10 +2554,26 @@
   {
     "title": "How Is Performance Addressed In Devops A Survey On Industrial Practice 1808.06915",
     "category": "devops",
-    "subcategory": "devops-testing",
-    "path": "devops/devops-testing/how-is-performance-addressed-in-devops-a-survey-on-industrial-practice-1808.06915.pdf",
+    "subcategory": "devops-survey",
+    "path": "devops/devops-survey/how-is-performance-addressed-in-devops-a-survey-on-industrial-practice-1808.06915.pdf",
     "size": "714.3 KB",
     "bytes": 731430
+  },
+  {
+    "title": "Software Test Automation Maturity A Survey Of The State Of The Practic 2004.09210",
+    "category": "devops",
+    "subcategory": "devops-testing",
+    "path": "devops/devops-testing/software-test-automation-maturity-a-survey-of-the-state-of-the-practic-2004.09210.pdf",
+    "size": "1.8 MB",
+    "bytes": 1896299
+  },
+  {
+    "title": "Static Analysis Of Infrastructure As Code A Survey 2206.10344",
+    "category": "devops",
+    "subcategory": "devops-security",
+    "path": "devops/devops-security/static-analysis-of-infrastructure-as-code-a-survey-2206.10344.pdf",
+    "size": "179.3 KB",
+    "bytes": 183555
   },
   {
     "title": "A Survey Of Digital Manufacturing Hardware And Software Trojans 2301.10336",
@@ -3034,16 +3082,32 @@
   {
     "title": "A Survey On Digital Twins Architecture Enabling Technologies Security 2301.13350",
     "category": "digital-twin",
-    "subcategory": "digital-twin-security",
-    "path": "digital-twin/digital-twin-security/a-survey-on-digital-twins-architecture-enabling-technologies-security-2301.13350.pdf",
+    "subcategory": "digital-twin-survey",
+    "path": "digital-twin/digital-twin-survey/a-survey-on-digital-twins-architecture-enabling-technologies-security-2301.13350.pdf",
     "size": "2.0 MB",
     "bytes": 2096763
   },
   {
+    "title": "Advancing Security With Digital Twins A Comprehensive Survey 2505.17310",
+    "category": "digital-twin",
+    "subcategory": "digital-twin-security",
+    "path": "digital-twin/digital-twin-security/advancing-security-with-digital-twins-a-comprehensive-survey-2505.17310.pdf",
+    "size": "2.1 MB",
+    "bytes": 2184063
+  },
+  {
+    "title": "Detecting Clusters Of Galaxies And Active Galactic Nuclei In An Erosit 2207.09242",
+    "category": "digital-twin",
+    "subcategory": "digital-twin-performance",
+    "path": "digital-twin/digital-twin-performance/detecting-clusters-of-galaxies-and-active-galactic-nuclei-in-an-erosit-2207.09242.pdf",
+    "size": "5.0 MB",
+    "bytes": 5274711
+  },
+  {
     "title": "From Simulators To Digital Twins For Enabling Emerging Cellular Networ 2411.08907",
     "category": "digital-twin",
-    "subcategory": "digital-twin-testing",
-    "path": "digital-twin/digital-twin-testing/from-simulators-to-digital-twins-for-enabling-emerging-cellular-networ-2411.08907.pdf",
+    "subcategory": "digital-twin-survey",
+    "path": "digital-twin/digital-twin-survey/from-simulators-to-digital-twins-for-enabling-emerging-cellular-networ-2411.08907.pdf",
     "size": "3.0 MB",
     "bytes": 3126505
   },
@@ -3624,12 +3688,28 @@
     "bytes": 892060
   },
   {
+    "title": "A Survey Of Impedance Measurement Methods In Power Electronics 2204.06095",
+    "category": "electronics",
+    "subcategory": "power-electronics",
+    "path": "electronics/power-electronics/a-survey-of-impedance-measurement-methods-in-power-electronics-2204.06095.pdf",
+    "size": "597.5 KB",
+    "bytes": 611870
+  },
+  {
     "title": "Completeness Recall And Negation In Open World Knowledge Bases A Surve 2305.05403",
     "category": "electronics",
     "subcategory": "",
     "path": "electronics/completeness-recall-and-negation-in-open-world-knowledge-bases-a-surve-2305.05403.pdf",
     "size": "1.9 MB",
     "bytes": 2014799
+  },
+  {
+    "title": "Discovery Of A Supercluster In The Erosita Final Equatorial Depth Surv 2012.11607",
+    "category": "electronics",
+    "subcategory": "embedded-electronics",
+    "path": "electronics/embedded-electronics/discovery-of-a-supercluster-in-the-erosita-final-equatorial-depth-surv-2012.11607.pdf",
+    "size": "26.2 MB",
+    "bytes": 27448806
   },
   {
     "title": "Surveying Genai Based Automation In Printed Circuit Board Design And T 2606.17074",
@@ -3928,12 +4008,28 @@
     "bytes": 2267665
   },
   {
+    "title": "From Structural Equation Modelling To Double Machine Learning Robustne 2607.00512",
+    "category": "fintech",
+    "subcategory": "fintech-testing",
+    "path": "fintech/fintech-testing/from-structural-equation-modelling-to-double-machine-learning-robustne-2607.00512.pdf",
+    "size": "242.0 KB",
+    "bytes": 247832
+  },
+  {
     "title": "Generative Ai In Financial Institution A Global Survey Of Opportunitie 2504.21574",
     "category": "fintech",
     "subcategory": "fintech-survey",
     "path": "fintech/fintech-survey/generative-ai-in-financial-institution-a-global-survey-of-opportunitie-2504.21574.pdf",
     "size": "1.7 MB",
     "bytes": 1804378
+  },
+  {
+    "title": "Tabular Data Synthesis With Differential Privacy A Survey 2411.03351",
+    "category": "fintech",
+    "subcategory": "fintech-security",
+    "path": "fintech/fintech-security/tabular-data-synthesis-with-differential-privacy-a-survey-2411.03351.pdf",
+    "size": "1.2 MB",
+    "bytes": 1254645
   },
   {
     "title": "When Ai Meets Wall Street A Survey On Trustworthy Ai In Fintech 2605.30650",
@@ -6770,8 +6866,8 @@
   {
     "title": "Who Needs Mlops What Data Scientists Seek To Accomplish And How Can Ml 2103.08942",
     "category": "mlops",
-    "subcategory": "mlops-best-practices",
-    "path": "mlops/mlops-best-practices/who-needs-mlops-what-data-scientists-seek-to-accomplish-and-how-can-ml-2103.08942.pdf",
+    "subcategory": "mlops-how-it-works/papers",
+    "path": "mlops/mlops-how-it-works/papers/who-needs-mlops-what-data-scientists-seek-to-accomplish-and-how-can-ml-2103.08942.pdf",
     "size": "439.3 KB",
     "bytes": 449849
   },
